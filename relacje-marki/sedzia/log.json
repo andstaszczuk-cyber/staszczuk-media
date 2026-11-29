@@ -874,5 +874,29 @@
     "art": "mountain",
     "metricool_id": 445856061,
     "uuid": "-8285681228629654508"
+  },
+  {
+    "data": "2026-12-27",
+    "godzina": "09:00",
+    "kicker": "ustawienie",
+    "headline": "Dobra decyzja zaczyna się *od miejsca*",
+    "layout": "G2",
+    "palette": "s_red",
+    "font": "raj",
+    "art": "target",
+    "metricool_id": 446869510,
+    "uuid": "-19262853651151211"
+  },
+  {
+    "data": "2026-12-27",
+    "godzina": "19:30",
+    "kicker": "każdy mecz",
+    "headline": "Mały mecz też *uczy gwizdka*",
+    "layout": "G5",
+    "palette": "s_yellow",
+    "font": "playfair",
+    "art": "stairs",
+    "metricool_id": 446869523,
+    "uuid": "-3322185707229265099"
   }
 ]

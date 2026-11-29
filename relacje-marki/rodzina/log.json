@@ -874,5 +874,29 @@
     "art": "stairs",
     "metricool_id": 445856112,
     "uuid": "2793790540855856113"
+  },
+  {
+    "data": "2026-12-27",
+    "godzina": "09:00",
+    "kicker": "przerwa świąteczna",
+    "headline": "Zaproś kogoś *z drużyny*",
+    "layout": "G4",
+    "palette": "r_white",
+    "font": "anton",
+    "art": "bubbles",
+    "metricool_id": 446869545,
+    "uuid": "8517936213496909778"
+  },
+  {
+    "data": "2026-12-27",
+    "godzina": "19:30",
+    "kicker": "nagrywanie",
+    "headline": "Zapytaj, *czy* nagrywać",
+    "layout": "G6",
+    "palette": "r_khaki",
+    "font": "playfair",
+    "art": "mountain",
+    "metricool_id": 446869591,
+    "uuid": "6408528126065919560"
   }
 ]

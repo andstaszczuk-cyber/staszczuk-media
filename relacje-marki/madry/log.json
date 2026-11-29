@@ -874,5 +874,29 @@
     "art": "mirror",
     "metricool_id": 445856199,
     "uuid": "5463598226967054815"
+  },
+  {
+    "data": "2026-12-27",
+    "godzina": "09:00",
+    "kicker": "oczy",
+    "headline": "Daj oczom *popatrzeć w dal*",
+    "layout": "G3",
+    "palette": "m_ciemny",
+    "font": "bebas",
+    "art": "dots",
+    "metricool_id": 446869674,
+    "uuid": "-1916119372308985530"
+  },
+  {
+    "data": "2026-12-27",
+    "godzina": "19:30",
+    "kicker": "tęsknota",
+    "headline": "Tęsknisz *za treningiem*?",
+    "layout": "G6",
+    "palette": "m_jasny",
+    "font": "playfair",
+    "art": "mountain",
+    "metricool_id": 446869695,
+    "uuid": "-7156211344676598133"
   }
 ]

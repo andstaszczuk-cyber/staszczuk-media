@@ -874,5 +874,29 @@
     "art": "scale",
     "metricool_id": 445856159,
     "uuid": "-3825054146245866373"
+  },
+  {
+    "data": "2026-12-27",
+    "godzina": "09:00",
+    "kicker": "niedziela",
+    "headline": "Za co lubisz *swój sport*?",
+    "layout": "G1",
+    "palette": "p_zolty",
+    "font": "anton",
+    "art": "compass",
+    "metricool_id": 446869624,
+    "uuid": "976637636566009654"
+  },
+  {
+    "data": "2026-12-27",
+    "godzina": "19:30",
+    "kicker": "mocne strony",
+    "headline": "Szlifuj *swój atut*",
+    "layout": "G3",
+    "palette": "p_grafit",
+    "font": "playfair",
+    "art": "mountain",
+    "metricool_id": 446869645,
+    "uuid": "6920936324263660085"
   }
 ]
