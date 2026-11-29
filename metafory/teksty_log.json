@@ -486,5 +486,19 @@
   "png": "metafory/teksty/2026-11-27.png",
   "metricool_id": 445286115,
   "metricool_uuid": "-14304164299126608"
+ },
+ {
+  "data": "2026-11-29",
+  "id": 12,
+  "zrodlo": "bank",
+  "layout": "G2",
+  "photo": "art:stairs",
+  "palette": "black",
+  "font": "bebas",
+  "focus": null,
+  "tilt": -2,
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-11-29.json",
+  "png": "metafory/teksty/2026-11-29.png"
  }
 ]

@@ -727,7 +727,7 @@
   "ocena": 3,
   "tekst": "*Nie poszło mi, zajęłam drugie miejsce.* To bardzo wąska kategoria: jakby poszło tylko wtedy, kiedy wygrasz.",
   "zrodlo": "bank",
-  "uzyta": null
+  "uzyta": "2026-11-29"
  },
  {
   "id": 13,
@@ -13205,6 +13205,46 @@
   "typ": "zdanie",
   "tekst": "Gdy czegoś potrzebujesz od innej osoby, poproś o konkretne zachowanie, bo samo inaczej nic nie znaczy. Na to, jak zareaguje, nie masz wpływu, ale to, że powiedziałaś, zostaje po twojej stronie.",
   "zrodlo": "zoom 2026-11-27",
+  "uzyta": null
+ },
+ {
+  "id": 1325,
+  "nr_banku": null,
+  "temat": "ryzyko",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Czasem warto zrobić coś ekstra i podjąć trochę więcej ryzyka, bo wtedy jest więcej plusów. Zapisz sobie pytanie: gdzie mogę zrobić więcej ryzyka na boisku?",
+  "zrodlo": "zoom 2026-11-28",
+  "uzyta": null
+ },
+ {
+  "id": 1326,
+  "nr_banku": null,
+  "temat": "emocje i złość",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Nie musisz być oazą spokoju. Powiedz sobie: czuję złość, to normalne, jest w porządku. Daj sobie przestrzeń, żeby odpocząć i się zregenerować.",
+  "zrodlo": "zoom 2026-11-28",
+  "uzyta": null
+ },
+ {
+  "id": 1327,
+  "nr_banku": null,
+  "temat": "cierpliwość",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Dziś wszyscy chcą szybko osiągnąć sukces. Piękne jest co innego: spokojne, mądre prowadzenie się w czasie. To, o czym marzysz, jest kwestią czasu.",
+  "zrodlo": "zoom 2026-11-28",
+  "uzyta": null
+ },
+ {
+  "id": 1328,
+  "nr_banku": null,
+  "temat": "przekonania",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Wiele przekonań przyjmujemy tylko dlatego, że ktoś często je powtarzał. Zapytaj siebie: czy kiedykolwiek to sprawdziłem i czy to mi pomaga?",
+  "zrodlo": "zoom 2026-11-28",
   "uzyta": null
  }
 ]
