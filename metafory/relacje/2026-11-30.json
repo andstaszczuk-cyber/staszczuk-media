@@ -1,0 +1,10 @@
+{
+ "layout": "G7",
+ "svg": "<rect x='260' y='110' width='480' height='780' rx='14' fill='{dark}'/><polygon points='740,110 960,60 960,940 740,890' fill='{acc}' opacity='.25'/><polygon points='260,110 560,170 560,830 260,890' fill='{soft}' opacity='.9'/><polygon points='560,170 740,110 740,890 560,830' fill='{acc}'/><circle cx='520' cy='500' r='22' fill='{dark}'/><rect x='120' y='890' width='760' height='26' rx='13' fill='{acc}' opacity='.5'/>",
+ "palette": "black",
+ "font": "bebas",
+ "tilt": 2,
+ "kicker": "drzwi",
+ "headline": "Nie wiem? *Sprawdź*",
+ "body": "Nie wiem wydaje się bezpieczniejsze niż wiem. Ale spokój przychodzi dopiero wtedy, gdy *sprawdzisz, jak jest naprawdę.*"
+}

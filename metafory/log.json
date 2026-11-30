@@ -482,5 +482,18 @@
   "png": "metafory/relacje/2026-11-29.png",
   "metricool_id": 446245340,
   "metricool_uuid": "-6007029350211827677"
+ },
+ {
+  "data": "2026-11-30",
+  "id": 26,
+  "layout": "G7",
+  "photo": "svg:drzwi",
+  "palette": "black",
+  "font": "bebas",
+  "focus": null,
+  "tilt": 2,
+  "godzina": "19:30",
+  "spec": "metafory/relacje/2026-11-30.json",
+  "png": "metafory/relacje/2026-11-30.png"
  }
 ]
