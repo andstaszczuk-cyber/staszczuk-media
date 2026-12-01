@@ -922,5 +922,29 @@
   "art": "waves",
   "metricool_id": 448501910,
   "uuid": "-6922275520240726164"
+ },
+ {
+  "data": "2026-12-29",
+  "godzina": "09:00",
+  "kicker": "rytm dnia",
+  "headline": "Wstawaj *o podobnej porze*",
+  "layout": "G3",
+  "palette": "m_jasny",
+  "font": "anton",
+  "art": "hourglass",
+  "metricool_id": 450138079,
+  "uuid": "-9003295048005826146"
+ },
+ {
+  "data": "2026-12-29",
+  "godzina": "19:30",
+  "kicker": "złość",
+  "headline": "Złość *też coś mówi*",
+  "layout": "G4",
+  "palette": "m_ciemny",
+  "font": "bebas",
+  "art": "pulse",
+  "metricool_id": 450138103,
+  "uuid": "-5409578233682507904"
  }
 ]

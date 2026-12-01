@@ -922,5 +922,29 @@
   "art": "compass",
   "metricool_id": 448501802,
   "uuid": "5793666608616523792"
+ },
+ {
+  "data": "2026-12-29",
+  "godzina": "09:00",
+  "kicker": "ludzie z drużyny",
+  "headline": "Zapytaj *o kolegów*",
+  "layout": "G2",
+  "palette": "r_white",
+  "font": "playfair",
+  "art": "bubbles",
+  "metricool_id": 450137997,
+  "uuid": "-408737792883340453"
+ },
+ {
+  "data": "2026-12-29",
+  "godzina": "19:30",
+  "kicker": "samodzielność",
+  "headline": "Niech samo *spakuje torbę*",
+  "layout": "G7",
+  "palette": "r_cream",
+  "font": "bebas",
+  "art": "path",
+  "metricool_id": 450138016,
+  "uuid": "6367835637568523726"
  }
 ]

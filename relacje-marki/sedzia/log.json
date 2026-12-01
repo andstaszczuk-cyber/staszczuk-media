@@ -922,5 +922,29 @@
   "art": "hourglass",
   "metricool_id": 448501752,
   "uuid": "2825469506119287867"
+ },
+ {
+  "data": "2026-12-29",
+  "godzina": "09:00",
+  "kicker": "zapiski z rundy",
+  "headline": "Zapisz trzy *dobre decyzje*",
+  "layout": "G2",
+  "palette": "s_yellow",
+  "font": "anton",
+  "art": "bars",
+  "metricool_id": 450137938,
+  "uuid": "-6014662328715493143"
+ },
+ {
+  "data": "2026-12-29",
+  "godzina": "19:30",
+  "kicker": "wyższa klasa",
+  "headline": "Awans to *kolejny mecz*",
+  "layout": "G4",
+  "palette": "s_dark",
+  "font": "raj",
+  "art": "stairs",
+  "metricool_id": 450137965,
+  "uuid": "-7617803802439759877"
  }
 ]

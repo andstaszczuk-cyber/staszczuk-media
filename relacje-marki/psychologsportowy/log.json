@@ -922,5 +922,29 @@
   "art": "battery",
   "metricool_id": 448501859,
   "uuid": "-4834318007072437179"
+ },
+ {
+  "data": "2026-12-29",
+  "godzina": "09:00",
+  "kicker": "frycowe",
+  "headline": "Pierwsze starty *mają swoje prawa*",
+  "layout": "G5",
+  "palette": "p_grafit",
+  "font": "raj",
+  "art": "stairs",
+  "metricool_id": 450138038,
+  "uuid": "1984383051802427592"
+ },
+ {
+  "data": "2026-12-29",
+  "godzina": "19:30",
+  "kicker": "uwagi trenera",
+  "headline": "Z krytyki bierz *konkret*",
+  "layout": "G1",
+  "palette": "p_zolty",
+  "font": "bebas",
+  "art": "scale",
+  "metricool_id": 450138051,
+  "uuid": "-9154114693740408972"
  }
 ]
