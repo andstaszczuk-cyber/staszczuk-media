@@ -183,7 +183,7 @@ function slideHtml(s, i) {
 (async () => {
   const { chromium } = require('playwright');
   const dirs = fs.readdirSync('/opt/pw-browsers').filter(d => d.startsWith('chromium_headless_shell')).sort().reverse();
-  const exe = dirs.length ? `/opt/pw-browsers/${dirs[0]}/chrome-linux/headless_shell` : undefined;
+  const exe = dirs.length ? [`/opt/pw-browsers/${dirs[0]}/chrome-linux/headless_shell`, `/opt/pw-browsers/${dirs[0]}/chrome-headless-shell-linux64/chrome-headless-shell`].find(f => fs.existsSync(f)) : undefined;
   const b = await chromium.launch({ executablePath: exe, args: ['--no-sandbox'] });
   const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
   fs.mkdirSync(outDir, { recursive: true });

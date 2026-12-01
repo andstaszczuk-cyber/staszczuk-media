@@ -1,0 +1,37 @@
+{
+ "brand": "sedzia",
+ "theme": "red",
+ "pointStyle": "big",
+ "slides": [
+  {
+   "kind": "cover",
+   "style": "left",
+   "label": "PRZED MECZEM",
+   "text": "Muszę się pokazać? *Reaguj*, kiedy trzeba.",
+   "theme": "red"
+  },
+  {
+   "kind": "point",
+   "title": "Zapisz, co myślisz przed meczem",
+   "body": "Jedno zdanie, które wraca przed obsadą. Sprawdź, jakie emocje w tobie wywołuje.",
+   "icon": "notes"
+  },
+  {
+   "kind": "point",
+   "title": "Przeformułuj i przećwicz",
+   "body": "Na przykład: reaguję, kiedy potrzeba. Przejdź je w wyobraźni na konkretnej sytuacji z boiska.",
+   "icon": "glowa"
+  },
+  {
+   "kind": "point",
+   "title": "Zamień muszę na chcę",
+   "body": "W głowie też: chcę, mogę, potrzebuję. Muszę zawęża uwagę do efektu, a ty masz widzieć całą sytuację.",
+   "icon": "dymek"
+  },
+  {
+   "kind": "end",
+   "text": "Jakie zdanie powtarzasz sobie *przed wejściem* na boisko?",
+   "cta": "Zapisz przed kolejnym meczem"
+  }
+ ]
+}

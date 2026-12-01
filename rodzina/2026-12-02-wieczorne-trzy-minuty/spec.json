@@ -1,0 +1,35 @@
+{
+ "bg": "white",
+ "slides": [
+  {
+   "kind": "cover",
+   "layout": "doodle",
+   "text": "Trzy minuty wieczorem.\n*Co dziś było dobre?*",
+   "icon": "moon"
+  },
+  {
+   "kind": "point",
+   "title": "Nie w *biegu*",
+   "body": "Tuż po treningu dziecko jest zmęczone i pełne emocji. Wieczorem jest na rozmowę większa szansa.",
+   "icon": "car"
+  },
+  {
+   "kind": "point",
+   "title": "Trzy *pytania*",
+   "body": "Co dziś było dobre? Czego się dowiedziałeś? Co cię zaskoczyło? Bez przesłuchania, bez lekcji.",
+   "icon": "speech"
+  },
+  {
+   "kind": "point",
+   "title": "Zacznij od *siebie*",
+   "body": "Powiedz jedną dobrą rzecz ze swojego dnia, zanim zapytasz o jego. Dzieci uczą się rozmowy od nas.",
+   "icon": "hug"
+  },
+  {
+   "kind": "end",
+   "text": "Jaką *dobrą rzecz* opowiesz dziś dziecku o swoim dniu?",
+   "cta": "Zapisz na dzisiejszy wieczór.",
+   "icon": "heart"
+  }
+ ]
+}
