@@ -335,7 +335,7 @@
   "tekst": "Szukamy wszystkich zasobów, na których trzyma się twój stół. Bo jak pojawi się w życiu coś trudnego, rozstanie albo upadek, to masz inne rzeczy, na których możesz się oprzeć. Na przykład wiedza: tego nikt mi nie zabierze.",
   "na_relacje": "Na ilu nogach stoi twój stół? Gdy jedna się złamie, musisz mieć na czym się oprzeć.",
   "warianty": [],
-  "uzyta": null
+  "uzyta": "duplikat"
  },
  {
   "id": 28,
@@ -344,7 +344,7 @@
   "tekst": "To jest odroczony koszt. Ludzie ujeżdżają się przez długi czas i mówią: jakoś daję radę, nie wiedząc, że bomba tyka. Jak biegniesz sprintem w maratonie, to wiadomo, że nie starczy sił. Biegnie się w tempie, w którym możesz przebiec 42 km.",
   "na_relacje": "Jakoś daję radę? Bomba tyka. Nie biegnij sprintem w maratonie.",
   "warianty": [],
-  "uzyta": null
+  "uzyta": "2026-12-01"
  },
  {
   "id": 29,
@@ -1955,6 +1955,24 @@
   "rodzaj": "metafora",
   "tekst": "Podwyższony stres to tak, jakbyś jechała, gazując prawie do deski.",
   "na_relacje": "Stres to jak gaz wciśnięty prawie do deski: silnik pracuje na wysokich obrotach i szybko się męczy.",
+  "warianty": [],
+  "uzyta": null
+ },
+ {
+  "id": 216,
+  "temat": "porównywanie z innymi",
+  "rodzaj": "metafora",
+  "tekst": "Inni uczą świnię śpiewać. To nie znaczy, że ty też masz tracić na to czas. Że ktoś funkcjonuje w sposób, który mu nie pomaga, nie znaczy, że musisz robić tak samo.",
+  "na_relacje": "Inni uczą świnię śpiewać. To nie znaczy, że ty też masz tracić na to czas. Że ktoś funkcjonuje w sposób, który mu nie pomaga, nie znaczy, że musisz robić tak samo.",
+  "warianty": [],
+  "uzyta": null
+ },
+ {
+  "id": 217,
+  "temat": "ocena siebie",
+  "rodzaj": "metafora",
+  "tekst": "Oceniasz siebie w okularach kogoś, kto nie zna twojego sportu, i widzisz same braki. Załóż okulary kogoś, kto jest w środku i wie, gdzie poszedłeś do przodu.",
+  "na_relacje": "Oceniasz siebie w okularach kogoś, kto nie zna twojego sportu, i widzisz same braki. Załóż okulary kogoś, kto jest w środku i wie, gdzie poszedłeś do przodu.",
   "warianty": [],
   "uzyta": null
  }

@@ -1,0 +1,10 @@
+{
+ "layout": "G4",
+ "svg": "<g fill='{dark}'><rect x='100' y='160' width='110' height='430' rx='22'/><rect x='260' y='290' width='110' height='300' rx='22'/><rect x='420' y='410' width='110' height='180' rx='22' opacity='.9'/><rect x='580' y='500' width='110' height='90' rx='22' opacity='.8'/><rect x='740' y='560' width='110' height='30' rx='15' opacity='.7'/></g><rect x='80' y='640' width='840' height='16' rx='8' fill='{soft}'/><rect x='80' y='640' width='250' height='16' rx='8' fill='{acc}'/><path d='M80 760 L920 760' stroke='{bg2}' stroke-width='10' stroke-dasharray='36 30' stroke-linecap='round'/><path d='M870 720 L920 760 L870 800' fill='none' stroke='{bg2}' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/><rect x='900' y='600' width='10' height='120' fill='{ink}'/><polygon points='910,600 980,625 910,650' fill='{acc}'/>",
+ "palette": "red",
+ "font": "anton",
+ "tilt": -2,
+ "kicker": "rachunek później",
+ "headline": "Sprint w *maratonie*",
+ "body": "Biegniesz sprintem w maratonie? Wiadomo, że nie starczy sił. Jakoś dajesz radę, a rachunek przyjdzie później. *Biegnij tempem, w którym dobiegniesz do mety.*"
+}

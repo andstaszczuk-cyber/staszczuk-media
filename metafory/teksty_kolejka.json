@@ -747,7 +747,7 @@
   "ocena": 3,
   "tekst": "Nie ma jednego wieku ani jednego momentu w życiu, w którym trzeba na sto procent wiedzieć, co się chce robić.",
   "zrodlo": "bank",
-  "uzyta": null
+  "uzyta": "2026-12-01"
  },
  {
   "id": 15,
@@ -13245,6 +13245,56 @@
   "ocena": null,
   "tekst": "Wiele przekonań przyjmujemy tylko dlatego, że ktoś często je powtarzał. Zapytaj siebie: czy kiedykolwiek to sprawdziłem i czy to mi pomaga?",
   "zrodlo": "zoom 2026-11-28",
+  "uzyta": null
+ },
+ {
+  "id": 1329,
+  "nr_banku": null,
+  "temat": "emocje i myśli",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Analizę rób po meczu. W trakcie meczu skupianie się na emocjach spina ciało i zabiera uwagę od tego, co naprawdę ważne.",
+  "zrodlo": "zoom 2026-12-01",
+  "uzyta": null
+ },
+ {
+  "id": 1330,
+  "nr_banku": null,
+  "temat": "błędy",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Popełniasz ten sam błąd dwa, trzy razy z rzędu, bo wymagasz od siebie, że w ogóle nie powinieneś go robić. To nierealistyczne. Nawyków nie zmienisz jednym postanowieniem w trakcie meczu, tylko krok po kroku.",
+  "zrodlo": "zoom 2026-12-01",
+  "uzyta": null
+ },
+ {
+  "id": 1331,
+  "nr_banku": null,
+  "temat": "emocje i złość",
+  "typ": "pytanie",
+  "ocena": null,
+  "tekst": "Na kogo się denerwujesz, na partnera czy na siebie? Zachowanie, które cię wkurza u kogoś, często najbardziej wkurza cię wtedy, gdy znasz je u siebie.",
+  "zrodlo": "zoom 2026-12-01",
+  "uzyta": null
+ },
+ {
+  "id": 1332,
+  "nr_banku": null,
+  "temat": "cele i wynik",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Znam zawodników, którzy przegrywali kilka razy z rzędu, a cały czas szli do przodu. Wynik nie zawsze pokazuje, czy się rozwijasz.",
+  "zrodlo": "zoom 2026-12-01",
+  "uzyta": null
+ },
+ {
+  "id": 1333,
+  "nr_banku": null,
+  "temat": "pewność siebie",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Zapytaj siebie, gdzie jesteś dziś w porównaniu z sobą sprzed trzech miesięcy, pół roku, dwóch lat. To jest właściwy punkt odniesienia. Na innych patrz tylko po to, żeby zobaczyć, co robią skuteczniej.",
+  "zrodlo": "zoom 2026-12-01",
   "uzyta": null
  }
 ]

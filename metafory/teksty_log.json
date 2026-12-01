@@ -518,5 +518,20 @@
   "png": "metafory/teksty/2026-11-30.png",
   "metricool_id": 447425340,
   "metricool_uuid": "50576830966940568"
+ },
+ {
+  "data": "2026-12-01",
+  "zrodlo": "bank",
+  "layout": "L8",
+  "photo": "metafory/zdjecia/9449_kolor.jpg",
+  "palette": "cream",
+  "font": "raj",
+  "focus": 40,
+  "tilt": -2,
+  "headline": "Nie musisz *już wiedzieć*",
+  "spec": "metafory/teksty/2026-12-01.json",
+  "png": "metafory/teksty/2026-12-01.png",
+  "id": 14,
+  "godzina": "12:30"
  }
 ]
