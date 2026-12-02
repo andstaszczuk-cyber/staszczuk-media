@@ -287,7 +287,7 @@
   "ocena": null,
   "tekst": "Kowalem własnego losu w stu procentach? Nie. Są rzeczy, na które nie masz wpływu, a one i tak wpływają na ciebie. Zajmij się swoją stroną.",
   "zrodlo": "zoom 2026-10-29",
-  "uzyta": null
+  "uzyta": "duplikat"
  },
  {
   "id": 1263,
@@ -297,7 +297,7 @@
   "ocena": null,
   "tekst": "Zacznij od tego, gdzie chcesz być za kilka lat, i cofaj się wstecz: co muszę zrobić już dziś, żeby tam dojść?",
   "zrodlo": "zoom 2026-10-29",
-  "uzyta": null
+  "uzyta": "2026-12-02"
  },
  {
   "id": 1264,
@@ -13294,6 +13294,15 @@
   "typ": "zdanie",
   "ocena": null,
   "tekst": "Zapytaj siebie, gdzie jesteś dziś w porównaniu z sobą sprzed trzech miesięcy, pół roku, dwóch lat. To jest właściwy punkt odniesienia. Na innych patrz tylko po to, żeby zobaczyć, co robią skuteczniej.",
+  "zrodlo": "zoom 2026-12-01",
+  "uzyta": null
+ },
+ {
+  "id": 1334,
+  "temat": "przekonania",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Kto nie wierzy, że coś da się zrobić, nawet nie próbuje. Kto wierzy, że się da, podejmuje wysiłek i szuka rozwiązań.",
   "zrodlo": "zoom 2026-12-01",
   "uzyta": null
  }

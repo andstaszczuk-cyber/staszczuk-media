@@ -513,5 +513,19 @@
   "godzina": "19:30",
   "metricool_id": 449108824,
   "metricool_uuid": "8352851952198764193"
+ },
+ {
+  "data": "2026-12-02",
+  "id": 29,
+  "layout": "L10",
+  "photo": "metafory/zdjecia/9511_bw.jpg",
+  "palette": "mono",
+  "font": "bebas",
+  "focus": 40,
+  "tilt": 2,
+  "headline": "Obrażasz się na *rzeczywistość*?",
+  "godzina": "19:30",
+  "spec": "metafory/relacje/2026-12-02.json",
+  "png": "metafory/relacje/2026-12-02.png"
  }
 ]

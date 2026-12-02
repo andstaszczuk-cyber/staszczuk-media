@@ -535,5 +535,20 @@
   "godzina": "12:30",
   "metricool_id": 449108783,
   "metricool_uuid": "-6876099425807810380"
+ },
+ {
+  "data": "2026-12-02",
+  "id": 1263,
+  "zrodlo": "zoom",
+  "layout": "G1",
+  "photo": "art:target",
+  "palette": "black",
+  "font": "bebas",
+  "focus": null,
+  "tilt": -2,
+  "headline": "Zacznij od *końca*",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-02.json",
+  "png": "metafory/teksty/2026-12-02.png"
  }
 ]

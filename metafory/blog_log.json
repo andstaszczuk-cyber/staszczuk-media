@@ -488,5 +488,20 @@
   "layout": "relacja-wpis",
   "palette": "red",
   "uwaga": "relacja i post FB z zadania Nowy wpis na blogu"
+ },
+ {
+  "data": "2026-12-02",
+  "url": "https://andrzejstaszczuk.pl/2026/12/02/strach-przed-zawodami-chce-uciec/",
+  "tytul_wpisu": "Strach przed zawodami: gdy chcesz wycofać się ze startu",
+  "headline": "Chcesz *uciec* przed startem? Przeczytaj, co z tym zrobić.",
+  "layout": "G7",
+  "photo": "art:waves",
+  "palette": "cream",
+  "font": "playfair",
+  "focus": null,
+  "tilt": -2,
+  "godzina": "17:00",
+  "spec": "metafory/blog/2026-12-02.json",
+  "png": "metafory/blog/2026-12-02.png"
  }
 ]
