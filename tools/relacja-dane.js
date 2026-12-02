@@ -10,7 +10,7 @@ const html=`<!doctype html><html><head><meta charset="utf-8"><style>${font}*{mar
 <div style="position:absolute;inset:40px;border:6px solid ${Y};border-radius:40px"></div>
 <div style="position:absolute;left:100px;right:100px;top:${o.top||300}px">
 <span style="display:inline-block;background:${Y};color:#14161C;font:800 32px Pop;letter-spacing:4px;padding:16px 36px;border-radius:999px">${esc(o.kicker)}</span>
-${o.big?`<div style="margin-top:40px;font:800 300px/1 Pop;color:${Y};letter-spacing:-8px">${esc(o.big)}</div><div style="margin-top:20px;font:700 60px/1.2 Pop">${hl(o.bigSub)}</div>`:''}
+${o.big?`<div style="margin-top:40px;font:800 ${o.bigSize||300}px/1 Pop;color:${Y};letter-spacing:-8px">${esc(o.big)}</div><div style="margin-top:20px;font:700 60px/1.2 Pop">${hl(o.bigSub)}</div>`:''}
 ${o.t1||o.hl?`<div style="margin-top:56px;font:800 86px/1.1 Pop">${hl(o.t1)}</div>`:''}
 ${o.sub?`<div style="margin-top:36px;font:600 44px/1.4 Pop;color:rgba(255,255,255,.92)">${hl(o.sub)}</div>`:''}
 ${(o.items||[]).length?`<div style="margin-top:50px;display:grid;gap:30px">${o.items.map(it=>`<div style="display:flex;gap:30px;align-items:center;background:rgba(20,22,28,.45);border-radius:28px;padding:30px 36px"><div style="flex:none;width:250px;font:800 92px/1 Pop;color:${Y}">${esc(it.n)}</div><div style="font:600 40px/1.3 Pop">${hl(it.t)}</div></div>`).join('')}</div>`:''}
