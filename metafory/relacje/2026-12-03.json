@@ -1,0 +1,10 @@
+{
+ "layout": "G2",
+ "svg": "<rect x='120' y='170' width='760' height='500' rx='44' fill='{dark}'/><rect x='160' y='210' width='680' height='420' rx='22' fill='{bg2}'/><circle cx='700' cy='320' r='58' fill='{acc}'/><polygon points='160,630 380,340 520,520 620,430 840,630' fill='{soft}'/><polygon points='160,630 300,470 420,630' fill='{ink}' opacity='.85'/><rect x='440' y='670' width='120' height='60' fill='{dark}'/><rect x='330' y='730' width='340' height='36' rx='18' fill='{dark}'/><circle cx='200' cy='860' r='26' fill='{acc}'/><circle cx='300' cy='860' r='26' fill='{soft}'/><circle cx='400' cy='860' r='26' fill='{soft}'/><rect x='640' y='838' width='220' height='44' rx='22' fill='{soft}'/>",
+ "palette": "cream",
+ "font": "playfair",
+ "tilt": -2,
+ "kicker": "przełącz kanał",
+ "headline": "Film w *głowie*",
+ "body": "Zamartwianie się to tylko film w głowie, który sam sobie puszczasz. Kiedy przyjdą niepokojące myśli, *przełącz kanał i włącz film o górach.*"
+}

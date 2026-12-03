@@ -513,5 +513,20 @@
   "layout": "relacja-wpis",
   "palette": "red",
   "uwaga": "relacja i post FB z zadania Nowy wpis na blogu"
+ },
+ {
+  "data": "2026-12-03",
+  "url": "https://andrzejstaszczuk.pl/2026/12/03/pewnosc-siebie-na-boisku/",
+  "tytul_wpisu": "Pewność siebie na boisku: gdy jeden błąd psuje mecz",
+  "headline": "Jeden *błąd* psuje ci cały mecz? Zobacz, co z tym zrobić.",
+  "layout": "G8",
+  "photo": "art:scale",
+  "palette": "black",
+  "font": "anton",
+  "focus": null,
+  "tilt": 2,
+  "godzina": "17:00",
+  "spec": "metafory/blog/2026-12-03.json",
+  "png": "metafory/blog/2026-12-03.png"
  }
 ]

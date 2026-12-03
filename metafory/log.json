@@ -529,5 +529,19 @@
   "png": "metafory/relacje/2026-12-02.png",
   "metricool_id": 450706654,
   "metricool_uuid": "-901288630450828902"
+ },
+ {
+  "data": "2026-12-03",
+  "id": 30,
+  "layout": "G2",
+  "photo": "svg:film gory",
+  "palette": "cream",
+  "font": "playfair",
+  "focus": null,
+  "tilt": -2,
+  "headline": "Film w *głowie*",
+  "godzina": "19:30",
+  "spec": "metafory/relacje/2026-12-03.json",
+  "png": "metafory/relacje/2026-12-03.png"
  }
 ]
