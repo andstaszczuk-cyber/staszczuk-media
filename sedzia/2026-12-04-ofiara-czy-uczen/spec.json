@@ -1,0 +1,12 @@
+{
+ "brand": "sedzia",
+ "theme": "yellow",
+ "pointStyle": "small",
+ "slides": [
+  {"kind":"cover","style":"icon","icon":"waga","text":"Ofiara czy uczeń?\\n*Wybierz.*","theme":"yellow"},
+  {"kind":"point","title":"Sprawdź, czy ta myśl ci służy","body":"Na ile pomaga mi czuć się tak, jak chcę? Nie szukasz prawdy ostatecznej, tylko myślenia, z którym da się działać.","icon":"glowa"},
+  {"kind":"point","title":"Napisz raport bez oceny","body":"Z czego jestem zadowolony, co następnym razem zrobię inaczej. Bez słowa niesprawiedliwie, same fakty i wnioski.","icon":"notes"},
+  {"kind":"point","title":"Wybierz jedną rzecz","body":"Zamiast szukać winnych poza swoją strefą wpływu, wybierz jedną rzecz, nad którą pracujesz od jutra.","icon":"cel"},
+  {"kind":"end","text":"Jaką *jedną rzecz* zaczniesz robić od jutra?","cta":"Zapisz na trudny moment po decyzji"}
+ ]
+}

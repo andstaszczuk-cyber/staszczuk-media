@@ -1,0 +1,10 @@
+{
+ "bg": "cream",
+ "slides": [
+  {"kind":"cover","layout":"marker","text":"Na podium są *trzy miejsca*.\nNa sport jest miejsce\n*dla każdego*."},
+  {"kind":"point","title":"Podium jest *wąskie*","body":"Trzy miejsca, jedenastu w składzie, garstka na igrzyskach. Sport jednak nie kończy się na tych, którzy tam trafią.","icon":"podium"},
+  {"kind":"point","title":"Sport daje *więcej*","body":"Kondycja, koledzy, radzenie sobie z porażką, praca w zespole, dotrzymywanie umów. To zostaje na lata.","icon":"gift"},
+  {"kind":"point","title":"Radość to *paliwo*","body":"Dziecko, które lubi swój sport, ma największą szansę w nim zostać. Zadbaj, żeby grało dla siebie.","icon":"heart"},
+  {"kind":"end","text":"Co sport już dał twojemu dziecku, a *nie ma nic wspólnego z wynikiem*?","cta":"Zapisz na dzisiejszy wieczór.","icon":"sprout"}
+ ]
+}
