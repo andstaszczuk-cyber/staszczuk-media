@@ -970,5 +970,29 @@
     "art": "waves",
     "metricool_id": 451688238,
     "uuid": "7434305584821650120"
+  },
+  {
+    "data": "2026-12-31",
+    "godzina": "09:00",
+    "kicker": "sylwester z dziećmi",
+    "headline": "Północ *o dwudziestej*",
+    "layout": "G2",
+    "palette": "r_white",
+    "font": "raj",
+    "art": "hourglass",
+    "metricool_id": 453264732,
+    "uuid": "7878610325396147648"
+  },
+  {
+    "data": "2026-12-31",
+    "godzina": "19:30",
+    "kicker": "toast",
+    "headline": "Toast *za wysiłek* dziecka",
+    "layout": "G8",
+    "palette": "r_khaki",
+    "font": "playfair",
+    "art": "stairs",
+    "metricool_id": 453264752,
+    "uuid": "-3461925177629392121"
   }
 ]

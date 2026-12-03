@@ -970,5 +970,29 @@
     "art": "compass",
     "metricool_id": 451688181,
     "uuid": "-3918120085334440146"
+  },
+  {
+    "data": "2026-12-31",
+    "godzina": "09:00",
+    "kicker": "nowy kalendarz",
+    "headline": "Wpisz najpierw *dni wolne*",
+    "layout": "G5",
+    "palette": "s_yellow",
+    "font": "raj",
+    "art": "battery",
+    "metricool_id": 453264668,
+    "uuid": "-6038617554405077748"
+  },
+  {
+    "data": "2026-12-31",
+    "godzina": "19:30",
+    "kicker": "sylwestrowy wieczór",
+    "headline": "Podziękuj sobie *za ten rok*",
+    "layout": "G6",
+    "palette": "s_red",
+    "font": "anton",
+    "art": "mountain",
+    "metricool_id": 453264693,
+    "uuid": "-8771989861590350024"
   }
 ]

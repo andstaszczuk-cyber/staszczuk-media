@@ -970,5 +970,29 @@
     "art": "waves",
     "metricool_id": 451688290,
     "uuid": "-2789569741655031716"
+  },
+  {
+    "data": "2026-12-31",
+    "godzina": "09:00",
+    "kicker": "zabawa i forma",
+    "headline": "Bawisz się *po swojemu*",
+    "layout": "G2",
+    "palette": "p_grafit",
+    "font": "anton",
+    "art": "compass",
+    "metricool_id": 453264785,
+    "uuid": "-6676784821108454691"
+  },
+  {
+    "data": "2026-12-31",
+    "godzina": "19:30",
+    "kicker": "przed nowym sezonem",
+    "headline": "Nowy sezon *ma prawo* stresować",
+    "layout": "G7",
+    "palette": "p_zolty",
+    "font": "raj",
+    "art": "pulse",
+    "metricool_id": 453264808,
+    "uuid": "-8800021648883957590"
   }
 ]

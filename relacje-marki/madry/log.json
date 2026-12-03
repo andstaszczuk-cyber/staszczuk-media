@@ -970,5 +970,29 @@
     "art": "gauge",
     "metricool_id": 451688349,
     "uuid": "-204564135998633808"
+  },
+  {
+    "data": "2026-12-31",
+    "godzina": "09:00",
+    "kicker": "huk fajerwerków",
+    "headline": "Zadbaj *o swoje uszy*",
+    "layout": "G5",
+    "palette": "m_ciemny",
+    "font": "bebas",
+    "art": "waves",
+    "metricool_id": 453264844,
+    "uuid": "2123757672770849883"
+  },
+  {
+    "data": "2026-12-31",
+    "godzina": "19:30",
+    "kicker": "koniec roku",
+    "headline": "Z czego jesteś *dumny*?",
+    "layout": "G7",
+    "palette": "m_roz",
+    "font": "raj",
+    "art": "mountain",
+    "metricool_id": 453264867,
+    "uuid": "2879951729916332266"
   }
 ]
