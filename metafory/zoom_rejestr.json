@@ -1,5 +1,5 @@
 {
- "ostatnio_do": "2026-12-03T09:45:00Z",
+ "ostatnio_do": "2026-12-04T09:50:00Z",
  "spotkania": [
   {
    "uuid": "04C47BC7-7427-4DC9-81FB-9F764243DDE5",
@@ -813,6 +813,38 @@
    "uuid": "18626478-B764-4087-9A7E-56CE9865B66D",
    "data": "2026-12-03",
    "temat": "spotkanie wstępne",
+   "dodano_mysli": 0,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "0C3FA845-6B03-4577-8FB3-D06E55D5EA2E",
+   "data": "2026-12-03",
+   "temat": "konsultacja",
+   "dodano_mysli": 0,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "1242CDE6-63EC-469F-985D-2871E9D25223",
+   "data": "2026-12-03",
+   "temat": "konsultacja",
+   "dodano_mysli": 3,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "DF3F7DA1-2F8B-42B5-89FC-2F869C822179",
+   "data": "2026-12-04",
+   "temat": "konsultacja",
+   "dodano_mysli": 2,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "8799E8F1-3816-43D1-B082-144F73AAB26C",
+   "data": "2026-12-04",
+   "temat": "konsultacja",
    "dodano_mysli": 0,
    "dodano_metafor": 0,
    "status": "przetworzone"

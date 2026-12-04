@@ -1,0 +1,10 @@
+{
+ "layout": "G6",
+ "svg": "<g transform='translate(10,150) scale(.8)'><path d='M500 170 C380 170 320 270 320 400 L320 560 L240 660 L760 660 L680 560 L680 400 C680 270 620 170 500 170Z' fill='{acc}'/><rect x='240' y='640' width='520' height='44' rx='22' fill='{dark}'/><circle cx='500' cy='750' r='62' fill='{ink}'/><circle cx='500' cy='135' r='32' fill='{soft}'/><path d='M230 330 Q150 410 230 490' stroke='{ink}' stroke-width='30' fill='none' stroke-linecap='round'/><path d='M770 330 Q850 410 770 490' stroke='{ink}' stroke-width='30' fill='none' stroke-linecap='round'/><path d='M150 280 Q40 410 150 540' stroke='{soft}' stroke-width='30' fill='none' stroke-linecap='round'/><path d='M850 280 Q960 410 850 540' stroke='{soft}' stroke-width='30' fill='none' stroke-linecap='round'/></g>",
+ "palette": "black",
+ "font": "raj",
+ "tilt": -2,
+ "kicker": "alarm",
+ "headline": "Po co ci *strach*?",
+ "body": "Wyobraź sobie, że biegnie na ciebie niedźwiedź, a ty nie czujesz strachu i myślisz o kolorze jego sierści. Strach mówi: uważaj, reaguj. *I po to właśnie jest.*"
+}

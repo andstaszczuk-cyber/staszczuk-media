@@ -307,7 +307,7 @@
   "ocena": null,
   "tekst": "Wyobrażaj sobie codziennie kilka minut, jak wykonujesz swoje zadanie. Mózg dostaje wtedy jasną informację, że to umiesz.",
   "zrodlo": "zoom 2026-10-29",
-  "uzyta": null
+  "uzyta": "2026-12-04"
  },
  {
   "id": 1251,
@@ -13304,6 +13304,56 @@
   "ocena": null,
   "tekst": "Kto nie wierzy, że coś da się zrobić, nawet nie próbuje. Kto wierzy, że się da, podejmuje wysiłek i szuka rozwiązań.",
   "zrodlo": "zoom 2026-12-01",
+  "uzyta": null
+ },
+ {
+  "id": 1335,
+  "nr_banku": null,
+  "temat": "nawyki",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Zacznij od bardzo małego progu wejścia, na przykład od krótkiego biegu albo minuty ćwiczenia. Powtarzaj go, a dopiero potem zwiększaj.",
+  "zrodlo": "zoom 2026-12-04",
+  "uzyta": null
+ },
+ {
+  "id": 1336,
+  "nr_banku": null,
+  "temat": "emocje",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Pozwól emocjom wyregulować się samoistnie. Jednemu zajmie to kilka godzin, innemu kilka dni. Z trudną rozmową poczekaj, aż opadną, zamiast zaczynać ją w pierwszej chwili.",
+  "zrodlo": "zoom 2026-12-04",
+  "uzyta": null
+ },
+ {
+  "id": 1337,
+  "nr_banku": null,
+  "temat": "cele",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Stabilizacja za kilka lat sama się nie zrobi. Jeśli wiesz, jak chcesz żyć, zadbaj o to już dziś i zaplanuj w tygodniu czas na to, co do tego prowadzi.",
+  "zrodlo": "zoom 2026-12-03",
+  "uzyta": null
+ },
+ {
+  "id": 1338,
+  "nr_banku": null,
+  "temat": "działanie",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Chcesz zagrywać lepiej, ale tego nie ćwiczysz? Wolę, żebyś mniej rozmyślał, a więcej trenował. Myślenie ma się kończyć działaniem.",
+  "zrodlo": "zoom 2026-12-03",
+  "uzyta": null
+ },
+ {
+  "id": 1339,
+  "nr_banku": null,
+  "temat": "oczekiwania",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Jeśli czujesz, że to ty masz naprawić atmosferę w zespole, to oczekiwanie może cię przytłoczyć. Nie jesteś cudotwórcą, więc sprawdź, na co masz wpływ.",
+  "zrodlo": "zoom 2026-12-03",
   "uzyta": null
  }
 ]

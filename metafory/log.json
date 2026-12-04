@@ -545,5 +545,19 @@
   "png": "metafory/relacje/2026-12-03.png",
   "metricool_id": 452256287,
   "metricool_uuid": "7526798582876685353"
+ },
+ {
+  "data": "2026-12-04",
+  "id": 32,
+  "layout": "G6",
+  "photo": "svg:alarm dzwonek",
+  "palette": "black",
+  "font": "raj",
+  "focus": null,
+  "tilt": -2,
+  "headline": "Po co ci *strach*?",
+  "godzina": "19:30",
+  "spec": "metafory/relacje/2026-12-04.json",
+  "png": "metafory/relacje/2026-12-04.png"
  }
 ]

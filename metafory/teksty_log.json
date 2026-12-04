@@ -569,5 +569,20 @@
   "png": "metafory/teksty/2026-12-03.png",
   "metricool_id": 452256229,
   "metricool_uuid": "-3918238297963478316"
+ },
+ {
+  "data": "2026-12-04",
+  "id": 1264,
+  "zrodlo": "zoom",
+  "layout": "G4",
+  "photo": "art:bubbles",
+  "palette": "cream",
+  "font": "bebas",
+  "focus": null,
+  "tilt": 2,
+  "headline": "Trening w *głowie*",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-04.json",
+  "png": "metafory/teksty/2026-12-04.png"
  }
 ]
