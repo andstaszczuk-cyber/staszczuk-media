@@ -1,0 +1,11 @@
+{
+ "layout": "G8",
+ "palette": "s_yellow",
+ "font": "raj",
+ "art": "scale",
+ "kicker": "lista na nowy rok",
+ "headline": "Z czego *zrezygnujesz* w tym roku?",
+ "body": "Postanowienia zwykle dokładają: więcej biegania, więcej meczów, więcej analizy. Spróbuj odwrotnie i wybierz jedną rzecz, którą odpuszczasz, na przykład przeglądanie ocen innych sędziów późnym wieczorem.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}

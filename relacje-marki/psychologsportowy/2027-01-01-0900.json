@@ -1,0 +1,11 @@
+{
+ "layout": "G8",
+ "palette": "p_grafit",
+ "font": "playfair",
+ "art": "bars",
+ "kicker": "kalendarz startów",
+ "headline": "Nie każdy start *jest finałem*",
+ "body": "Rozpisując starty na nowy rok, zaznacz, które są najważniejsze, a które traktujesz jak trening. Pobudzenie idzie za rangą, więc nie musisz przeżywać każdego startu tak samo.",
+ "handle": "@psychologsportowy",
+ "showHandle": true
+}

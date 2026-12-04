@@ -1,0 +1,11 @@
+{
+ "layout": "G4",
+ "palette": "r_khaki",
+ "font": "bebas",
+ "art": "compass",
+ "kicker": "postanowienie rodzica",
+ "headline": "Jedno *zdanie mniej* po meczu",
+ "body": "Zamiast postanowień dla dziecka wybierz jedno dla siebie. Na przykład: w samochodzie po meczu najpierw pytam, potem mówię. Dzieci uczą się zmiany, patrząc, jak robią ją dorośli.",
+ "handle": "@sportowarodzina",
+ "showHandle": true
+}
