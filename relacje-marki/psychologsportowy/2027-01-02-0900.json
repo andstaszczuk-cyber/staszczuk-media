@@ -1,0 +1,11 @@
+{
+ "layout": "G5",
+ "palette": "p_grafit",
+ "font": "raj",
+ "art": "target",
+ "kicker": "lista startowa",
+ "headline": "Lista startowa *poczeka*",
+ "body": "Sprawdzanie, kto się zapisał na zawody, rzadko coś ci daje. Rywali i tak nie wybierasz. Zamiast przeglądać listę, zapisz jedno zadanie, które chcesz zrobić na starcie.",
+ "handle": "@psychologsportowy",
+ "showHandle": true
+}

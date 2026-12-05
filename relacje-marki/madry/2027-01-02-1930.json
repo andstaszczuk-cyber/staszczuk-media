@@ -1,0 +1,11 @@
+{
+ "layout": "G3",
+ "palette": "m_jasny",
+ "font": "raj",
+ "art": "bubbles",
+ "kicker": "pytania do trenera",
+ "headline": "Zapytaj, *po co* to ćwiczenie",
+ "body": "Nie wiesz, po co robicie jakieś ćwiczenie? Zapytaj trenera. Kiedy rozumiesz cel, łatwiej ci się skupić i robisz je dokładniej. Dobre pytanie bardzo pomaga w nauce.",
+ "handle": "@madrysport.pl",
+ "showHandle": true
+}

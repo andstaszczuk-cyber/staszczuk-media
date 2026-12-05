@@ -1,0 +1,11 @@
+{
+ "layout": "G3",
+ "palette": "r_white",
+ "font": "playfair",
+ "art": "bars",
+ "kicker": "nowy kalendarz",
+ "headline": "Wspólny *kalendarz* na rundę",
+ "body": "Usiądźcie razem nad kalendarzem: treningi, mecze, sprawdziany, urodziny babci. Kiedy dziecko widzi cały tydzień, łatwiej mu się zorganizować i mniej spraw spada na ostatnią chwilę.",
+ "handle": "@sportowarodzina",
+ "showHandle": true
+}
