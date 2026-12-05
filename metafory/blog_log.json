@@ -555,5 +555,20 @@
   "png": "metafory/blog/2026-12-04.png",
   "metricool_id": 453834811,
   "metricool_uuid": "-156341911408458684"
+ },
+ {
+  "data": "2026-12-05",
+  "url": "https://andrzejstaszczuk.pl/2026/12/05/strach-przed-przeciwnikiem/",
+  "tytul_wpisu": "Boję się rywala. Jak przestać demonizować przeciwnika",
+  "headline": "Robisz z rywala *potwora*? Podpowiadam, jak to zmienić.",
+  "layout": "G1",
+  "photo": "art:mirror",
+  "palette": "cream",
+  "font": "raj",
+  "focus": null,
+  "tilt": 2,
+  "godzina": "17:00",
+  "spec": "metafory/blog/2026-12-05.json",
+  "png": "metafory/blog/2026-12-05.png"
  }
 ]

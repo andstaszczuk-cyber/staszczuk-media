@@ -1,5 +1,5 @@
 {
- "ostatnio_do": "2026-12-04T09:50:00Z",
+ "ostatnio_do": "2026-12-05T09:50:00Z",
  "spotkania": [
   {
    "uuid": "04C47BC7-7427-4DC9-81FB-9F764243DDE5",
@@ -846,6 +846,22 @@
    "data": "2026-12-04",
    "temat": "konsultacja",
    "dodano_mysli": 0,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "55D0CEBA-8D5B-4CC5-B388-5714E1CA0145",
+   "data": "2026-12-04",
+   "temat": "konsultacja",
+   "dodano_mysli": 1,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "44A65C39-1C4E-4CFC-941A-C2150CA32EF6",
+   "data": "2026-12-04",
+   "temat": "konsultacja",
+   "dodano_mysli": 2,
    "dodano_metafor": 0,
    "status": "przetworzone"
   }

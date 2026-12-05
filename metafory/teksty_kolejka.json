@@ -757,7 +757,7 @@
   "ocena": 3,
   "tekst": "Kiedy skupiasz się na tym, żeby robić swoje, a nie na ocenianiu, jak to robisz, rezultaty są zdecydowanie lepsze.",
   "zrodlo": "bank",
-  "uzyta": null
+  "uzyta": "2026-12-05"
  },
  {
   "id": 16,
@@ -13354,6 +13354,36 @@
   "ocena": null,
   "tekst": "Jeśli czujesz, że to ty masz naprawić atmosferę w zespole, to oczekiwanie może cię przytłoczyć. Nie jesteś cudotwórcą, więc sprawdź, na co masz wpływ.",
   "zrodlo": "zoom 2026-12-03",
+  "uzyta": null
+ },
+ {
+  "id": 1340,
+  "nr_banku": null,
+  "temat": "kariera i decyzje",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Niezależnie od tego, czy grasz, czy siedzisz na ławce, i tak się rozwijasz: technicznie, taktycznie, fizycznie i mentalnie. Ten rozwój idzie z tobą, gdziekolwiek będziesz.",
+  "zrodlo": "zoom 2026-12-04",
+  "uzyta": null
+ },
+ {
+  "id": 1341,
+  "nr_banku": null,
+  "temat": "kariera i decyzje",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Zanim zdecydujesz, co dalej, dopisz sobie kolejne opcje. Nie muszą być idealne, ważne, żebyś miał z czego wybierać, bo wtedy wybierasz, a nie tylko reagujesz.",
+  "zrodlo": "zoom 2026-12-04",
+  "uzyta": null
+ },
+ {
+  "id": 1342,
+  "nr_banku": null,
+  "temat": "motywacja",
+  "typ": "pytanie",
+  "ocena": null,
+  "tekst": "Mówisz mi o wynikach? A co ci ostatnio przyniosło radość? Gdzie poczułeś, że jest fajnie? Od tego warto zacząć, bo to też trzyma cię w sporcie.",
+  "zrodlo": "zoom 2026-12-04",
   "uzyta": null
  }
 ]

@@ -561,5 +561,19 @@
   "png": "metafory/relacje/2026-12-04.png",
   "metricool_id": 453834841,
   "metricool_uuid": "-7722965975136645955"
+ },
+ {
+  "data": "2026-12-05",
+  "id": 33,
+  "layout": "L4",
+  "photo": "metafory/zdjecia/9466_kolor.jpg",
+  "palette": "red",
+  "font": "playfair",
+  "focus": 30,
+  "tilt": -2,
+  "headline": "Utrzymujesz *darmozjada*",
+  "godzina": "19:30",
+  "spec": "metafory/relacje/2026-12-05.json",
+  "png": "metafory/relacje/2026-12-05.png"
  }
 ]
