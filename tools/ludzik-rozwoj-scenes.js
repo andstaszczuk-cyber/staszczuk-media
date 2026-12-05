@@ -33,3 +33,10 @@ const SC2={
  endp(l,d){const T=1.0,n=3+Math.floor(l/T);pushup(260,GY,1,Math.abs(Math.sin(l/T*Math.PI)));counter(n,820,1080,'pompki')}
 };
 const _scene0=scene;scene=function(k,l,d){if(SC2[k])return SC2[k](l,d);_scene0(k,l,d)};
+// Napisy: *żółte*, _pochylone_ (myśli zawodnika). Nadpisuje txt z biblioteki.
+txt=function(s,a,dy){x.globalAlpha=a;x.textAlign='left';x.textBaseline='alphabetic';const FN=it=>(it?'italic ':'')+'800 70px Pop';
+ const words=[];let yel=false,it=false;for(const part of s.split('*')){part.split(' ').forEach((w,j)=>{if(!w)return;let o=w;const st=o.startsWith('_');if(st){o=o.slice(1);it=true}const en=/_[?.,!:]*$/.test(o);if(en)o=o.replace(/_([?.,!:]*)$/,'$1');const wi=it;if(en)it=false;
+  if(j==0&&/^[?.,!:]/.test(o)&&words.length&&!part.startsWith(' ')){words[words.length-1].push([o,yel,wi])}else words.push([o,yel,wi])});yel=!yel}
+ const mw=(t,i)=>{x.font=FN(i);return x.measureText(t).width};const wl=w=>mw(w[0],w[2])+(w[3]?mw(w[3][0],w[3][2]):0);
+ const lines=[[]];let lw=0;const maxW=900,sp=mw(' ',false);for(const w of words){const ww=wl(w);if(lw+ww>maxW&&lines[lines.length-1].length){lines.push([]);lw=0}lines[lines.length-1].push(w);lw+=ww+sp}
+ const LH=86,y0=330+dy;lines.forEach((ln,i)=>{const tw=ln.reduce((s,w)=>s+wl(w),0)+sp*(ln.length-1);let xx=W/2-tw/2;for(const w of ln){x.font=FN(w[2]);x.fillStyle=w[1]?Y:WH;x.fillText(w[0],xx,y0+i*LH);let ex=x.measureText(w[0]).width;if(w[3]){x.font=FN(w[3][2]);x.fillStyle=w[3][1]?Y:WH;x.fillText(w[3][0],xx+ex,y0+i*LH);ex+=x.measureText(w[3][0]).width}xx+=ex+sp}});x.globalAlpha=1};

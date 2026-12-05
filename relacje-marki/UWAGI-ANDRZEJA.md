@@ -11,3 +11,9 @@
 - 26.11.2026: NIE dawaj rozwiązań na relacji z bloga (items puste, bez ramki z punktami). Zostaje: etykieta, tytuł-haczyk, podtytuł-pytanie, pytanie o siłę na zmianę i pigułka z adresem bloga (ctaBottom ok. 620, przy 4-linijkowym tytule 560). Rozwiązania są na blogu.
 - 26.11.2026: tytuł główny niżej (titleShift 240), napis z adresem niżej (ctaBottom ok. 430, przy krótkim tytule 470, przy 4 linijkach 380).
 - 28.11.2026 (rolka ludzik przetrenowanie): Andrzej chce na start konkretnej scenki z życia zawodnika (ciało mówi dość, głowa no pain, no gain), pokazania mechanizmu obrazem (powtórzenia = produkcja zmęczenia: licznik + paski zmęczenie/forma) i pełnej listy wskaźników zamiast kilku przykładów.
+
+## Rolka z ludzikiem Trzy pompki (5.12.2026)
+- Bez dwukropków w napisach na ekranie: łączy spójnikami (czyli, i, lepiej...).
+- Myśl zawodnika pochyłą czcionką (w specyfikacji _tak_).
+- Ton doradczy: Lepiej skorzystać z..., Nie ma sensu pytać...
+- Nazwisko autora badań tylko w opisie, nie na ekranie.
