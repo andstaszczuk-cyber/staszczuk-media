@@ -1018,5 +1018,29 @@
   "art": "scale",
   "metricool_id": 454778638,
   "uuid": "4308552128910478452"
+ },
+ {
+  "data": "2027-01-02",
+  "godzina": "09:00",
+  "kicker": "przygotowanie do rundy",
+  "headline": "Poznaj drużyny *przed rundą*",
+  "layout": "G7",
+  "palette": "s_red",
+  "font": "bebas",
+  "art": "target",
+  "metricool_id": 455826885,
+  "uuid": "1241122803109677135"
+ },
+ {
+  "data": "2027-01-02",
+  "godzina": "19:30",
+  "kicker": "sobotni wieczór",
+  "headline": "Wycisz *grupę sędziowską*",
+  "layout": "G4",
+  "palette": "s_dark",
+  "font": "anton",
+  "art": "waves",
+  "metricool_id": 455826898,
+  "uuid": "-576021902536585578"
  }
 ]
