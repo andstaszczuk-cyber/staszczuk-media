@@ -1,0 +1,12 @@
+{"tytul":"Trzy pompki","sceny":[
+{"czas":6,"tekst":"Dziś potrafisz zrobić tylko *trzy pompki*?","rys":"push"},
+{"czas":6,"tekst":"To nie znaczy, że jesteś *trzypompkowcem* i taki musisz umrzeć.","rys":"label"},
+{"czas":7,"tekst":"Tak myśli głowa z *nastawieniem na trwałość*: masz tyle, ile dostałeś, i koniec.","rys":"jar"},
+{"czas":7,"tekst":"Carol Dweck nazywa drugą drogę *nastawieniem na rozwój*: jeszcze nie potrafię, ale się nauczę.","rys":"sprout"},
+{"czas":7,"tekst":"Trenujesz *ciało*: dziś trzy pompki, za miesiąc osiem, za trzy miesiące piętnaście.","rys":"grow"},
+{"czas":7,"tekst":"Trenujesz *umysł*: uwagę, emocje i to, co mówisz do siebie przed startem.","rys":"mind"},
+{"czas":6,"tekst":"Trenujesz *rzemiosło*: technikę, taktykę i czytanie gry.","rys":"craft"},
+{"czas":6,"tekst":"Popełniłeś błąd? To *informacja*, co poprawić na kolejnym treningu.","rys":"fall"},
+{"czas":6,"tekst":"Ktoś jest lepszy od Ciebie? To *inspiracja*, co możesz wziąć dla siebie.","rys":"insp"},
+{"czas":6,"tekst":"Zamiast pytać, czy masz talent, zapytaj: *co dziś mogę poćwiczyć?*","rys":"q"},
+{"czas":5,"tekst":"Skup się na *procesie*.","rys":"endp"}]}

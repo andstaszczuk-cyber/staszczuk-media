@@ -24,6 +24,8 @@ const fontCss = ['400', '600', '700', '800'].map(w => `
 @font-face{font-family:Pop;font-weight:${w};src:url(${F(`poppins/files/poppins-latin-${w}-normal.woff2`)}) format('woff2')}`).join('\n');
 
 const FIG = {
+  9: `<circle cx="22" cy="128" r="10"/><line x1="34" y1="134" x2="96" y2="156"/><line x1="40" y1="136" x2="44" y2="160"/>
+      <rect x="112" y="138" width="16" height="22"/><rect x="138" y="118" width="16" height="42"/><rect x="164" y="84" width="16" height="76" stroke="${Y}" fill="${Y}"/>`,
   7: `<line x1="62" y1="112" x2="186" y2="112"/><line x1="74" y1="112" x2="74" y2="160"/><line x1="174" y1="112" x2="174" y2="160"/>
       <circle cx="104" cy="100" r="9"/><circle cx="124" cy="100" r="9"/><line x1="113" y1="100" x2="115" y2="100"/>
       <g stroke="${Y}"><circle cx="146" cy="100" r="9"/><circle cx="166" cy="100" r="9"/><line x1="155" y1="100" x2="157" y2="100"/></g>
