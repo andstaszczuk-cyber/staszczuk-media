@@ -24,6 +24,8 @@ const fontCss = ['400', '600', '700', '800'].map(w => `
 @font-face{font-family:Pop;font-weight:${w};src:url(${F(`poppins/files/poppins-latin-${w}-normal.woff2`)}) format('woff2')}`).join('\n');
 
 const FIG = {
+  10: `<polyline points="20,160 60,160 60,132 100,132 100,104 140,104 140,76 180,76" fill="none"/><line x1="170" y1="76" x2="170" y2="30"/><polygon points="170,30 196,40 170,50" fill="${Y}" stroke="${Y}"/>
+      <circle cx="40" cy="104" r="9"/><line x1="40" y1="113" x2="40" y2="138"/><line x1="40" y1="138" x2="32" y2="160"/><line x1="40" y1="138" x2="50" y2="160"/><line x1="40" y1="120" x2="54" y2="110"/>`,
   9: `<circle cx="22" cy="128" r="10"/><line x1="34" y1="134" x2="96" y2="156"/><line x1="40" y1="136" x2="44" y2="160"/>
       <rect x="112" y="138" width="16" height="22"/><rect x="138" y="118" width="16" height="42"/><rect x="164" y="84" width="16" height="76" stroke="${Y}" fill="${Y}"/>`,
   7: `<line x1="62" y1="112" x2="186" y2="112"/><line x1="74" y1="112" x2="74" y2="160"/><line x1="174" y1="112" x2="174" y2="160"/>
