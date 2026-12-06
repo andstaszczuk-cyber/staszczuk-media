@@ -1,0 +1,11 @@
+{
+ "layout": "G6",
+ "palette": "p_zolty",
+ "font": "anton",
+ "art": "stairs",
+ "kicker": "nowy zeszyt",
+ "headline": "Pierwsza strona *nowego zeszytu*",
+ "body": "Nowy rok to dobry moment na nowy zeszyt treningowy. Na pierwszej stronie zapisz trzy rzeczy, które już umiesz. Kiedy w lutym przyjdzie gorszy tydzień, będziesz miał do czego wrócić.",
+ "handle": "@psychologsportowy",
+ "showHandle": true
+}
