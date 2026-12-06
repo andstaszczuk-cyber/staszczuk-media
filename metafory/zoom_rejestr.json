@@ -1,5 +1,5 @@
 {
- "ostatnio_do": "2026-12-05T09:50:00Z",
+ "ostatnio_do": "2026-12-06T09:45:00Z",
  "spotkania": [
   {
    "uuid": "04C47BC7-7427-4DC9-81FB-9F764243DDE5",
@@ -862,6 +862,30 @@
    "data": "2026-12-04",
    "temat": "konsultacja",
    "dodano_mysli": 2,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "D84B46C2-4746-4DD7-8BBB-C17F5FAA4199",
+   "data": "2026-12-05",
+   "temat": "rozmowa o pracy i trenerze",
+   "dodano_mysli": 0,
+   "dodano_metafor": 0,
+   "status": "pominiete"
+  },
+  {
+   "uuid": "5E092D5E-DDD9-407F-9BE9-378911D80FDB",
+   "data": "2026-12-05",
+   "temat": "konsultacja",
+   "dodano_mysli": 2,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "F86E5525-CA3D-49CA-AB5B-157EE78CD98F",
+   "data": "2026-12-05",
+   "temat": "konsultacja",
+   "dodano_mysli": 1,
    "dodano_metafor": 0,
    "status": "przetworzone"
   }

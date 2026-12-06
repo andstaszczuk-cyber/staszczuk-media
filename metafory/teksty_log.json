@@ -603,5 +603,20 @@
   "png": "metafory/teksty/2026-12-05.png",
   "metricool_id": 455221961,
   "metricool_uuid": "2499240425857303867"
+ },
+ {
+  "data": "2026-12-06",
+  "id": 1251,
+  "zrodlo": "zoom",
+  "layout": "G6",
+  "photo": "art:pulse",
+  "palette": "red",
+  "font": "raj",
+  "focus": null,
+  "tilt": -2,
+  "headline": "Radość to *umiejętność*",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-06.json",
+  "png": "metafory/teksty/2026-12-06.png"
  }
 ]

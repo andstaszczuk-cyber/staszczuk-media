@@ -1,0 +1,10 @@
+{
+ "layout": "G1",
+ "svg": "<circle cx='190' cy='500' r='150' fill='{ink}'/><circle cx='810' cy='500' r='150' fill='{acc}'/><path d='M380 430 H620' stroke='{soft}' stroke-width='30' stroke-linecap='round' opacity='.6'/><path d='M580 390 L625 430 L580 470' stroke='{soft}' stroke-width='30' fill='none' stroke-linecap='round' stroke-linejoin='round' opacity='.6'/><path d='M620 580 H380' stroke='{acc}' stroke-width='38' stroke-linecap='round'/><path d='M420 540 L375 580 L420 620' stroke='{acc}' stroke-width='38' fill='none' stroke-linecap='round' stroke-linejoin='round'/>",
+ "palette": "cream",
+ "font": "playfair",
+ "tilt": -2,
+ "kicker": "odwróć pytanie",
+ "headline": "Kto kogo *lubi*?",
+ "body": "Wchodzisz do pomieszczenia i myślisz: czy ci ludzie mnie lubią? Zapytaj odwrotnie: czy ja lubię tych ludzi? *Wtedy to ty też oceniasz, a nie tylko czekasz na ocenę.*"
+}

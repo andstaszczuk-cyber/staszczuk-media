@@ -317,7 +317,7 @@
   "ocena": null,
   "tekst": "Czerpanie radości z gry to kompetencja. Póki nie nazwiesz precyzyjnie, co ci sprawia radość w sporcie, nie będziesz wiedział, jak ją rozpoznać.",
   "zrodlo": "zoom 2026-10-27",
-  "uzyta": null
+  "uzyta": "2026-12-06"
  },
  {
   "id": 1252,
@@ -13384,6 +13384,36 @@
   "ocena": null,
   "tekst": "Mówisz mi o wynikach? A co ci ostatnio przyniosło radość? Gdzie poczułeś, że jest fajnie? Od tego warto zacząć, bo to też trzyma cię w sporcie.",
   "zrodlo": "zoom 2026-12-04",
+  "uzyta": null
+ },
+ {
+  "id": 1343,
+  "nr_banku": null,
+  "temat": "pewność siebie",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Nie ma gwarancji, że ci wyjdzie, ale i tak możesz być z siebie zadowolony. Jedziesz z konkretnymi założeniami, realizujesz je i to wystarcza, żeby wrócić zadowolonym niezależnie od wyniku.",
+  "zrodlo": "zoom 2026-12-05",
+  "uzyta": null
+ },
+ {
+  "id": 1344,
+  "nr_banku": null,
+  "temat": "cele i proces",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Zobowiązuj się do procesu i do działania, a nie do wyniku. Reguła konsekwencji naprawdę pomaga, ale tylko wtedy, gdy zobowiązujesz się do tego, co robisz.",
+  "zrodlo": "zoom 2026-12-05",
+  "uzyta": null
+ },
+ {
+  "id": 1345,
+  "nr_banku": null,
+  "temat": "ocena siebie",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Oceniasz siebie w porównaniu z wyobrażeniem o sobie, a nie z tym, co jest możliwe w twojej sytuacji. Im dłużej te dwa obrazy się nie spotykają, tym dłużej jesteś sfrustrowany.",
+  "zrodlo": "zoom 2026-12-05",
   "uzyta": null
  }
 ]

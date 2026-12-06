@@ -572,5 +572,20 @@
   "png": "metafory/blog/2026-12-05.png",
   "metricool_id": 455221980,
   "metricool_uuid": "9080646626151056826"
+ },
+ {
+  "data": "2026-12-06",
+  "url": "https://andrzejstaszczuk.pl/2026/12/06/stres-w-zoladku-przed-zawodami/",
+  "tytul_wpisu": "Rano w dniu zawodów nie mogę nic przełknąć. Co robić ze stresem w żołądku",
+  "headline": "Ściska cię *żołądek* przed startem? Sprawdź, dlaczego.",
+  "layout": "L6",
+  "photo": "metafory/zdjecia/9412_kolor.jpg",
+  "palette": "black",
+  "font": "bebas",
+  "focus": 40,
+  "tilt": 2,
+  "godzina": "17:00",
+  "spec": "metafory/blog/2026-12-06.json",
+  "png": "metafory/blog/2026-12-06.png"
  }
 ]

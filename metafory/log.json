@@ -577,5 +577,19 @@
   "png": "metafory/relacje/2026-12-05.png",
   "metricool_id": 455221988,
   "metricool_uuid": "-7791864379162211395"
+ },
+ {
+  "data": "2026-12-06",
+  "id": 31,
+  "layout": "G1",
+  "photo": "svg:dwie strzalki lubienie",
+  "palette": "cream",
+  "font": "playfair",
+  "focus": null,
+  "tilt": -2,
+  "headline": "Kto kogo *lubi*?",
+  "godzina": "19:30",
+  "spec": "metafory/relacje/2026-12-06.json",
+  "png": "metafory/relacje/2026-12-06.png"
  }
 ]
