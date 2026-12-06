@@ -1,0 +1,12 @@
+{
+ "brand": "sedzia",
+ "theme": "dark",
+ "pointStyle": "big",
+ "slides": [
+  {"kind":"cover","scene":"bench_talk","text":"Nic się nie wydarzyło,\\na już *katastrofa*.","theme":"photo"},
+  {"kind":"point","title":"Nazwij tę myśl","body":"O, pan Katastrofa się odezwał. Z dystansem łatwiej wrócić do planu.","icon":"dymek"},
+  {"kind":"point","title":"Zapytaj: skąd to wiem?","body":"Szukaj faktów, nie przypuszczeń. Resztę dopisał mózg.","icon":"oko"},
+  {"kind":"point","title":"Odwróć pytanie","body":"A co, jeśli pójdzie mi świetnie? Odpowiedz na nie równie konkretnie.","icon":"usmiech"},
+  {"kind":"end","text":"Którą z tych rzeczy zrobisz *przed najbliższym meczem*?","cta":"Zapisz i wróć przed kolejnym meczem"}
+ ]
+}
