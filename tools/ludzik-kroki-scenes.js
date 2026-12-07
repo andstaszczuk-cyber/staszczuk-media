@@ -7,7 +7,7 @@ function stairs(a){const sv=x.globalAlpha;x.globalAlpha*=a;const sw=(ST.x1-ST.x0
  flag(ST.x1-40,GY-(ST.n-1)*sh);x.globalAlpha=sv}
 function flag(fx,fy){line([[fx,fy],[fx,fy-170]],WH,8);x.fillStyle=Y;x.beginPath();x.moveTo(fx,fy-170);x.lineTo(fx+110,fy-135);x.lineTo(fx,fy-100);x.fill()}
 function mountain(a){const sv=x.globalAlpha;x.globalAlpha*=a;x.fillStyle='rgba(255,255,255,.18)';x.beginPath();x.moveTo(320,GY);x.lineTo(660,800);x.lineTo(990,GY);x.fill();x.strokeStyle=WH;x.lineWidth=8;x.stroke();flag(660,800);
- x.fillStyle=WH;x.font='800 34px Pop';x.textAlign='center';x.fillText('MISTRZOSTWO',660,600);x.globalAlpha=sv}
+ x.fillStyle=WH;x.font='800 34px Pop';x.textAlign='center';x.fillText('MISTRZOSTWO',660,1000);x.globalAlpha=sv}
 function meter(v,lab){x.strokeStyle=WH;x.lineWidth=8;rr(900,860,90,460,20);x.stroke();const h=420*cl(v);x.fillStyle=v<0.35?'#FFFFFF':Y;rr(910,1310-h,70,h,14);x.fill();
  x.save();x.translate(870,1090);x.rotate(-Math.PI/2);x.fillStyle=WH;x.font='800 32px Pop';x.textAlign='center';x.fillText(lab,0,0);x.restore()}
 const SC3={
