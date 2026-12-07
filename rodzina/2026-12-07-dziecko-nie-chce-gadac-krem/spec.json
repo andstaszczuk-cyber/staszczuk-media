@@ -1,0 +1,35 @@
+{
+ "bg": "cream",
+ "slides": [
+  {
+   "kind": "cover",
+   "layout": "doodle",
+   "icon": "door",
+   "text": "Milczenie po meczu to *nie foch*.\nTo *przetwarzanie*."
+  },
+  {
+   "kind": "point",
+   "title": "Daj znać, że *jesteś*",
+   "body": "Jedno zdanie: jak będziesz chciał pogadać, jestem. I naprawdę bądź, bez dopytywania co kwadrans.",
+   "icon": "hug"
+  },
+  {
+   "kind": "point",
+   "title": "Daj *czas*",
+   "body": "Rozmowa często przychodzi później: przy kolacji, w drodze do szkoły, w przypadkowym momencie.",
+   "icon": "clock"
+  },
+  {
+   "kind": "point",
+   "title": "Rozmawiajcie *obok siebie*",
+   "body": "Samochód, spacer z psem, wspólne gotowanie. Nie trzeba patrzeć sobie w oczy.",
+   "icon": "car"
+  },
+  {
+   "kind": "end",
+   "text": "Jak reagujesz, gdy dziecko po meczu *milknie*?",
+   "cta": "Zapisz na później.",
+   "icon": "speech"
+  }
+ ]
+}
