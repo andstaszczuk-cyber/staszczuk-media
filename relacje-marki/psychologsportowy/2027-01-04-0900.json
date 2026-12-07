@@ -1,0 +1,11 @@
+{
+ "layout": "G3",
+ "palette": "p_zolty",
+ "font": "raj",
+ "art": "gauge",
+ "kicker": "skala zamiast słowa",
+ "headline": "Fatalnie? *Daj ocenę* od 1 do 10",
+ "body": "Słowo fatalnie zamyka temat. Liczba otwiera rozmowę ze sobą: co sprawia, że to piątka? I co dołożysz jutro, żeby była szóstka?",
+ "handle": "@psychologsportowy",
+ "showHandle": true
+}
