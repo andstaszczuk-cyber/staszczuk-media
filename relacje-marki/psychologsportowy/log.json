@@ -1066,5 +1066,29 @@
   "art": "compass",
   "metricool_id": 456888773,
   "uuid": "3509708499590989190"
+ },
+ {
+  "data": "2027-01-04",
+  "godzina": "09:00",
+  "kicker": "skala zamiast słowa",
+  "headline": "Fatalnie? *Daj ocenę* od 1 do 10",
+  "layout": "G3",
+  "palette": "p_zolty",
+  "font": "raj",
+  "art": "gauge",
+  "metricool_id": 458491654,
+  "uuid": "-5212941538996695866"
+ },
+ {
+  "data": "2027-01-04",
+  "godzina": "19:30",
+  "kicker": "nielubiane ćwiczenie",
+  "headline": "Nie lubisz? Może *jeszcze nie umiesz*",
+  "layout": "G7",
+  "palette": "p_grafit",
+  "font": "bebas",
+  "art": "stairs",
+  "metricool_id": 458491687,
+  "uuid": "-5829448705235009203"
  }
 ]

@@ -1066,5 +1066,29 @@
   "art": "bubbles",
   "metricool_id": 456888715,
   "uuid": "-8107248969229777956"
+ },
+ {
+  "data": "2027-01-04",
+  "godzina": "09:00",
+  "kicker": "szkoła po przerwie",
+  "headline": "Daj znać *wychowawcy*",
+  "layout": "G4",
+  "palette": "r_cream",
+  "font": "anton",
+  "art": "bubbles",
+  "metricool_id": 458491574,
+  "uuid": "1323453382165743753"
+ },
+ {
+  "data": "2027-01-04",
+  "godzina": "19:30",
+  "kicker": "porównania",
+  "headline": "Porównuj go *z nim samym*",
+  "layout": "G5",
+  "palette": "r_white",
+  "font": "playfair",
+  "art": "stairs",
+  "metricool_id": 458491615,
+  "uuid": "-6062640032145520375"
  }
 ]

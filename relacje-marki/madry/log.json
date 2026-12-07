@@ -1066,5 +1066,29 @@
   "art": "waves",
   "metricool_id": 456888849,
   "uuid": "5408249940299564690"
+ },
+ {
+  "data": "2027-01-04",
+  "godzina": "09:00",
+  "kicker": "ławka w szkole",
+  "headline": "Siedzisz długo? *Rozrusz plecy*",
+  "layout": "G4",
+  "palette": "m_jasny",
+  "font": "anton",
+  "art": "battery",
+  "metricool_id": 458491716,
+  "uuid": "-2967180680142763254"
+ },
+ {
+  "data": "2027-01-04",
+  "godzina": "19:30",
+  "kicker": "nowa osoba w drużynie",
+  "headline": "Przywitaj *nowego* w drużynie",
+  "layout": "G7",
+  "palette": "m_roz",
+  "font": "playfair",
+  "art": "dots",
+  "metricool_id": 458491763,
+  "uuid": "-5353677920621805427"
  }
 ]

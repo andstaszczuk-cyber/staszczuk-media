@@ -1066,5 +1066,29 @@
   "art": "pulse",
   "metricool_id": 456888651,
   "uuid": "-2171586340595481590"
+ },
+ {
+  "data": "2027-01-04",
+  "godzina": "09:00",
+  "kicker": "kontakt wzrokowy",
+  "headline": "Spójrz zawodnikowi *w oczy*",
+  "layout": "G1",
+  "palette": "s_dark",
+  "font": "raj",
+  "art": "target",
+  "metricool_id": 458491480,
+  "uuid": "-743684637591908754"
+ },
+ {
+  "data": "2027-01-04",
+  "godzina": "19:30",
+  "kicker": "bieganie po zmroku",
+  "headline": "Biegasz po zmroku? *Bądź widoczny*",
+  "layout": "G2",
+  "palette": "s_yellow",
+  "font": "playfair",
+  "art": "dots",
+  "metricool_id": 458491508,
+  "uuid": "-8255788132867224058"
  }
 ]
