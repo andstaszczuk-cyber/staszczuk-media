@@ -620,5 +620,20 @@
   "png": "metafory/teksty/2026-12-06.png",
   "metricool_id": 456217456,
   "metricool_uuid": "-7876498557112531080"
+ },
+ {
+  "data": "2026-12-07",
+  "id": 16,
+  "zrodlo": "bank",
+  "layout": "L5",
+  "photo": "metafory/zdjecia/9511_kolor.jpg",
+  "palette": "black",
+  "font": "raj",
+  "focus": 30,
+  "tilt": -2,
+  "headline": "Kiedy dziecko *gaśnie*",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-07.json",
+  "png": "metafory/teksty/2026-12-07.png"
  }
 ]

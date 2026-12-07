@@ -1,0 +1,10 @@
+{
+ "layout": "G5",
+ "svg": "<rect x='200' y='140' width='600' height='720' rx='6' fill='none' stroke='{ink}' stroke-width='16'/><path d='M200 500 H800' stroke='{ink}' stroke-width='16'/><path d='M200 320 H800 M200 680 H800 M500 320 V680' stroke='{ink}' stroke-width='10' opacity='.55'/><path d='M330 800 L640 330' stroke='{acc}' stroke-width='36' stroke-linecap='round'/><path d='M590 335 L650 315 L655 385' stroke='{acc}' stroke-width='36' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='700' cy='250' r='44' fill='{acc}'/><path d='M420 230 Q330 330 400 440' stroke='{soft}' stroke-width='22' fill='none' stroke-dasharray='34 30' stroke-linecap='round' opacity='.7'/>",
+ "palette": "mono",
+ "font": "anton",
+ "tilt": -2,
+ "kicker": "w tenisie",
+ "headline": "Prowadzisz? Nie *kombinuj*",
+ "body": "Prowadzisz 5:2 i nagle grasz zachowawczo, zamiast tak jak do tej pory? Rywalka ma wtedy łatwiej. *Trzymaj się taktyki, która dała ci przewagę, dopóki działa.*"
+}

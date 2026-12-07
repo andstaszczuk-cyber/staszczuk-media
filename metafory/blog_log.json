@@ -589,5 +589,20 @@
   "png": "metafory/blog/2026-12-06.png",
   "metricool_id": 456217474,
   "metricool_uuid": "-5309338577834327485"
+ },
+ {
+  "data": "2026-12-07",
+  "url": "https://andrzejstaszczuk.pl/2026/12/07/slaba-rozgrzewka-przed-startem/",
+  "tytul_wpisu": "Rozgrzewka mi nie idzie, więc start też nie pójdzie? Fałszywe prognozy",
+  "headline": "Po słabej *rozgrzewce* skreślasz cały start? Zajrzyj na bloga.",
+  "layout": "G2",
+  "photo": "art:gauge",
+  "palette": "red",
+  "font": "playfair",
+  "focus": null,
+  "tilt": 2,
+  "godzina": "17:00",
+  "spec": "metafory/blog/2026-12-07.json",
+  "png": "metafory/blog/2026-12-07.png"
  }
 ]

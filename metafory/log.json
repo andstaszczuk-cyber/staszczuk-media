@@ -593,5 +593,19 @@
   "png": "metafory/relacje/2026-12-06.png",
   "metricool_id": 456217491,
   "metricool_uuid": "1538484334559052324"
+ },
+ {
+  "data": "2026-12-07",
+  "id": 35,
+  "layout": "G5",
+  "photo": "svg:kort tenisowy",
+  "palette": "mono",
+  "font": "anton",
+  "focus": null,
+  "tilt": -2,
+  "headline": "Prowadzisz? Nie *kombinuj*",
+  "godzina": "19:30",
+  "spec": "metafory/relacje/2026-12-07.json",
+  "png": "metafory/relacje/2026-12-07.png"
  }
 ]
