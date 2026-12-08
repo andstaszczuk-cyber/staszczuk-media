@@ -1090,5 +1090,29 @@
   "art": "dots",
   "metricool_id": 458491763,
   "uuid": "-5353677920621805427"
+ },
+ {
+  "data": "2027-01-05",
+  "godzina": "09:00",
+  "kicker": "zeszyt treningowy",
+  "headline": "Zapisz jedną *dobrą rzecz*",
+  "layout": "G1",
+  "palette": "m_ciemny",
+  "font": "raj",
+  "art": "stairs",
+  "metricool_id": 459989691,
+  "uuid": "3799371003147470196"
+ },
+ {
+  "data": "2027-01-05",
+  "godzina": "19:30",
+  "kicker": "plan na ferie",
+  "headline": "Ferie *za pasem*",
+  "layout": "G3",
+  "palette": "m_roz",
+  "font": "anton",
+  "art": "compass",
+  "metricool_id": 459989717,
+  "uuid": "-7519287459332993228"
  }
 ]

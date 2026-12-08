@@ -1090,5 +1090,29 @@
   "art": "dots",
   "metricool_id": 458491508,
   "uuid": "-8255788132867224058"
+ },
+ {
+  "data": "2027-01-05",
+  "godzina": "09:00",
+  "kicker": "siła gwizdka",
+  "headline": "Gwizdkiem też *mówisz*",
+  "layout": "G6",
+  "palette": "s_red",
+  "font": "anton",
+  "art": "pulse",
+  "metricool_id": 459989556,
+  "uuid": "8774587926535029408"
+ },
+ {
+  "data": "2027-01-05",
+  "godzina": "19:30",
+  "kicker": "wolny dzień",
+  "headline": "Jutro wolne? *Naładuj się*",
+  "layout": "G7",
+  "palette": "s_yellow",
+  "font": "raj",
+  "art": "battery",
+  "metricool_id": 459989576,
+  "uuid": "-7605992955565293482"
  }
 ]
