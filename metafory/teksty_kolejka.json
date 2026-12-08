@@ -327,7 +327,7 @@
   "ocena": null,
   "tekst": "Dziś jest tak. Nie wiesz dlaczego, organizm bywa zagadką. W tym stanie też zrobisz swoje zadania, a za godzinę może być zupełnie inaczej.",
   "zrodlo": "zoom 2026-10-27",
-  "uzyta": null
+  "uzyta": "duplikat"
  },
  {
   "id": 1253,
@@ -337,7 +337,7 @@
   "ocena": null,
   "tekst": "Mówisz dzień dobry z automatu. Tak samo z automatu mówisz sobie: muszę. Część automatyzmów ci szkodzi, a można je zaprojektować inaczej.",
   "zrodlo": "zoom 2026-10-27",
-  "uzyta": null
+  "uzyta": "2026-12-08"
  },
  {
   "id": 1254,
@@ -13414,6 +13414,16 @@
   "ocena": null,
   "tekst": "Oceniasz siebie w porównaniu z wyobrażeniem o sobie, a nie z tym, co jest możliwe w twojej sytuacji. Im dłużej te dwa obrazy się nie spotykają, tym dłużej jesteś sfrustrowany.",
   "zrodlo": "zoom 2026-12-05",
+  "uzyta": null
+ },
+ {
+  "id": 1346,
+  "nr_banku": null,
+  "temat": "trening i regeneracja",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "W domu, gdy nikt nie patrzy, odpuszczam ostatnią serię. Dlatego wolę trenować tam, gdzie są ludzie. Wydaje mi się, że ktoś na mnie patrzy, a tak naprawdę nikt nie zwraca uwagi, ale ta myśl robi swoje.",
+  "zrodlo": "zoom 2026-12-08",
   "uzyta": null
  }
 ]

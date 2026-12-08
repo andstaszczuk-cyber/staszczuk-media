@@ -1,0 +1,10 @@
+{
+ "layout": "G4",
+ "svg": "<rect x='170' y='400' width='660' height='440' rx='14' fill='{dark}' stroke='{ink}' stroke-width='14'/><g transform='rotate(-11 170 400)'><rect x='170' y='290' width='660' height='110' rx='10' fill='{ink}'/><path d='M230 290 L300 290 L250 400 L180 400Z M390 290 L460 290 L410 400 L340 400Z M550 290 L620 290 L570 400 L500 400Z M710 290 L780 290 L730 400 L660 400Z' fill='{acc}'/></g><path d='M440 540 L440 720 L610 630Z' fill='{acc}'/><path d='M250 780 H750' stroke='{soft}' stroke-width='14' stroke-linecap='round' opacity='.6'/>",
+ "palette": "red",
+ "font": "anton",
+ "tilt": -2,
+ "kicker": "w sezonie",
+ "headline": "Każdy mecz to *premiera*",
+ "body": "Wyżej w tabeli nie znaczy wygrana z automatu: każdy musi wyjść i zagrać swoje. *Słaby mecz nie przesądza o następnym odcinku.*"
+}

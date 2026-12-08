@@ -617,5 +617,20 @@
   "godzina": "15:00",
   "png": "psychologsportu/relacje/2026-12-07-problem-srodka-motywacja/relacja.png",
   "metricool_uuid": "-1554387440438194332"
+ },
+ {
+  "data": "2026-12-08",
+  "url": "https://andrzejstaszczuk.pl/2026/12/08/czekanie-na-start-na-zawodach/",
+  "tytul_wpisu": "Czekanie na start zjada mi energię. Co robić w przerwach i w kolejce",
+  "headline": "Czekasz na start i jesteś już *zmęczony*? To dla ciebie.",
+  "layout": "L1",
+  "photo": "metafory/zdjecia/9371_kolor.jpg",
+  "palette": "black",
+  "font": "raj",
+  "focus": 35,
+  "tilt": -2,
+  "godzina": "17:00",
+  "spec": "metafory/blog/2026-12-08.json",
+  "png": "metafory/blog/2026-12-08.png"
  }
 ]

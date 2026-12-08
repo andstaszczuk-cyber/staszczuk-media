@@ -1,5 +1,5 @@
 {
- "ostatnio_do": "2026-12-06T09:45:00Z",
+ "ostatnio_do": "2026-12-08T09:05:00Z",
  "spotkania": [
   {
    "uuid": "04C47BC7-7427-4DC9-81FB-9F764243DDE5",
@@ -885,6 +885,30 @@
    "uuid": "F86E5525-CA3D-49CA-AB5B-157EE78CD98F",
    "data": "2026-12-05",
    "temat": "konsultacja",
+   "dodano_mysli": 1,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "3BEECDFD-8D99-44EB-AE4A-19F413E379AB",
+   "data": "2026-12-07",
+   "temat": "sesja z zawodnikiem (zapis tylko kilka minut)",
+   "dodano_mysli": 0,
+   "dodano_metafor": 0,
+   "status": "pominięte"
+  },
+  {
+   "uuid": "9EFF6F94-6064-49E4-839D-FBF294040E6A",
+   "data": "2026-12-07",
+   "temat": "konsultacja wstępna z zawodnikiem",
+   "dodano_mysli": 0,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "C280A6BD-8A4E-4828-B39E-016AF2D37ACE",
+   "data": "2026-12-08",
+   "temat": "sesja z zawodniczką",
    "dodano_mysli": 1,
    "dodano_metafor": 0,
    "status": "przetworzone"
