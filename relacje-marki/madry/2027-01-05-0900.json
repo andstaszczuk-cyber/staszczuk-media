@@ -1,0 +1,11 @@
+{
+ "layout": "G1",
+ "palette": "m_ciemny",
+ "font": "raj",
+ "art": "stairs",
+ "kicker": "zeszyt treningowy",
+ "headline": "Zapisz jedną *dobrą rzecz*",
+ "body": "Po treningu zapisz w zeszycie jedną rzecz, która dziś wyszła. Głowa sama pamięta głównie to, co poszło źle. Za miesiąc przeczytasz i zobaczysz, ile się nauczyłeś.",
+ "handle": "@madrysport.pl",
+ "showHandle": true
+}

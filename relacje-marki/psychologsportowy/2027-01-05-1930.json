@@ -1,0 +1,11 @@
+{
+ "layout": "G5",
+ "palette": "p_zolty",
+ "font": "playfair",
+ "art": "mountain",
+ "kicker": "błąd na treningu",
+ "headline": "Trening jest *od błędów*",
+ "body": "Na treningu możesz próbować, mylić się i poprawiać. Jeśli boisz się każdego błędu już tutaj, zostawiasz sobie mało miejsca na naukę. Na najbliższym treningu przetestuj jedno zagranie bez oceniania.",
+ "handle": "@psychologsportowy",
+ "showHandle": true
+}

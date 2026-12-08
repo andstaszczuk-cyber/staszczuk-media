@@ -1,0 +1,11 @@
+{
+ "layout": "G4",
+ "palette": "p_grafit",
+ "font": "anton",
+ "art": "bars",
+ "kicker": "trzy zadania dnia",
+ "headline": "Trzy *najważniejsze* rzeczy na dziś",
+ "body": "Szkoła, trening, obowiązki i dzień ucieka. Rano wypisz trzy najważniejsze zadania, a resztę traktuj jako dodatek. Wieczorem sprawdź, co się udało, i to doceń.",
+ "handle": "@psychologsportowy",
+ "showHandle": true
+}
