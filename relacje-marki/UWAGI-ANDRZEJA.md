@@ -17,3 +17,9 @@
 - Myśl zawodnika pochyłą czcionką (w specyfikacji _tak_).
 - Ton doradczy: Lepiej skorzystać z..., Nie ma sensu pytać...
 - Nazwisko autora badań tylko w opisie, nie na ekranie.
+
+## Relacje Sukcesy listopada (8.12.2026)
+- Zamiast głowa pisze proces (kicker PROCES, Pod spodem jest proces).
+- Wstęp: sprawdźmy od strony wyników, jak i procesu.
+- Dopowiada sens: pewności więcej, bo zbieram dowody swojej sprawczości.
+- Precyzuje myśli: nie było nieprzyjemnych myśli, pobiegłam tak, jak zakładałam.
