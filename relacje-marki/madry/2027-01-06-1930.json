@@ -1,0 +1,11 @@
+{
+ "layout": "G8",
+ "palette": "m_ciemny",
+ "font": "playfair",
+ "art": "pulse",
+ "kicker": "sygnał z ciała",
+ "headline": "Coś boli? *Powiedz trenerowi*",
+ "body": "Ból to informacja od ciała, a trener nie czuje tego, co ty. Lepiej od razu powiedzieć, że coś ciągnie albo kłuje, niż ćwiczyć dalej i czekać, aż samo przejdzie. To też część dobrego treningu.",
+ "handle": "@madrysport.pl",
+ "showHandle": true
+}

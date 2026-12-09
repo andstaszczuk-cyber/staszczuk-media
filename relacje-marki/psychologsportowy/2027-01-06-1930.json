@@ -1,0 +1,11 @@
+{
+ "layout": "G8",
+ "palette": "p_grafit",
+ "font": "bebas",
+ "art": "target",
+ "kicker": "jeden element",
+ "headline": "Jedno zadanie *na trening*",
+ "body": "Wybierz na jutrzejszy trening jeden element, nad którym pracujesz, i trzymaj na nim uwagę. Pięć poprawek naraz zwykle kończy się tym, że żadna nie wchodzi. Po treningu sprawdź, czy ten jeden element choć trochę drgnął.",
+ "handle": "@psychologsportowy",
+ "showHandle": true
+}
