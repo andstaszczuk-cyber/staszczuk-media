@@ -1,0 +1,10 @@
+{
+ "layout": "G7",
+ "svg": "<g stroke='{soft}' stroke-width='16' stroke-linecap='round' opacity='.7'><path d='M130 360 H870'/><path d='M130 470 H870'/><path d='M130 580 H870'/></g><rect x='100' y='300' width='36' height='500' rx='8' fill='{ink}'/><rect x='864' y='300' width='36' height='500' rx='8' fill='{ink}'/><path d='M370 540 L630 540 L665 840 L335 840Z' fill='{acc}' stroke='{ink}' stroke-width='14' stroke-linejoin='round'/><path d='M425 540 C425 420 575 420 575 540' fill='none' stroke='{ink}' stroke-width='20' stroke-linecap='round'/><path d='M440 690 L490 740 L580 640' fill='none' stroke='{dark}' stroke-width='26' stroke-linecap='round' stroke-linejoin='round'/>",
+ "palette": "cream",
+ "font": "playfair",
+ "tilt": -2,
+ "kicker": "przed walką",
+ "headline": "Wielka walka? *Zwykły dzień*",
+ "body": "Bokser przed wielką walką rozmawiał o tym, co jutro kupi. Ty też nie rób z startu nie wiadomo czego: *przyjeżdżasz i robisz swoją robotę, krok po kroku*."
+}

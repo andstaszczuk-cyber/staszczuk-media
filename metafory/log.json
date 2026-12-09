@@ -625,5 +625,19 @@
   "png": "metafory/relacje/2026-12-08.png",
   "metricool_id": 459060174,
   "metricool_uuid": "3584634812235337449"
+ },
+ {
+  "data": "2026-12-09",
+  "id": 36,
+  "layout": "G7",
+  "photo": "svg:ring i torba zakupow",
+  "palette": "cream",
+  "font": "playfair",
+  "focus": null,
+  "tilt": -2,
+  "headline": "Wielka walka? *Zwykły dzień*",
+  "godzina": "19:30",
+  "spec": "metafory/relacje/2026-12-09.json",
+  "png": "metafory/relacje/2026-12-09.png"
  }
 ]
