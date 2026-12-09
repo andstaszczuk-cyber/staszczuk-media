@@ -1114,5 +1114,29 @@
   "art": "battery",
   "metricool_id": 459989576,
   "uuid": "-7605992955565293482"
+ },
+ {
+  "data": "2027-01-06",
+  "godzina": "09:00",
+  "kicker": "pierwsze minuty",
+  "headline": "Pierwsza decyzja *bez pośpiechu*",
+  "layout": "G4",
+  "palette": "s_yellow",
+  "font": "anton",
+  "art": "hourglass",
+  "metricool_id": 461547749,
+  "uuid": "4522970693735893208"
+ },
+ {
+  "data": "2027-01-06",
+  "godzina": "19:30",
+  "kicker": "spokojna twarz",
+  "headline": "Twarz też *sędziuje*",
+  "layout": "G8",
+  "palette": "s_dark",
+  "font": "playfair",
+  "art": "mirror",
+  "metricool_id": 461547769,
+  "uuid": "-5390490889609985084"
  }
 ]

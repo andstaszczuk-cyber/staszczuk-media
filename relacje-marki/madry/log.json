@@ -1114,5 +1114,29 @@
   "art": "compass",
   "metricool_id": 459989717,
   "uuid": "-7519287459332993228"
+ },
+ {
+  "data": "2027-01-06",
+  "godzina": "09:00",
+  "kicker": "światło dnia",
+  "headline": "Złap trochę *światła*",
+  "layout": "G5",
+  "palette": "m_jasny",
+  "font": "bebas",
+  "art": "mountain",
+  "metricool_id": 461547935,
+  "uuid": "8070105726105698554"
+ },
+ {
+  "data": "2027-01-06",
+  "godzina": "19:30",
+  "kicker": "sygnał z ciała",
+  "headline": "Coś boli? *Powiedz trenerowi*",
+  "layout": "G8",
+  "palette": "m_ciemny",
+  "font": "playfair",
+  "art": "pulse",
+  "metricool_id": 461547959,
+  "uuid": "6812632855646978075"
  }
 ]

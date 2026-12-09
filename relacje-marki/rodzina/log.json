@@ -1114,5 +1114,29 @@
   "art": "battery",
   "metricool_id": 459989619,
   "uuid": "-4763363250336084021"
+ },
+ {
+  "data": "2027-01-06",
+  "godzina": "09:00",
+  "kicker": "wolna środa",
+  "headline": "Dzień *bez zegarka*",
+  "layout": "G3",
+  "palette": "r_cream",
+  "font": "raj",
+  "art": "hourglass",
+  "metricool_id": 461547811,
+  "uuid": "-5390034019581212527"
+ },
+ {
+  "data": "2027-01-06",
+  "godzina": "19:30",
+  "kicker": "czas wzrostu",
+  "headline": "Rośnie? *Daj mu czas*",
+  "layout": "G2",
+  "palette": "r_white",
+  "font": "bebas",
+  "art": "path",
+  "metricool_id": 461547842,
+  "uuid": "936290079432395520"
  }
 ]

@@ -1114,5 +1114,29 @@
   "art": "mountain",
   "metricool_id": 459989670,
   "uuid": "-4294039676786490860"
+ },
+ {
+  "data": "2027-01-06",
+  "godzina": "09:00",
+  "kicker": "poza sportem",
+  "headline": "Kim jesteś *poza treningiem*?",
+  "layout": "G2",
+  "palette": "p_zolty",
+  "font": "raj",
+  "art": "split",
+  "metricool_id": 461547875,
+  "uuid": "-4325533593579076981"
+ },
+ {
+  "data": "2027-01-06",
+  "godzina": "19:30",
+  "kicker": "jeden element",
+  "headline": "Jedno zadanie *na trening*",
+  "layout": "G8",
+  "palette": "p_grafit",
+  "font": "bebas",
+  "art": "target",
+  "metricool_id": 461547896,
+  "uuid": "-2041025936800855569"
  }
 ]
