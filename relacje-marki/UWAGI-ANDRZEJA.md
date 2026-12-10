@@ -23,3 +23,7 @@
 - Wstęp: sprawdźmy od strony wyników, jak i procesu.
 - Dopowiada sens: pewności więcej, bo zbieram dowody swojej sprawczości.
 - Precyzuje myśli: nie było nieprzyjemnych myśli, pobiegłam tak, jak zakładałam.
+
+## Rolka z ludzikiem Kroisz na kawałki (7.12.2026)
+- Myśl zawodnika potocznie, tak jak naprawdę brzmi w głowie (ja pierdziule, to mnie przerasta).
+- Lektor naturalnie, mówionym językiem: I nie dziwne, że wtedy...
