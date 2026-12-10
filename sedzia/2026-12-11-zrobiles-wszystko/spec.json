@@ -1,0 +1,12 @@
+{
+ "brand": "sedzia",
+ "theme": "red",
+ "pointStyle": "bar",
+ "slides": [
+  {"kind":"cover","text":"Zrobiłeś *wszystko*,\\nco mogłeś.","theme":"red"},
+  {"kind":"point","title":"Opowiedz to w trzeciej osobie","body":"Co powiedziałbyś o sędzim, który w takich warunkach dowiózł mecz do końca? Dla kolegi jesteś łagodniejszy.","icon":"ludzie"},
+  {"kind":"point","title":"Postaw kropkę","body":"Zakończ analizę zdaniem: zrobiłem wszystko, co mogłem. Poprawki na przyszłość spisz, ale niech analiza ma koniec.","icon":"flaga"},
+  {"kind":"point","title":"Przypomnij sobie kontekst","body":"Sen, zmęczenie, ciężki tydzień. Znasz go tylko ty, a w ocenie meczu też się liczy.","icon":"bateria"},
+  {"kind":"end","text":"Za co możesz się dziś *docenić* po ostatnim meczu?","cta":"Zapisz i wróć po trudnym meczu"}
+ ]
+}

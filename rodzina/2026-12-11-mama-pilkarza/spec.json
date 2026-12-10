@@ -1,0 +1,10 @@
+{
+ "bg": "white",
+ "slides": [
+  {"kind":"cover","layout":"versus","old":"Mama piłkarza","new":"*Mama dziecka*","text":"Sport to tylko jeden kawałek jego życia."},
+  {"kind":"point","title":"Zacznij od *dziecka*","body":"Przedstaw je tak, jak zrobiłbyś to bez sportu: że czyta, gotuje, ma świetny humor.","icon":"book"},
+  {"kind":"point","title":"Mecz to *nie ocena ciebie*","body":"Dzieci wyczuwają, że grają też po to, żeby nie zepsuć ci humoru. Niech grają dla siebie.","icon":"heart"},
+  {"kind":"point","title":"Sport to *kawałek* życia","body":"Szkoła, koledzy, urodziny babci. Z tą perspektywą łatwiej wybrać i łatwiej znieść przegraną.","icon":"calendar"},
+  {"kind":"end","text":"W twoim domu dziecko jest *najpierw* dzieckiem czy zawodnikiem?","cta":"Zapisz na później.","icon":"hug"}
+ ]
+}
