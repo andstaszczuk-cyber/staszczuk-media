@@ -27,3 +27,8 @@
 ## Rolka z ludzikiem Kroisz na kawałki (7.12.2026)
 - Myśl zawodnika potocznie, tak jak naprawdę brzmi w głowie (ja pierdziule, to mnie przerasta).
 - Lektor naturalnie, mówionym językiem: I nie dziwne, że wtedy...
+
+## 10.12.2026 relacja e-book o sponsorach (Canva)
+- Napis na relacji ma pasować kolorystycznie do zdjęcia (tu: bordo, krem i złoto pod świąteczne tło), a nie być ciemnym prostokątem z białym tekstem. Ma wysokie wymagania estetyczne.
+- Zrzut wiadomości (dymek) wycinać dokładnie: usunięte tło i wyczyszczone gumką krawędzie, żadnych ciemnych obwódek.
+- Poprawił: Zobacz, jak jest skuteczny (e-book, rodzaj męski).
