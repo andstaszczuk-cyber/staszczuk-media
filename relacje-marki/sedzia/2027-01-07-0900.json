@@ -1,0 +1,11 @@
+{
+ "layout": "G3",
+ "palette": "s_yellow",
+ "font": "bebas",
+ "art": "path",
+ "kicker": "dojazd na mecz",
+ "headline": "Wyjedź *kwadrans* wcześniej",
+ "body": "Śliskie drogi potrafią zaskoczyć, a spóźnienie na odprawę nakręca stres, zanim zobaczysz boisko. Wyjedź kwadrans wcześniej i wejdź do szatni bez pośpiechu. Spokojna głowa zaczyna się od logistyki.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}

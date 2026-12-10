@@ -1,0 +1,11 @@
+{
+ "layout": "G1",
+ "palette": "p_zolty",
+ "font": "anton",
+ "art": "dots",
+ "kicker": "co zadziałało",
+ "headline": "Zapisz, co dziś *zadziałało*",
+ "body": "Po dobrym treningu łatwo pójść dalej, jakby nic się nie stało. Zatrzymaj się na minutę i zapisz, co dokładnie zrobiłeś, że wyszło. Wtedy wiesz, jak to powtórzyć, kiedy będzie trudniej.",
+ "handle": "@psychologsportowy",
+ "showHandle": true
+}
