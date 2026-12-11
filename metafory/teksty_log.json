@@ -671,5 +671,20 @@
   "png": "metafory/teksty/2026-12-09.png",
   "metricool_id": 462123716,
   "metricool_uuid": "-8797922693533513652"
+ },
+ {
+  "data": "2026-12-11",
+  "id": 1254,
+  "zrodlo": "zoom",
+  "layout": "L6",
+  "photo": "metafory/zdjecia/9260_kolor.jpg",
+  "palette": "red",
+  "font": "anton",
+  "focus": 40,
+  "tilt": 2,
+  "headline": "Patrzysz tylko na *błędy*?",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-11.json",
+  "png": "metafory/teksty/2026-12-11.png"
  }
 ]

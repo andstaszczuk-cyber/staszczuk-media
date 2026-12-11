@@ -1,0 +1,10 @@
+{
+ "layout": "G6",
+ "svg": "<g transform='translate(-110 -330) scale(1.1)'><ellipse cx='500' cy='860' rx='380' ry='40' fill='{soft}' opacity='.35'/><g transform='translate(300 560) rotate(-24)'><rect x='-130' y='-190' width='260' height='380' rx='26' fill='{bg2}' stroke='{ink}' stroke-width='12'/><path d='M0 -70 L55 0 L0 70 L-55 0Z' fill='{soft}'/></g><g transform='translate(430 520) rotate(-8)'><rect x='-130' y='-190' width='260' height='380' rx='26' fill='{bg2}' stroke='{ink}' stroke-width='12'/><circle cx='0' cy='0' r='45' fill='{soft}'/><rect x='-14' y='10' width='28' height='70' fill='{soft}'/></g><g transform='translate(570 520) rotate(8)'><rect x='-130' y='-190' width='260' height='380' rx='26' fill='{bg2}' stroke='{ink}' stroke-width='12'/><path d='M0 -70 L55 0 L0 70 L-55 0Z' fill='{soft}'/></g><g transform='translate(700 560) rotate(24)'><rect x='-130' y='-190' width='260' height='380' rx='26' fill='{bg2}' stroke='{ink}' stroke-width='12'/><path d='M0 70 C-90 0 -50 -70 0 -25 C50 -70 90 0 0 70Z' fill='{acc}'/></g></g>",
+ "palette": "black",
+ "font": "bebas",
+ "tilt": -2,
+ "kicker": "karty w ręku",
+ "headline": "Nie dostałeś *asa*?",
+ "body": "Dostajesz w pokerze dziesiątkę, siódemkę i waleta. Możesz się obrażać, że nie ma asa. Masz takie karty, jakie masz: dyspozycję, rywala, warunki. *Zrób z nich najlepszy użytek.*"
+}

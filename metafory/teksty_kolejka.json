@@ -347,7 +347,7 @@
   "ocena": null,
   "tekst": "Mało kto patrzy na to, ile zrobił dobrze. Większość twoich zagrań była prawidłowa, a w głowie zostały tylko błędy. Błędy są od tego, żeby je nazwać i poprawić.",
   "zrodlo": "zoom 2026-10-27",
-  "uzyta": null
+  "uzyta": "2026-12-11"
  },
  {
   "id": 1255,
@@ -13463,6 +13463,30 @@
   "temat": "regeneracja",
   "typ": "wyjaśnienie",
   "tekst": "Zajmuj głowę różnymi rzeczami: grą, spacerem, książką. Gdy myśli krążą wokół jednego, same się nakręcają.",
+  "zrodlo": "zoom 2026-12-10",
+  "uzyta": null
+ },
+ {
+  "id": 1352,
+  "temat": "emocje i energia",
+  "typ": "zdanie",
+  "tekst": "Emocje potrafią być tak męczące, że w drugiej połowie występu brakuje sił. Dlatego trzeba się nauczyć zarządzać swoją energią.",
+  "zrodlo": "zoom 2026-12-10",
+  "uzyta": null
+ },
+ {
+  "id": 1353,
+  "temat": "wpływ i kontrola",
+  "typ": "zdanie",
+  "tekst": "Fikcją jest to, że zawsze masz wpływ na to, jak sprawy się potoczą. Tak jakby przeciwnik nie istniał i nie chciał zrobić swojej roboty.",
+  "zrodlo": "zoom 2026-12-10",
+  "uzyta": null
+ },
+ {
+  "id": 1354,
+  "temat": "porażka i rozwój",
+  "typ": "zdanie",
+  "tekst": "Każda przegrana to tylko wynik, a w drodze zrobiłeś całą masę rzeczy. Można przegrywać i się rozwijać, żeby w pewnym momencie zacząć wygrywać.",
   "zrodlo": "zoom 2026-12-10",
   "uzyta": null
  }

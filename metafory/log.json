@@ -641,5 +641,19 @@
   "png": "metafory/relacje/2026-12-09.png",
   "metricool_id": 462123766,
   "metricool_uuid": "-5006993835373672738"
+ },
+ {
+  "data": "2026-12-11",
+  "id": 38,
+  "layout": "G6",
+  "photo": "svg:karty w rece",
+  "palette": "black",
+  "font": "bebas",
+  "focus": null,
+  "tilt": -2,
+  "headline": "Nie dostałeś *asa*?",
+  "godzina": "19:30",
+  "spec": "metafory/relacje/2026-12-11.json",
+  "png": "metafory/relacje/2026-12-11.png"
  }
 ]
