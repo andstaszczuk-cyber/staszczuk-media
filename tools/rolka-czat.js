@@ -31,10 +31,9 @@ function drawCover(ctx,r,isEnd,alpha){if(alpha<=0)return;ctx.save();ctx.globalAl
  ctx.fillStyle=C.ink;ctx.font="700 13px "+F.body;ctx.fillText("@psychologsportu",pad,y+22);
  ctx.restore();}
 function drawFrame(ctx,r,tl,ms){ctx.fillStyle=C.screen;ctx.fillRect(0,0,360,640);ctx.textBaseline="alphabetic";
- ctx.fillStyle=C.brand;ctx.beginPath();ctx.arc(37,33,17,0,Math.PI*2);ctx.fill();
- ctx.fillStyle=C.brandInk;ctx.font="800 14px "+F.disp;ctx.textAlign="center";ctx.fillText("AS",37,38);ctx.textAlign="left";
- ctx.fillStyle=C.ink;ctx.font="700 14px "+F.body;ctx.fillText("Psycholog sportu",64,30);
- ctx.fillStyle=C.muted;ctx.font="400 11px "+F.body;ctx.fillText("rozmowa z zawodnikiem",64,46);
+ const LG=document.getElementById("lg");const lw=36*LG.naturalWidth/LG.naturalHeight;ctx.drawImage(LG,20,15,lw,36);
+ ctx.fillStyle=C.ink;ctx.font="700 14px "+F.body;ctx.fillText("Staszczuk Sport App",46,30);
+ ctx.fillStyle=C.muted;ctx.font="400 11px "+F.body;ctx.fillText("rozmowa z zawodnikiem",46,46);
  ctx.fillStyle=C.line;ctx.fillRect(0,63,360,1);
  const side=32.4,maxB=(360-side*2)*0.8,top=72,bottom=500;const items=[];
  tl.ev.forEach(e=>{if(ms>=e.showAt)items.push({k:"b",e});else if(ms>=e.typeAt)items.push({k:"t",e})});
@@ -60,7 +59,7 @@ function drawFrame(ctx,r,tl,ms){ctx.fillStyle=C.screen;ctx.fillRect(0,0,360,640)
 `;
 
 (async () => {
-  const html = `<!doctype html><html><head><meta charset="utf-8"><style>${fontCss}body{margin:0}</style></head><body><canvas id="c" width="1080" height="1920"></canvas><span style="font-family:Mulish;font-weight:800">ąę</span><span style="font-family:Mulish;font-weight:500">ąę</span><span style="font-family:Mulish">ąę</span><script>${drawJs}</script></body></html>`;
+  const html = `<!doctype html><html><head><meta charset="utf-8"><style>${fontCss}body{margin:0}</style></head><body><canvas id="c" width="1080" height="1920"></canvas><img id="lg" src="data:image/png;base64,${fs.readFileSync(path.join(__dirname,'logo-ssa-emblem.png')).toString('base64')}"><span style="font-family:Mulish;font-weight:800">ąę</span><span style="font-family:Mulish;font-weight:500">ąę</span><span style="font-family:Mulish">ąę</span><script>${drawJs}</script></body></html>`;
   const tmp = path.join(__dirname, '.rolka-czat.tmp.html');
   fs.writeFileSync(tmp, html);
   const { chromium } = require('playwright');
