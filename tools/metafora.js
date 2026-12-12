@@ -90,6 +90,7 @@ body{background:${P.bg};color:${P.ink};font-family:Pop,sans-serif;position:relat
 .h{font-family:${FT.fam};font-weight:${FT.w};text-transform:${FT.tt};letter-spacing:${FT.ls};line-height:${FT.lh};font-size:${hs}px}
 .b{font-family:${FT.body || "Pop"},Pop;font-weight:${FT.body ? 400 : 500};font-size:${FT.body ? Math.round(bs*1.08) : bs}px;line-height:1.42}
 .hl{color:${P.acc}}
+.b .hl{font-style:italic;font-weight:700}
 .mark{background:${P.acc};color:${P.dark};padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .kick{font-family:Pop;font-weight:800;font-size:30px;letter-spacing:.18em;text-transform:uppercase}
 .handle{display:none;position:absolute;left:0;right:0;bottom:120px;text-align:center;font-family:Pop;font-weight:500;font-size:32px;opacity:.85}
