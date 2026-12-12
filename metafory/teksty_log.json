@@ -688,5 +688,20 @@
   "png": "metafory/teksty/2026-12-11.png",
   "metricool_id": 463658266,
   "metricool_uuid": "-3692707554255683537"
+ },
+ {
+  "data": "2026-12-12",
+  "id": 19,
+  "zrodlo": "bank",
+  "layout": "G4",
+  "photo": "svg:babelek mysli z ptaszkiem",
+  "palette": "cream",
+  "font": "raj",
+  "focus": null,
+  "tilt": 2,
+  "headline": "Myśl to jeszcze nie *prawda*",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-12.json",
+  "png": "metafory/teksty/2026-12-12.png"
  }
 ]
