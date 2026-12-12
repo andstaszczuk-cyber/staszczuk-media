@@ -1,0 +1,11 @@
+{
+ "layout": "G2",
+ "palette": "s_dark",
+ "font": "bebas",
+ "art": "split",
+ "kicker": "mecz kolegi",
+ "headline": "Obejrzyj mecz *kolegi*",
+ "body": "W sobotę bez obsady? Pojedź na sparing, który sędziuje kolega. Z trybun widać rzeczy, których na boisku nie zauważasz: ustawienie, tempo, mowę ciała. Po meczu powiedz mu, co mu wyszło.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}
