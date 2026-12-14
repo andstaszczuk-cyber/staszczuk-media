@@ -1,0 +1,11 @@
+{
+ "layout": "G5",
+ "palette": "m_jasny",
+ "font": "anton",
+ "art": "path",
+ "kicker": "droga do szkoły",
+ "headline": "Kawałek drogi *na nogach*",
+ "body": "Jeśli możesz, przejdź dziś część drogi do szkoły pieszo. Kilka minut marszu rano budzi ciało i głowę, a na pierwszej lekcji łatwiej się skupić. Czapka na głowę i w drogę.",
+ "handle": "@madrysport.pl",
+ "showHandle": true
+}

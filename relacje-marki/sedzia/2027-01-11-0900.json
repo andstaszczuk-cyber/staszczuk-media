@@ -1,0 +1,11 @@
+{
+ "layout": "G2",
+ "palette": "s_red",
+ "font": "raj",
+ "art": "gauge",
+ "kicker": "przerwa w meczu",
+ "headline": "Przerwa to czas *dla głowy*",
+ "body": "W przerwie łatwo w kółko rozpamiętywać jedną sytuację z pierwszej połowy. Napij się, wymień z asystentami dwie uwagi i ustal jedną rzecz na drugą połowę. Resztę zostaw na spokojną analizę po meczu.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}
