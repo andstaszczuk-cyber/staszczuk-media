@@ -807,7 +807,7 @@
     "ocena": 3,
     "tekst": "Jesteś tak dobry jak twoje ostatnie zawody? Guzik prawda.",
     "zrodlo": "bank",
-    "uzyta": null
+    "uzyta": "2026-12-14"
   },
   {
     "id": 21,
@@ -13512,6 +13512,36 @@
     "typ": "zdanie",
     "tekst": "Wolę długoterminowe działanie z jednoczesnym bieżącym decydowaniem. Bez planu zostaje samo bieżące decydowanie.",
     "zrodlo": "zoom 2026-12-12",
+    "uzyta": null
+  },
+  {
+    "id": 1358,
+    "nr_banku": null,
+    "temat": "regeneracja i sen",
+    "typ": "zdanie",
+    "ocena": null,
+    "tekst": "Czasem po kilku tygodniach przerwy wychodzi to, co wcześniej nie wychodziło na treningu. Mózg układa sobie umiejętność, ale potrzebuje na to przestrzeni i energii, a nie kolejnego treningu.",
+    "zrodlo": "zoom 2026-12-14",
+    "uzyta": null
+  },
+  {
+    "id": 1359,
+    "nr_banku": null,
+    "temat": "nauka i rozwój",
+    "typ": "zdanie",
+    "ocena": null,
+    "tekst": "Gdyby na początku ktoś ci powiedział, że za rok będziesz swobodny, pewnie byś nie uwierzył. A jednak tak się stało. Z nową umiejętnością bywa podobnie: dziś jeszcze nie wychodzi, ale nie musi tak zostać.",
+    "zrodlo": "zoom 2026-12-14",
+    "uzyta": null
+  },
+  {
+    "id": 1360,
+    "nr_banku": null,
+    "temat": "nauka i rozwój",
+    "typ": "zdanie",
+    "ocena": null,
+    "tekst": "Uczyć się można do końca życia. Z wiekiem idzie trochę wolniej, ale masz doświadczenie, którego nastolatki nie mają, i nie da się go przeskoczyć.",
+    "zrodlo": "zoom 2026-12-14",
     "uzyta": null
   }
 ]
