@@ -1,0 +1,11 @@
+{
+ "layout": "G4",
+ "palette": "m_ciemny",
+ "font": "playfair",
+ "art": "stairs",
+ "kicker": "schody w szkole",
+ "headline": "Schody to *mały trening*",
+ "body": "Wtorek w szkole to sporo siedzenia. Wybieraj schody, kiedy tylko się da, i wchodź spokojnie, stawiając całą stopę. Nogi dostaną trochę ruchu, a głowa krótką przerwę od ławki.",
+ "handle": "@madrysport.pl",
+ "showHandle": true
+}
