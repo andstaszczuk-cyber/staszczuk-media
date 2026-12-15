@@ -1258,5 +1258,29 @@
   "art": "dots",
   "metricool_id": 468502970,
   "uuid": "-7537413227871845181"
+ },
+ {
+  "data": "2027-01-12",
+  "godzina": "09:00",
+  "kicker": "schody w szkole",
+  "headline": "Schody to *mały trening*",
+  "layout": "G4",
+  "palette": "m_ciemny",
+  "font": "playfair",
+  "art": "stairs",
+  "metricool_id": 470232494,
+  "uuid": "3103163127195387429"
+ },
+ {
+  "data": "2027-01-12",
+  "godzina": "19:30",
+  "kicker": "wstyd po błędzie",
+  "headline": "Wstyd mija *szybciej*, niż myślisz",
+  "layout": "G7",
+  "palette": "m_jasny",
+  "font": "raj",
+  "art": "waves",
+  "metricool_id": 470232520,
+  "uuid": "-4294191842151807124"
  }
 ]

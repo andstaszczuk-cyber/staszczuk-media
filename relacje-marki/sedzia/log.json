@@ -1258,5 +1258,29 @@
   "art": "stairs",
   "metricool_id": 468502764,
   "uuid": "1197431064393565117"
+ },
+ {
+  "data": "2027-01-12",
+  "godzina": "09:00",
+  "kicker": "rozgrzewka sędziego",
+  "headline": "Zimą rozgrzewka *trwa dłużej*",
+  "layout": "G6",
+  "palette": "s_dark",
+  "font": "anton",
+  "art": "scale",
+  "metricool_id": 470232312,
+  "uuid": "3013864633173298770"
+ },
+ {
+  "data": "2027-01-12",
+  "godzina": "19:30",
+  "kicker": "telefon w szatni",
+  "headline": "Odłóż telefon *przed meczem*",
+  "layout": "G1",
+  "palette": "s_red",
+  "font": "bebas",
+  "art": "hourglass",
+  "metricool_id": 470232331,
+  "uuid": "-4178762611012515631"
  }
 ]
