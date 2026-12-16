@@ -367,7 +367,7 @@
   "ocena": null,
   "tekst": "Patrzyła na ciebie cała hala i zrobiłeś swoje. Następny raz będzie łatwiejszy, bo już się z tym zmierzyłeś.",
   "zrodlo": "zoom 2026-10-28",
-  "uzyta": null
+  "uzyta": "2026-12-16"
  },
  {
   "id": 1257,
@@ -13552,6 +13552,26 @@
   "ocena": null,
   "tekst": "Dziś czujesz się dobrze, bo dbałeś o to wcześniej. Kryzys też ma swoją historię: często dało się go uniknąć, gdybyś nie zbywał sygnałów od ciała i głowy.",
   "zrodlo": "zoom 2026-12-14",
+  "uzyta": null
+ },
+ {
+  "id": 1362,
+  "nr_banku": null,
+  "temat": "emocje i złość",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Wstyd to informacja, że zrobiłeś coś niezgodnie z tym, co ustaliłeś z innymi. Nie musisz się nim obwiniać. Potraktuj go jak sygnał, żeby następnym razem dotrzymać słowa.",
+  "zrodlo": "zoom 2026-12-15",
+  "uzyta": null
+ },
+ {
+  "id": 1363,
+  "nr_banku": null,
+  "temat": "porażka i błąd",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Mówisz, że start był okropny? Samo słowo okropny nic nie mówi. Lepiej zapytaj: co zrobiłem tak, jak trzeba, i co mogę zrobić inaczej?",
+  "zrodlo": "zoom 2026-12-15",
   "uzyta": null
  }
 ]

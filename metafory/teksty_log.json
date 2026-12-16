@@ -738,5 +738,20 @@
   "png": "metafory/teksty/2026-12-14.png",
   "metricool_id": 467368586,
   "metricool_uuid": "-7871176305146902393"
+ },
+ {
+  "data": "2026-12-16",
+  "id": 1256,
+  "zrodlo": "zoom",
+  "layout": "L1",
+  "photo": "metafory/zdjecia/9260_kolor.jpg",
+  "palette": "black",
+  "font": "bebas",
+  "focus": 40,
+  "tilt": -2,
+  "headline": "Patrzy *cała hala*",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-16.json",
+  "png": "metafory/teksty/2026-12-16.png"
  }
 ]
