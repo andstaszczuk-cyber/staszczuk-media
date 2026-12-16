@@ -1,0 +1,11 @@
+{
+ "layout": "G5",
+ "palette": "r_white",
+ "font": "anton",
+ "art": "split",
+ "kicker": "zdjęcia w sieci",
+ "headline": "Zapytaj, zanim *wrzucisz* zdjęcie",
+ "body": "Zdjęcie dziecka z meczu cieszy całą rodzinę, ale po słabszym występie dziecko może nie chcieć być pokazywane. Zapytaj je, które zdjęcie może trafić do sieci. To mała rzecz, a dziecko czuje, że ma głos.",
+ "handle": "@sportowarodzina",
+ "showHandle": true
+}

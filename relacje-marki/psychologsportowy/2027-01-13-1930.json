@@ -1,0 +1,11 @@
+{
+ "layout": "G7",
+ "palette": "p_grafit",
+ "font": "playfair",
+ "art": "compass",
+ "kicker": "pytaj dlaczego",
+ "headline": "Zapytaj trenera *dlaczego*",
+ "body": "Rozumiesz, po co robisz ćwiczenie? Wtedy potrafisz użyć go sam w trakcie meczu. Samo naśladowanie schematu tego nie daje. Jutro po treningu zadaj trenerowi jedno takie pytanie.",
+ "handle": "@psychologsportowy",
+ "showHandle": true
+}

@@ -1,0 +1,11 @@
+{
+ "layout": "G3",
+ "palette": "s_yellow",
+ "font": "anton",
+ "art": "target",
+ "kicker": "rzut karny",
+ "headline": "Przy karnym trzymaj się *listy*",
+ "body": "Przy rzucie karnym wszyscy patrzą na ciebie, a ty masz do zrobienia kilka prostych rzeczy: ustawienie, linia bramkowa, bramkarz, gwizdek. Trzymaj się tej listy, a emocje zostaw zawodnikom.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}
