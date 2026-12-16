@@ -1282,5 +1282,29 @@
   "art": "hourglass",
   "metricool_id": 470232331,
   "uuid": "-4178762611012515631"
+ },
+ {
+  "data": "2027-01-13",
+  "godzina": "09:00",
+  "kicker": "rzut karny",
+  "headline": "Przy karnym trzymaj się *listy*",
+  "layout": "G3",
+  "palette": "s_yellow",
+  "font": "anton",
+  "art": "target",
+  "metricool_id": 471905417,
+  "uuid": "6843187305515009680"
+ },
+ {
+  "data": "2027-01-13",
+  "godzina": "19:30",
+  "kicker": "czwarty sędzia",
+  "headline": "Czwarty sędzia też *sędziuje*",
+  "layout": "G7",
+  "palette": "s_red",
+  "font": "raj",
+  "art": "bubbles",
+  "metricool_id": 471905436,
+  "uuid": "-5283588147711424296"
  }
 ]

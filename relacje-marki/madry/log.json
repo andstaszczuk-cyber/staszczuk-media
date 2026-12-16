@@ -1282,5 +1282,29 @@
   "art": "waves",
   "metricool_id": 470232520,
   "uuid": "-4294191842151807124"
+ },
+ {
+  "data": "2027-01-13",
+  "godzina": "09:00",
+  "kicker": "lekcja WF",
+  "headline": "WF to też *twój ruch*",
+  "layout": "G1",
+  "palette": "m_jasny",
+  "font": "bebas",
+  "art": "pulse",
+  "metricool_id": 471905636,
+  "uuid": "3014834410824944412"
+ },
+ {
+  "data": "2027-01-13",
+  "godzina": "19:30",
+  "kicker": "podziękuj ciału",
+  "headline": "Podziękuj *ciału* za dzień",
+  "layout": "G5",
+  "palette": "m_roz",
+  "font": "raj",
+  "art": "battery",
+  "metricool_id": 471905681,
+  "uuid": "-6102263477140831140"
  }
 ]

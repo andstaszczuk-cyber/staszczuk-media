@@ -1282,5 +1282,29 @@
   "art": "battery",
   "metricool_id": 470232463,
   "uuid": "1320570006265741676"
+ },
+ {
+  "data": "2027-01-13",
+  "godzina": "09:00",
+  "kicker": "nuda na treningu",
+  "headline": "Nuda to też *trening*",
+  "layout": "G4",
+  "palette": "p_zolty",
+  "font": "anton",
+  "art": "waves",
+  "metricool_id": 471905563,
+  "uuid": "5192677197364609059"
+ },
+ {
+  "data": "2027-01-13",
+  "godzina": "19:30",
+  "kicker": "pytaj dlaczego",
+  "headline": "Zapytaj trenera *dlaczego*",
+  "layout": "G7",
+  "palette": "p_grafit",
+  "font": "playfair",
+  "art": "compass",
+  "metricool_id": 471905600,
+  "uuid": "3748944779078486685"
  }
 ]
