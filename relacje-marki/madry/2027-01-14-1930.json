@@ -1,0 +1,11 @@
+{
+ "layout": "G4",
+ "palette": "m_ciemny",
+ "font": "bebas",
+ "art": "dots",
+ "kicker": "oglądanie zawodów",
+ "headline": "Oglądaj sport *jak trener*",
+ "body": "Kiedy oglądasz mecz albo zawody w telewizji, wybierz jednego zawodnika i patrz tylko na niego. Co robi, gdy czeka na swoją kolej? Jutro na treningu spróbuj jednej z tych rzeczy.",
+ "handle": "@madrysport.pl",
+ "showHandle": true
+}
