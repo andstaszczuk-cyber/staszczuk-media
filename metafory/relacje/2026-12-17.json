@@ -1,0 +1,10 @@
+{
+ "layout": "G2",
+ "svg": "<path d='M180 430 L470 430 L760 250 L760 750 L470 570 L180 570Z' fill='{acc}'/><rect x='215' y='430' width='255' height='140' fill='{ink}' opacity='.9'/><path d='M260 570 L330 570 L360 760 L290 760Z' fill='{ink}'/><path d='M820 380 Q900 500 820 620' fill='none' stroke='{ink}' stroke-width='22' stroke-linecap='round'/><path d='M875 310 Q990 500 875 690' fill='none' stroke='{soft}' stroke-width='22' stroke-linecap='round'/><path d='M925 250 Q1080 500 925 750' fill='none' stroke='{soft}' stroke-width='18' stroke-linecap='round' opacity='.6'/>",
+ "palette": "black",
+ "font": "anton",
+ "tilt": -2,
+ "kicker": "dystans",
+ "headline": "Ktoś na ciebie *krzyczy*?",
+ "body": "Wyobraź sobie, że ma wielkie uszy jak z kreskówki. Łatwiej wtedy złapać dystans do krzyku. *Tylko nie śmiej się na głos, bo zdenerwuje się jeszcze bardziej.*"
+}

@@ -13573,5 +13573,45 @@
   "tekst": "Mówisz, że start był okropny? Samo słowo okropny nic nie mówi. Lepiej zapytaj: co zrobiłem tak, jak trzeba, i co mogę zrobić inaczej?",
   "zrodlo": "zoom 2026-12-15",
   "uzyta": null
+ },
+ {
+  "id": 1364,
+  "nr_banku": null,
+  "temat": "porównywanie z innymi",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Każdy pokazuje w sieci tylko to, co mu wyszło. Kłopoty, wątpliwości i brak pewności zostają w domach, więc łatwo uznać, że tylko ty tak masz. Nie jesteś w tym sam.",
+  "zrodlo": "zoom 2026-12-16",
+  "uzyta": null
+ },
+ {
+  "id": 1365,
+  "nr_banku": null,
+  "temat": "motywacja",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Talent jest ważny na samym początku. Z biegiem lat o różnicy decyduje to, kto pracuje regularnie i nie odpuszcza. Wytrwałość i powtarzalność potrafią ją zniwelować.",
+  "zrodlo": "zoom 2026-12-16",
+  "uzyta": null
+ },
+ {
+  "id": 1366,
+  "nr_banku": null,
+  "temat": "koncentracja",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Myśli nie da się wyłączyć. Możesz za to zauważyć, że wpadła, nie zająć się nią i pozwolić jej przepłynąć. Wracasz do zadania i tyle.",
+  "zrodlo": "zoom 2026-12-17",
+  "uzyta": null
+ },
+ {
+  "id": 1367,
+  "nr_banku": null,
+  "temat": "emocje i złość",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Pytanie, które wpada ci do głowy, nie znaczy, że masz na nie odpowiadać. Myśli będą się pojawiać, a ty i tak możesz robić swoje.",
+  "zrodlo": "zoom 2026-12-17",
+  "uzyta": null
  }
 ]
