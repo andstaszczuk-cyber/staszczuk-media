@@ -1306,5 +1306,29 @@
   "art": "bubbles",
   "metricool_id": 471905436,
   "uuid": "-5283588147711424296"
+ },
+ {
+  "data": "2027-01-14",
+  "godzina": "09:00",
+  "kicker": "prawo korzyści",
+  "headline": "Korzyść to decyzja *z cierpliwością*",
+  "layout": "G4",
+  "palette": "s_dark",
+  "font": "bebas",
+  "art": "path",
+  "metricool_id": 473584015,
+  "uuid": "3347472893077245021"
+ },
+ {
+  "data": "2027-01-14",
+  "godzina": "19:30",
+  "kicker": "dobre decyzje",
+  "headline": "Zapamiętaj też *dobre* decyzje",
+  "layout": "G2",
+  "palette": "s_yellow",
+  "font": "raj",
+  "art": "bars",
+  "metricool_id": 473584041,
+  "uuid": "-3495105409602796285"
  }
 ]

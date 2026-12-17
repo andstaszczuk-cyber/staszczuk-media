@@ -1306,5 +1306,29 @@
   "art": "compass",
   "metricool_id": 471905600,
   "uuid": "3748944779078486685"
+ },
+ {
+  "data": "2027-01-14",
+  "godzina": "09:00",
+  "kicker": "mowa ciała",
+  "headline": "Głowa w górę *po błędzie*",
+  "layout": "G3",
+  "palette": "p_grafit",
+  "font": "bebas",
+  "art": "mirror",
+  "metricool_id": 473584141,
+  "uuid": "-3978555616171964516"
+ },
+ {
+  "data": "2027-01-14",
+  "godzina": "19:30",
+  "kicker": "kartka z dowodami",
+  "headline": "Zbieraj *dowody*, że potrafisz",
+  "layout": "G5",
+  "palette": "p_zolty",
+  "font": "raj",
+  "art": "stairs",
+  "metricool_id": 473584178,
+  "uuid": "8246715240878196991"
  }
 ]

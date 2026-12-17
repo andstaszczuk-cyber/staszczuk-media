@@ -1306,5 +1306,29 @@
   "art": "split",
   "metricool_id": 471905518,
   "uuid": "2954389571369716815"
+ },
+ {
+  "data": "2027-01-14",
+  "godzina": "09:00",
+  "kicker": "odejście kolegi",
+  "headline": "Gdy *kolega* kończy z treningami",
+  "layout": "G3",
+  "palette": "r_cream",
+  "font": "playfair",
+  "art": "path",
+  "metricool_id": 473584081,
+  "uuid": "5619317810843239296"
+ },
+ {
+  "data": "2027-01-14",
+  "godzina": "19:30",
+  "kicker": "cel dziecka",
+  "headline": "Czyj to *cel*?",
+  "layout": "G2",
+  "palette": "r_khaki",
+  "font": "anton",
+  "art": "target",
+  "metricool_id": 473584100,
+  "uuid": "-6597293050342192226"
  }
 ]

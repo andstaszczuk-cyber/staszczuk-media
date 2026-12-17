@@ -1306,5 +1306,29 @@
   "art": "battery",
   "metricool_id": 471905681,
   "uuid": "-6102263477140831140"
+ },
+ {
+  "data": "2027-01-14",
+  "godzina": "09:00",
+  "kicker": "spór w drużynie",
+  "headline": "Po kłótni zrób *pierwszy* krok",
+  "layout": "G3",
+  "palette": "m_roz",
+  "font": "playfair",
+  "art": "bubbles",
+  "metricool_id": 473584207,
+  "uuid": "75461321895987390"
+ },
+ {
+  "data": "2027-01-14",
+  "godzina": "19:30",
+  "kicker": "oglądanie zawodów",
+  "headline": "Oglądaj sport *jak trener*",
+  "layout": "G4",
+  "palette": "m_ciemny",
+  "font": "bebas",
+  "art": "dots",
+  "metricool_id": 473584222,
+  "uuid": "-3561370399530597656"
  }
 ]
