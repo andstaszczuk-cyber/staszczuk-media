@@ -706,5 +706,17 @@
     "layout": "relacja-wpis",
     "palette": "red",
     "uwaga": "relacja i post FB z zadania Nowy wpis na blogu"
+  },
+  {
+    "data": "2026-12-17",
+    "url": "https://andrzejstaszczuk.pl/2026/12/17/stres-przed-wazeniem-sporty-walki/",
+    "tytul_wpisu": "Boję się ważenia bardziej niż walki. Stres przed kontrolą wagi",
+    "layout": "relacja-wpis",
+    "palette": "red",
+    "uwaga": "relacja i post FB z zadania Nowy wpis na blogu",
+    "godzina": "15:00",
+    "png": "psychologsportu/relacje/2026-12-17-stres-przed-wazeniem/relacja.png",
+    "metricool_uuid": "5796612654743439653",
+    "metricool_id": 472537388
   }
 ]
