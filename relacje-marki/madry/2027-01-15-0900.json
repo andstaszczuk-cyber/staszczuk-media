@@ -1,0 +1,11 @@
+{
+ "layout": "G2",
+ "palette": "m_ciemny",
+ "font": "raj",
+ "art": "battery",
+ "kicker": "śniadanie",
+ "headline": "Śniadanie to *paliwo* na ranek",
+ "body": "Rano po ciemku trudno coś przełknąć, szczególnie gdy się spieszysz. Zjedz choćby coś małego, co lubisz. Ciało łatwiej wtedy przetrwa lekcje i popołudniowy trening, a głowa lepiej się skupi.",
+ "handle": "@madrysport.pl",
+ "showHandle": true
+}
