@@ -755,5 +755,19 @@
   "png": "metafory/teksty/2026-12-16.png",
   "metricool_id": 470843386,
   "metricool_uuid": "-8069038670807873318"
+ },
+ {
+  "data": "2026-12-18",
+  "id": 21,
+  "zrodlo": "bank",
+  "layout": "G6",
+  "photo": "art:mirror",
+  "palette": "red",
+  "font": "playfair",
+  "tilt": -2,
+  "headline": "Nie *gub siebie*",
+  "spec": "metafory/teksty/2026-12-18.json",
+  "png": "metafory/teksty/2026-12-18.png",
+  "godzina": "12:30"
  }
 ]

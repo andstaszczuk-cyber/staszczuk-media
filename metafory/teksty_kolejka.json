@@ -817,7 +817,7 @@
   "ocena": 3,
   "tekst": "Najgorsze to stracić siebie. Ludzie odchodzą, a ty nie masz ani ich, ani siebie.",
   "zrodlo": "bank",
-  "uzyta": null
+  "uzyta": "2026-12-18"
  },
  {
   "id": 22,
@@ -13611,6 +13611,36 @@
   "typ": "zdanie",
   "ocena": null,
   "tekst": "Pytanie, które wpada ci do głowy, nie znaczy, że masz na nie odpowiadać. Myśli będą się pojawiać, a ty i tak możesz robić swoje.",
+  "zrodlo": "zoom 2026-12-17",
+  "uzyta": null
+ },
+ {
+  "id": 1368,
+  "nr_banku": null,
+  "temat": "zmiana i nawyki",
+  "typ": "przewrotka",
+  "ocena": null,
+  "tekst": "Wydaje nam się, że jak raz coś przepracujesz, to stare nawyki już nie wrócą. Wrócą. Jeden gorszy dzień nie przekreśla zmiany: wchodzisz w nowy nawyk i rozpędzasz się od nowa, jak na początku sezonu.",
+  "zrodlo": "zoom 2026-12-17",
+  "uzyta": null
+ },
+ {
+  "id": 1369,
+  "nr_banku": null,
+  "temat": "myśli i emocje",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Sensowne pytanie to nie: co by było, gdyby. Sensowne pytanie brzmi: co mogę zrobić teraz? Pytanie, które nic nie wnosi, możesz sobie odpuścić.",
+  "zrodlo": "zoom 2026-12-17",
+  "uzyta": null
+ },
+ {
+  "id": 1370,
+  "nr_banku": null,
+  "temat": "myśli i emocje",
+  "typ": "pytanie",
+  "ocena": null,
+  "tekst": "W głowie mamy dużo więcej głosów, niż nam się wydaje. Pytanie brzmi, którego z nich będziesz słuchać.",
   "zrodlo": "zoom 2026-12-17",
   "uzyta": null
  }
