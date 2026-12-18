@@ -1330,5 +1330,29 @@
   "art": "dots",
   "metricool_id": 473584222,
   "uuid": "-3561370399530597656"
+ },
+ {
+  "data": "2027-01-15",
+  "godzina": "09:00",
+  "kicker": "śniadanie",
+  "headline": "Śniadanie to *paliwo* na ranek",
+  "layout": "G2",
+  "palette": "m_ciemny",
+  "font": "raj",
+  "art": "battery",
+  "metricool_id": 475189615,
+  "uuid": "-6280097683403423401"
+ },
+ {
+  "data": "2027-01-15",
+  "godzina": "19:30",
+  "kicker": "inny sport",
+  "headline": "Spróbuj czegoś *zupełnie* innego",
+  "layout": "G6",
+  "palette": "m_jasny",
+  "font": "anton",
+  "art": "mountain",
+  "metricool_id": 475189636,
+  "uuid": "-2912315785694720834"
  }
 ]

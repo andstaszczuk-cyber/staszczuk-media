@@ -1330,5 +1330,29 @@
   "art": "stairs",
   "metricool_id": 473584178,
   "uuid": "8246715240878196991"
+ },
+ {
+  "data": "2027-01-15",
+  "godzina": "09:00",
+  "kicker": "porównania",
+  "headline": "Porównuj się *z sobą* sprzed roku",
+  "layout": "G6",
+  "palette": "p_grafit",
+  "font": "anton",
+  "art": "target",
+  "metricool_id": 475189569,
+  "uuid": "99941246159571037"
+ },
+ {
+  "data": "2027-01-15",
+  "godzina": "19:30",
+  "kicker": "wolny weekend",
+  "headline": "Wolny weekend to *też* plan",
+  "layout": "G1",
+  "palette": "p_zolty",
+  "font": "playfair",
+  "art": "hourglass",
+  "metricool_id": 475189589,
+  "uuid": "-5086275072092320717"
  }
 ]

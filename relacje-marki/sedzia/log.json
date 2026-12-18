@@ -1330,5 +1330,29 @@
   "art": "bars",
   "metricool_id": 473584041,
   "uuid": "-3495105409602796285"
+ },
+ {
+  "data": "2027-01-15",
+  "godzina": "09:00",
+  "kicker": "oddech przed gwizdkiem",
+  "headline": "Jeden *wolny wydech* przed gwizdkiem",
+  "layout": "G8",
+  "palette": "s_red",
+  "font": "playfair",
+  "art": "compass",
+  "metricool_id": 475189468,
+  "uuid": "-6617198703499065275"
+ },
+ {
+  "data": "2027-01-15",
+  "godzina": "19:30",
+  "kicker": "uśmiech na boisku",
+  "headline": "Uśmiech też jest *narzędziem*",
+  "layout": "G6",
+  "palette": "s_dark",
+  "font": "bebas",
+  "art": "gauge",
+  "metricool_id": 475189492,
+  "uuid": "-5854838285899643614"
  }
 ]

@@ -1330,5 +1330,29 @@
   "art": "target",
   "metricool_id": 473584100,
   "uuid": "-6597293050342192226"
+ },
+ {
+  "data": "2027-01-15",
+  "godzina": "09:00",
+  "kicker": "ferie bez planu",
+  "headline": "Zostaw w feriach *wolne* dni",
+  "layout": "G8",
+  "palette": "r_white",
+  "font": "playfair",
+  "art": "waves",
+  "metricool_id": 475189528,
+  "uuid": "3424555013711610896"
+ },
+ {
+  "data": "2027-01-15",
+  "godzina": "19:30",
+  "kicker": "strach przed meczem",
+  "headline": "Zapytaj, *czego* się boi",
+  "layout": "G4",
+  "palette": "r_cream",
+  "font": "bebas",
+  "art": "scale",
+  "metricool_id": 475189542,
+  "uuid": "429780836655777456"
  }
 ]
