@@ -1354,5 +1354,29 @@
   "art": "mountain",
   "metricool_id": 475189636,
   "uuid": "-2912315785694720834"
+ },
+ {
+  "data": "2027-01-16",
+  "godzina": "09:00",
+  "kicker": "naucz młodszego",
+  "headline": "Naucz czegoś *młodszego*",
+  "layout": "G5",
+  "palette": "m_roz",
+  "font": "anton",
+  "art": "path",
+  "metricool_id": 476361611,
+  "uuid": "-1871039128033802539"
+ },
+ {
+  "data": "2027-01-16",
+  "godzina": "19:30",
+  "kicker": "ciekawość ciała",
+  "headline": "Ciekawe, *jak to działa*?",
+  "layout": "G7",
+  "palette": "m_jasny",
+  "font": "raj",
+  "art": "pulse",
+  "metricool_id": 476361646,
+  "uuid": "-6076908642660104431"
  }
 ]

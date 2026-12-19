@@ -1354,5 +1354,29 @@
   "art": "scale",
   "metricool_id": 475189542,
   "uuid": "429780836655777456"
+ },
+ {
+  "data": "2027-01-16",
+  "godzina": "09:00",
+  "kicker": "kibic całej drużyny",
+  "headline": "Kibicuj *całej* drużynie",
+  "layout": "G5",
+  "palette": "r_khaki",
+  "font": "raj",
+  "art": "bubbles",
+  "metricool_id": 476361531,
+  "uuid": "-8528030667790597085"
+ },
+ {
+  "data": "2027-01-16",
+  "godzina": "19:30",
+  "kicker": "ruch rodzica",
+  "headline": "A ty kiedy *się ruszasz*?",
+  "layout": "G7",
+  "palette": "r_cream",
+  "font": "bebas",
+  "art": "pulse",
+  "metricool_id": 476361545,
+  "uuid": "4137166939482834463"
  }
 ]

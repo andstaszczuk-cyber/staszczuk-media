@@ -1354,5 +1354,29 @@
   "art": "gauge",
   "metricool_id": 475189492,
   "uuid": "-5854838285899643614"
+ },
+ {
+  "data": "2027-01-16",
+  "godzina": "09:00",
+  "kicker": "hasło na mecz",
+  "headline": "Jedno *słowo* na cały mecz",
+  "layout": "G3",
+  "palette": "s_yellow",
+  "font": "raj",
+  "art": "bubbles",
+  "metricool_id": 476361482,
+  "uuid": "6632600429216024406"
+ },
+ {
+  "data": "2027-01-16",
+  "godzina": "19:30",
+  "kicker": "regeneracja po meczu",
+  "headline": "Po meczu też *masz robotę*",
+  "layout": "G1",
+  "palette": "s_red",
+  "font": "anton",
+  "art": "battery",
+  "metricool_id": 476361498,
+  "uuid": "-8865128498359415155"
  }
 ]
