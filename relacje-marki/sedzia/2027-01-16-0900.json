@@ -1,0 +1,11 @@
+{
+ "layout": "G3",
+ "palette": "s_yellow",
+ "font": "raj",
+ "art": "bubbles",
+ "kicker": "hasło na mecz",
+ "headline": "Jedno *słowo* na cały mecz",
+ "body": "Wybierz przed meczem jedno krótkie hasło, które ustawia cię na zadanie, na przykład spokój albo ustawienie. Gdy robi się gorąco, powtórz je w głowie. Krótkie słowo szybciej wraca niż długa instrukcja.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}

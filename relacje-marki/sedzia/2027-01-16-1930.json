@@ -1,0 +1,11 @@
+{
+ "layout": "G1",
+ "palette": "s_red",
+ "font": "anton",
+ "art": "battery",
+ "kicker": "regeneracja po meczu",
+ "headline": "Po meczu też *masz robotę*",
+ "body": "Po meczu na mrozie ciało jest wychłodzone, a głowa jeszcze gra. Ciepły prysznic, coś ciepłego do jedzenia i spokojny wieczór to też część sędziowania. Jutro podziękujesz sobie za ten odpoczynek.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}
