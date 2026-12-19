@@ -1,0 +1,10 @@
+{
+ "layout": "G4",
+ "svg": "<rect x='90' y='560' width='820' height='40' rx='20' fill='{soft}' opacity='.6'/><rect x='90' y='560' width='540' height='40' rx='20' fill='{ink}'/><path d='M360 580 L400 450 L450 700 L490 580' fill='none' stroke='{acc}' stroke-width='24' stroke-linejoin='round' stroke-linecap='round'/><circle cx='630' cy='580' r='44' fill='{acc}'/><path d='M630 510 Q560 330 400 400' fill='none' stroke='{ink}' stroke-width='22' stroke-linecap='round'/><path d='M375 340 L460 375 L395 450Z' fill='{ink}'/><path d='M330 810 L190 880 L330 950Z M520 810 L380 880 L520 950Z' fill='{acc}'/><rect x='600' y='835' width='260' height='30' rx='15' fill='{soft}' opacity='.6'/>",
+ "palette": "red",
+ "font": "bebas",
+ "tilt": -2,
+ "kicker": "w wyobraźni",
+ "headline": "Błąd w głowie? *Cofnij taśmę*",
+ "body": "Wyobrażasz sobie swój start i w jednym miejscu robisz błąd. Zrób jak z piosenką w odtwarzaczu. *Cofnij ten fragment i nagraj w jego miejsce takie wykonanie, jakie chcesz powtórzyć w prawdziwym starcie.*"
+}

@@ -723,5 +723,19 @@
   "png": "metafory/relacje/2026-12-17.png",
   "metricool_id": 472528535,
   "metricool_uuid": "-7939888209553571366"
+ },
+ {
+  "data": "2026-12-19",
+  "id": 45,
+  "layout": "G4",
+  "photo": "svg:odtwarzacz cofanie tasmy",
+  "palette": "red",
+  "font": "bebas",
+  "tilt": -2,
+  "headline": "Błąd w głowie? *Cofnij taśmę*",
+  "zrodlo": null,
+  "godzina": "12:30",
+  "spec": "metafory/relacje/2026-12-19.json",
+  "png": "metafory/relacje/2026-12-19.png"
  }
 ]
