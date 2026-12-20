@@ -771,5 +771,20 @@
   "godzina": "12:30",
   "metricool_id": 474180332,
   "metricool_uuid": "-6780251088670997080"
+ },
+ {
+  "data": "2026-12-20",
+  "id": 1257,
+  "zrodlo": "zoom",
+  "layout": "L8",
+  "photo": "metafory/zdjecia/9466_kolor.jpg",
+  "palette": "black",
+  "font": "raj",
+  "focus": 30,
+  "tilt": -2,
+  "headline": "Trening to nie *zawody*",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-20.json",
+  "png": "metafory/teksty/2026-12-20.png"
  }
 ]

@@ -377,7 +377,7 @@
   "ocena": null,
   "tekst": "Trening to przestrzeń bez oceny. Zawody mają konsekwencje. Sama zmiana kontekstu sprawia, że inaczej traktujesz siebie i swoje zadania.",
   "zrodlo": "zoom 2026-10-29",
-  "uzyta": null
+  "uzyta": "2026-12-20"
  },
  {
   "id": 1258,
@@ -13652,6 +13652,36 @@
   "ocena": null,
   "tekst": "Co innego wyobrażać sobie, na czym polega jakaś praca, a co innego zobaczyć ją w rzeczywistości. Jestem zwolennikiem tego, żeby po prostu sprawdzić, idź i zobacz, jak to działa.",
   "zrodlo": "zoom 2026-12-18",
+  "uzyta": null
+ },
+ {
+  "id": 1372,
+  "nr_banku": null,
+  "temat": "emocje i regulacja",
+  "typ": "mocne zdanie",
+  "ocena": null,
+  "tekst": "Nie każdy ma ten sam układ nerwowy. Ktoś reaguje spokojniej od urodzenia i to nie jest jego zasługa. Zamiast się porównywać, skup się na zadaniach do wykonania.",
+  "zrodlo": "zoom 2026-12-19",
+  "uzyta": null
+ },
+ {
+  "id": 1373,
+  "nr_banku": null,
+  "temat": "pewność siebie",
+  "typ": "wyjaśnienie",
+  "ocena": null,
+  "tekst": "Mózg potrzebuje zasobów nazwanych wprost. Zamiast mówić, że idzie ci lepiej, zejdź do szczegółu i zapisz, co konkretnie robisz swobodniej niż jeszcze niedawno.",
+  "zrodlo": "zoom 2026-12-19",
+  "uzyta": null
+ },
+ {
+  "id": 1374,
+  "nr_banku": null,
+  "temat": "zmiana i nauka",
+  "typ": "wyjaśnienie",
+  "ocena": null,
+  "tekst": "Obecne schematy w jakiejś mierze przynoszą ci korzyść. Żeby coś się zmieniło, trzeba włożyć wysiłek i energię w nowe sposoby myślenia, zachowania i działania.",
+  "zrodlo": "zoom 2026-12-19",
   "uzyta": null
  }
 ]
