@@ -1378,5 +1378,29 @@
   "art": "pulse",
   "metricool_id": 476361545,
   "uuid": "4137166939482834463"
+ },
+ {
+  "data": "2027-01-17",
+  "godzina": "09:00",
+  "kicker": "najmłodsze w drużynie",
+  "headline": "Najmłodsze *w drużynie*?",
+  "layout": "G2",
+  "palette": "r_white",
+  "font": "playfair",
+  "art": "stairs",
+  "metricool_id": 477565090,
+  "uuid": "8396778126371931481"
+ },
+ {
+  "data": "2027-01-17",
+  "godzina": "19:30",
+  "kicker": "wygrywać z klasą",
+  "headline": "Wygrana też wymaga *klasy*",
+  "layout": "G6",
+  "palette": "r_khaki",
+  "font": "raj",
+  "art": "scale",
+  "metricool_id": 477565129,
+  "uuid": "-7605017673832840792"
  }
 ]

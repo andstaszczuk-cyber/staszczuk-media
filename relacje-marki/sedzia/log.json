@@ -1378,5 +1378,29 @@
   "art": "battery",
   "metricool_id": 476361498,
   "uuid": "-8865128498359415155"
+ },
+ {
+  "data": "2027-01-17",
+  "godzina": "09:00",
+  "kicker": "twoje atuty",
+  "headline": "Co jest twoją *mocną stroną*?",
+  "layout": "G5",
+  "palette": "s_dark",
+  "font": "playfair",
+  "art": "mountain",
+  "metricool_id": 477565018,
+  "uuid": "-6926228817541642576"
+ },
+ {
+  "data": "2027-01-17",
+  "godzina": "19:30",
+  "kicker": "torba na mecz",
+  "headline": "Spakuj torbę *dzień wcześniej*",
+  "layout": "G8",
+  "palette": "s_yellow",
+  "font": "bebas",
+  "art": "dots",
+  "metricool_id": 477565051,
+  "uuid": "-4103940272105504547"
  }
 ]
