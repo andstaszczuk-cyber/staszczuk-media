@@ -1,0 +1,10 @@
+{
+ "bg": "cream",
+ "slides": [
+  {"kind":"cover","layout":"list","text":"Zanim zapytasz ty, niech *zapyta siebie*","items":["Co było *dobre*?","Czego się *nauczyłem*?","Co *poprawię*?"],"checked":0},
+  {"kind":"point","title":"Zacznij od *dobrego*","body":"Po meczu dziecko pamięta zwykle najgorszą akcję. Raport zaczyna się od tego, co wyszło, a błędy przychodzą potem.","icon":"magnifier"},
+  {"kind":"point","title":"Trzy *zdania*, nie esej","body":"Notes albo telefon, kilka zdań wystarczy. Po kilku tygodniach jest czarno na białym, że się rozwija.","icon":"book"},
+  {"kind":"point","title":"Ty *zrób herbatę*","body":"Nie dyktuj odpowiedzi i nie poprawiaj. To jego raport, a z nim łatwiej o rozmowę z trenerem.","icon":"speech"},
+  {"kind":"end","text":"Zaczynasz od *pytań* czy od *ciszy*?","cta":"Zapisz na później.","icon":"clock"}
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "brand": "sedzia",
+ "theme": "yellow",
+ "pointStyle": "small",
+ "slides": [
+  {"kind":"cover","style":"quote","text":"Nikt nie wie, co jest *za kulisami*, a wszyscy myślą, że wiedzą.","theme":"yellow"},
+  {"kind":"point","title":"Kulisy znasz *tylko ty*","body":"Oceń mecz przez to, co naprawdę widziałeś i na czym byłeś skupiony. To najpełniejszy obraz, jaki istnieje.","icon":"oko"},
+  {"kind":"point","title":"Zostaw coś *dla siebie*","body":"Wybierz, co mówisz zaufanym ludziom, a co zostaje tylko u ciebie. Nie każda ocena zasługuje na wyjaśnienie.","icon":"ucho"},
+  {"kind":"point","title":"Zapytaj, co *to wniesie*","body":"Zanim zaczniesz się tłumaczyć, sprawdź, czy ktoś zmieni zdanie. Jeśli nie, oszczędź energię na następny mecz.","icon":"bateria"},
+  {"kind":"end","text":"Co z ostatniego meczu wiesz *tylko ty*?","cta":"Zapisz i wróć przed kolejnym meczem"}
+ ]
+}
