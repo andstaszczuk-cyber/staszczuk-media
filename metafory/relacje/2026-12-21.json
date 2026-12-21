@@ -1,0 +1,10 @@
+{
+ "layout": "G6",
+ "svg": "<g transform='translate(260 330) scale(.8)'><path d='M-230 -150 L-250 -420 L-110 -300 L110 -300 L250 -420 L230 -150 L150 100 L0 300 L-150 100Z' fill='{acc}'/><path d='M-130 -60 L-50 -30 L-120 10Z M130 -60 L50 -30 L120 10Z' fill='{bg2}'/><path d='M-45 170 L45 170 L0 225Z' fill='{ink}'/></g><g transform='translate(640 500) scale(.4)'><path d='M-230 -150 L-250 -420 L-110 -300 L110 -300 L250 -420 L230 -150 L150 100 L0 300 L-150 100Z' fill='{soft}'/><path d='M-130 -60 L-50 -30 L-120 10Z M130 -60 L50 -30 L120 10Z' fill='{bg2}'/><path d='M-45 170 L45 170 L0 225Z' fill='{ink}'/></g><circle cx='110' cy='740' r='15' fill='{ink}'/><circle cx='175' cy='765' r='15' fill='{ink}'/><circle cx='240' cy='740' r='15' fill='{ink}'/><circle cx='305' cy='765' r='15' fill='{ink}'/><circle cx='370' cy='740' r='15' fill='{ink}'/>",
+ "palette": "cream",
+ "font": "raj",
+ "tilt": -2,
+ "kicker": "dwa głosy",
+ "headline": "Którego *wilka* karmisz?",
+ "body": "Masz w sobie dwa wilki. Jeden mówi, że jest okej, drugi, że ciągle musisz coś udowodnić. Rośnie ten, którego karmisz uwagą. *Zauważ, który odzywa się częściej, i karm ten, który ci pomaga.*"
+}

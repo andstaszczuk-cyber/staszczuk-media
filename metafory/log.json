@@ -739,5 +739,19 @@
   "png": "metafory/relacje/2026-12-19.png",
   "metricool_id": 475672154,
   "metricool_uuid": "1758478728922812077"
+ },
+ {
+  "data": "2026-12-21",
+  "id": 46,
+  "layout": "G6",
+  "photo": "svg:dwa wilki",
+  "palette": "cream",
+  "font": "raj",
+  "tilt": -2,
+  "headline": "Którego *wilka* karmisz?",
+  "zrodlo": null,
+  "godzina": "12:30",
+  "spec": "metafory/relacje/2026-12-21.json",
+  "png": "metafory/relacje/2026-12-21.png"
  }
 ]
