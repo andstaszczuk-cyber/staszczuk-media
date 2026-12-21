@@ -1402,5 +1402,29 @@
   "art": "path",
   "metricool_id": 477565290,
   "uuid": "123881222972461048"
+ },
+ {
+  "data": "2027-01-18",
+  "godzina": "09:00",
+  "kicker": "ubranie na cebulkę",
+  "headline": "Ubierz się *na cebulkę*",
+  "layout": "G5",
+  "palette": "m_ciemny",
+  "font": "anton",
+  "art": "waves",
+  "metricool_id": 479389905,
+  "uuid": "29807060214694986"
+ },
+ {
+  "data": "2027-01-18",
+  "godzina": "19:30",
+  "kicker": "książka na wieczór",
+  "headline": "Wieczorem sięgnij *po książkę*",
+  "layout": "G2",
+  "palette": "m_roz",
+  "font": "raj",
+  "art": "bars",
+  "metricool_id": 479389928,
+  "uuid": "8896103898549603815"
  }
 ]
