@@ -1,0 +1,10 @@
+{
+ "bg": "khaki",
+ "slides": [
+  {"kind":"cover","layout":"bubble","bubbles":["Znowu to samo ćwiczenie. Po co mi to?","*Bo trener tak kazał.*"],"text":"Łatwiej ćwiczyć, gdy wiesz, *po co*."},
+  {"kind":"point","title":"*Zapytaj* dziecko","body":"Jak ono myśli, po co jest to ćwiczenie? Czasem ma lepszy pomysł, niż ci się wydaje.","icon":"speech"},
+  {"kind":"point","title":"Nie udawaj, że *wiesz*","body":"Nie wiesz? Powiedz: zapytajmy trenera. Dziecko widzi, że pytać wolno.","icon":"magnifier"},
+  {"kind":"point","title":"Połącz to z *grą*","body":"Jedno zdanie wystarczy: to ćwiczysz, żebyś w meczu pierwszy dobiegł do piłki.","icon":"ball"},
+  {"kind":"end","text":"Wiesz, po co dziecko robi to, *czego lubi najmniej*?","cta":"Zapisz na później.","icon":"face"}
+ ]
+}

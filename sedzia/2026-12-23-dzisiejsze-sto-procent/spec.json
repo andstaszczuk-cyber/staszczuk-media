@@ -1,0 +1,12 @@
+{
+ "brand": "sedzia",
+ "theme": "dark",
+ "pointStyle": "bar",
+ "slides": [
+  {"kind":"cover","theme":"photo","scene":"dayform","text":"Dzisiejsze sto procent\\n*jest inne*."},
+  {"kind":"point","title":"Oceń *dzisiejszą* dyspozycję","body":"Uczciwie, bez udawania, że jest super. Ustal, co dziś jest twoim pełnym zaangażowaniem.","icon":"oko"},
+  {"kind":"point","title":"Nie potrzebujesz *pełnej mocy*","body":"Gotowość trochę poniżej własnego maksimum zwykle wystarcza, żeby zrobić swoją robotę.","icon":"bateria"},
+  {"kind":"point","title":"Daj głowie *zadanie*","body":"Na czym jest twoja uwaga w pierwszych minutach? Zadanie zamiast wróżenia z fusów.","icon":"cel"},
+  {"kind":"end","text":"Co jest dziś twoim\\n*pełnym zaangażowaniem*?","cta":"Zapisz i wróć przed meczem"}
+ ]
+}

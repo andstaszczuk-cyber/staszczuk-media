@@ -52,6 +52,13 @@ const S = {
     <text x="680" y="370" font-family="Poppins,sans-serif" font-weight="800" font-size="44" fill="${Y}">dziś</text><text x="640" y="610" font-family="Poppins,sans-serif" font-weight="500" font-size="32" fill="${CR}" fill-opacity=".6">wrzesień</text>
     ${kid(330, 300, 0.82, STAND)}${adult(40, 200, 0.95, { head: [200, 80], sh: [200, 150], hip: [200, 300], lA: [[160, 155], [148, 228], [150, 300]], rA: [[240, 155], [300, 190], [360, 170]], lL: [[185, 305], [180, 400], [176, 495]], rL: [[215, 305], [220, 400], [224, 495]] })}
     <rect y="700" width="1080" height="16" fill="#3A2C2F"/>`),
+  // dyspozycja z dnia na dzień: słupki różnej wysokości, dzisiejszy podświetlony, linia wystarczającej gotowości
+  dayform: () => wrap(`<rect width="1080" height="1350" fill="#1A1517"/><circle cx="800" cy="140" r="280" fill="url(#glow)" opacity=".3"/>
+    ${[[110, 470], [260, 330], [410, 520], [560, 250], [710, 400]].map(([x, h], i) => `<rect x="${x}" y="${700 - h}" width="110" height="${h}" rx="14" fill="${CR}" fill-opacity="${i === 3 ? 1 : .35}"${i === 3 ? ` stroke="${Y}" stroke-width="8"` : ''}/>`).join('')}
+    <rect x="560" y="450" width="110" height="250" rx="14" fill="${Y}"/>
+    <line x1="70" y1="450" x2="1010" y2="450" stroke="${Y}" stroke-width="5" stroke-dasharray="18 14"/>
+    <text x="560" y="760" font-family="Poppins,sans-serif" font-weight="800" font-size="44" fill="${Y}">dziś</text>
+    <rect y="700" width="1080" height="16" fill="#3A2C2F"/>`),
   // trzech sędziów: główny w środku, asystenci z chorągiewkami po bokach, linie kontaktu
   crew: () => wrap(`${light(170, 100, 240)}${light(910, 100, 240)}${stands(430)}<rect y="450" width="1080" height="900" fill="#1B2A1F" opacity=".5"/>
     <line x1="0" y1="700" x2="1080" y2="700" stroke="${CR}" stroke-opacity=".2" stroke-width="6"/>
