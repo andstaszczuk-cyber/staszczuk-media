@@ -827,7 +827,7 @@
   "ocena": 3,
   "tekst": "Mitem jest to, że kiedyś będzie ci się bardziej chciało albo że będziesz bardziej wypoczęty. Albo robisz zmianę, albo jej nie robisz.",
   "zrodlo": "bank",
-  "uzyta": null
+  "uzyta": "2026-12-22"
  },
  {
   "id": 23,
@@ -13682,6 +13682,56 @@
   "ocena": null,
   "tekst": "Obecne schematy w jakiejś mierze przynoszą ci korzyść. Żeby coś się zmieniło, trzeba włożyć wysiłek i energię w nowe sposoby myślenia, zachowania i działania.",
   "zrodlo": "zoom 2026-12-19",
+  "uzyta": null
+ },
+ {
+  "id": 1375,
+  "nr_banku": null,
+  "temat": "błędy",
+  "typ": "mocne zdanie",
+  "ocena": null,
+  "tekst": "Nie bierz błędu na siebie jako człowieka, tylko na daną sytuację. Nie jesteś błędem, tylko podjąłeś decyzję, którą następnym razem możesz zmienić.",
+  "zrodlo": "zoom 2026-12-22",
+  "uzyta": null
+ },
+ {
+  "id": 1376,
+  "nr_banku": null,
+  "temat": "uwaga i telefon",
+  "typ": "wyjaśnienie",
+  "ocena": null,
+  "tekst": "Chcesz mieć spokój od telefonu? Zostaw go w samochodzie. Nie będzie ci się chciało po niego iść na mróz, a życie i tak toczy się dalej.",
+  "zrodlo": "zoom 2026-12-22",
+  "uzyta": null
+ },
+ {
+  "id": 1377,
+  "nr_banku": null,
+  "temat": "zmiana planu",
+  "typ": "wyjaśnienie",
+  "ocena": null,
+  "tekst": "Nie wszystko pójdzie zgodnie z planem. Potraktuj to jako okazję do ćwiczenia elastyczności, bo takich sytuacji będzie jeszcze sporo.",
+  "zrodlo": "zoom 2026-12-22",
+  "uzyta": null
+ },
+ {
+  "id": 1378,
+  "nr_banku": null,
+  "temat": "doświadczenie",
+  "typ": "pytanie",
+  "ocena": null,
+  "tekst": "Co zrobisz inaczej, gdy taka sytuacja wróci? Z trudnego doświadczenia robisz wtedy zasób na kolejne, bo one na pewno jeszcze przyjdą.",
+  "zrodlo": "zoom 2026-12-22",
+  "uzyta": null
+ },
+ {
+  "id": 1379,
+  "nr_banku": null,
+  "temat": "uwaga i ocena",
+  "typ": "wyjaśnienie",
+  "ocena": null,
+  "tekst": "Skupienie na sobie pomaga czuć się mniej ocenianym. Trzeba jednak włożyć w to uwagę i wysiłek, bo samo się nie zrobi.",
+  "zrodlo": "zoom 2026-12-22",
   "uzyta": null
  }
 ]

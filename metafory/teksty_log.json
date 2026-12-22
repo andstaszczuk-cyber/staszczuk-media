@@ -788,5 +788,22 @@
   "png": "metafory/teksty/2026-12-20.png",
   "metricool_id": 476808805,
   "metricool_uuid": "6272075586054013717"
+ },
+ {
+  "data": "2026-12-22",
+  "id": 22,
+  "zrodlo": "bank",
+  "layout": "G2",
+  "photo": "art:hourglass",
+  "palette": "cream",
+  "font": "anton",
+  "focus": null,
+  "tilt": -2,
+  "headline": "Poczekasz, aż *zachce się*?",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-22.json",
+  "png": "metafory/teksty/2026-12-22.png",
+  "metricool_id": null,
+  "metricool_uuid": null
  }
 ]

@@ -1,5 +1,5 @@
 {
- "ostatnio_do": "2026-12-21T10:41:00Z",
+ "ostatnio_do": "2026-12-22T09:41:00Z",
  "spotkania": [
   {
    "uuid": "04C47BC7-7427-4DC9-81FB-9F764243DDE5",
@@ -1110,6 +1110,38 @@
    "data": "2026-12-21",
    "temat": "spotkanie wstępne z zawodnikiem",
    "dodano_mysli": 0,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "4C3007AC-CF32-43E2-A3E1-512738E3D422",
+   "data": "2026-12-21",
+   "temat": "rozmowa z zawodnikiem",
+   "dodano_mysli": 1,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "BA266E58-E0B1-4446-9173-1B32A2720EF5",
+   "data": "2026-12-21",
+   "temat": "sesja z zawodnikiem",
+   "dodano_mysli": 0,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "5E1136DB-8A08-46C4-9D3F-0BB4AC778372",
+   "data": "2026-12-22",
+   "temat": "sesja z zawodniczką",
+   "dodano_mysli": 3,
+   "dodano_metafor": 1,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "FA5FDC4B-5557-4E4E-9A16-82107F93C320",
+   "data": "2026-12-22",
+   "temat": "sesja z zawodnikiem",
+   "dodano_mysli": 1,
    "dodano_metafor": 0,
    "status": "przetworzone"
   }
