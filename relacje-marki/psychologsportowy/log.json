@@ -1426,5 +1426,29 @@
   "art": "waves",
   "metricool_id": 479389871,
   "uuid": "3361134601484845727"
+ },
+ {
+  "data": "2027-01-19",
+  "godzina": "09:00",
+  "kicker": "błąd kolegi",
+  "headline": "Wesprzyj *kolegę* po błędzie",
+  "layout": "G3",
+  "palette": "p_zolty",
+  "font": "anton",
+  "art": "bubbles",
+  "metricool_id": 481332207,
+  "uuid": "-7042811955805402211"
+ },
+ {
+  "data": "2027-01-19",
+  "godzina": "19:30",
+  "kicker": "zmartwienia wieczorem",
+  "headline": "Zmartwienia mają *swoją porę*",
+  "layout": "G6",
+  "palette": "p_grafit",
+  "font": "raj",
+  "art": "waves",
+  "metricool_id": 481332266,
+  "uuid": "-3539482150642955770"
  }
 ]

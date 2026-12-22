@@ -1426,5 +1426,29 @@
   "art": "scale",
   "metricool_id": 479389738,
   "uuid": "7349692989622207517"
+ },
+ {
+  "data": "2027-01-19",
+  "godzina": "09:00",
+  "kicker": "prowokacja",
+  "headline": "Prowokacja to *zaproszenie* do tańca",
+  "layout": "G6",
+  "palette": "s_yellow",
+  "font": "playfair",
+  "art": "split",
+  "metricool_id": 481332029,
+  "uuid": "-7364899030947182938"
+ },
+ {
+  "data": "2027-01-19",
+  "godzina": "19:30",
+  "kicker": "odwołany sparing",
+  "headline": "Sparing odwołany? *Zrób swoje*",
+  "layout": "G1",
+  "palette": "s_red",
+  "font": "bebas",
+  "art": "path",
+  "metricool_id": 481332060,
+  "uuid": "-5800797726479006263"
  }
 ]
