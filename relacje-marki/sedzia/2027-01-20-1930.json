@@ -1,0 +1,11 @@
+{
+ "layout": "G7",
+ "palette": "s_yellow",
+ "font": "raj",
+ "art": "compass",
+ "kicker": "zasłonięty widok",
+ "headline": "Nie widziałeś? *Zapytaj* asystenta",
+ "body": "Zdarza się, że zawodnicy zasłonią ci sytuację. Wtedy łatwo zgadywać albo słuchać krzyku z ławki. Zapytaj asystenta, a po meczu sprawdź, gdzie mogłeś stanąć, żeby widzieć więcej.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}

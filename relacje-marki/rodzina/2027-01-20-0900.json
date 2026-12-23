@@ -1,0 +1,11 @@
+{
+ "layout": "G1",
+ "palette": "r_cream",
+ "font": "playfair",
+ "art": "path",
+ "kicker": "jego ocena meczu",
+ "headline": "Najpierw *jego* zdanie o meczu",
+ "body": "Zanim powiesz, co widziałeś z trybun, zapytaj, jak ono ocenia swój mecz. Często samo wie, co poszło dobrze, a co jeszcze nie wyszło. Twoja opinia może poczekać.",
+ "handle": "@sportowarodzina",
+ "showHandle": true
+}
