@@ -524,7 +524,7 @@
    "Masz prawo się obawiać, to jest w porządku. Lęk jest jak czujnik w domu. Mówi ci: mobilizuj się, bądź czujny, bo to jest rzecz, na której ci zależy. W ten sposób trochę się przygotowujesz.",
    "Lęk jest jak czujnik dymu w domu. Czasami piszczy, a nic się nie dzieje. Mówię: bez sensu, że zapiszczałeś, ale dzięki, że jesteś. Idę i sprawdzam, ale nie wierzę mu w stu procentach. Tak samo z lękiem przed walką: dobra, obawiam się tego, a co mam, żeby sobie z tym poradzić?"
   ],
-  "uzyta": null
+  "uzyta": "duplikat"
  },
  {
   "id": 48,
@@ -533,7 +533,7 @@
   "tekst": "Myśl jest jak chmurka, którą mijasz w locie. Możesz ją zabrać ze sobą i analizować: a czy oni tam czasem nie polecieli, a skąd, a tamto. A możesz ją puścić: dobra, leć sobie, pomyślałam to. I wracasz do swojej roboty.",
   "na_relacje": "Myśl to chmurka, którą mijasz. Nie musisz jej zabierać ze sobą. Puść i leć dalej.",
   "warianty": [],
-  "uzyta": null
+  "uzyta": "duplikat"
  },
  {
   "id": 49,
@@ -542,7 +542,7 @@
   "tekst": "Jak ciągle potrzebujesz czuć się niewystarczający, żeby iść do przodu, to tworzy się ssąca dziura. Nie pozwalasz sobie na satysfakcję, radość, spełnienie ani docenienie siebie, bo obawiasz się, co się stanie, jak tylko to zrobisz.",
   "na_relacje": "Ciągłe poczucie niewystarczalności to ssąca dziura. Nie zostawia miejsca na radość i docenienie siebie.",
   "warianty": [],
-  "uzyta": null
+  "uzyta": "2026-12-23"
  },
  {
   "id": 50,

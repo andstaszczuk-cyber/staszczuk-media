@@ -755,5 +755,20 @@
   "png": "metafory/relacje/2026-12-21.png",
   "metricool_id": 478194823,
   "metricool_uuid": "3179714241015008229"
+ },
+ {
+  "data": "2026-12-23",
+  "id": 49,
+  "layout": "L10",
+  "photo": "metafory/zdjecia/9511_kolor.jpg",
+  "palette": "black",
+  "font": "bebas",
+  "focus": 30,
+  "tilt": -2,
+  "headline": "Ciągle *za mało*?",
+  "zrodlo": null,
+  "godzina": "12:30",
+  "spec": "metafory/relacje/2026-12-23.json",
+  "png": "metafory/relacje/2026-12-23.png"
  }
 ]
