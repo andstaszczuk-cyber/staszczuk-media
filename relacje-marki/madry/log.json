@@ -1450,5 +1450,29 @@
   "art": "dots",
   "metricool_id": 481332411,
   "uuid": "5007999441301422106"
+ },
+ {
+  "data": "2027-01-20",
+  "godzina": "09:00",
+  "kicker": "ciało dzień po",
+  "headline": "Nogi bolą dzień *po* treningu?",
+  "layout": "G3",
+  "palette": "m_jasny",
+  "font": "raj",
+  "art": "pulse",
+  "metricool_id": 483239632,
+  "uuid": "1737213962138501191"
+ },
+ {
+  "data": "2027-01-20",
+  "godzina": "19:30",
+  "kicker": "chwila ciszy",
+  "headline": "Minuta *ciszy* po szkole",
+  "layout": "G5",
+  "palette": "m_roz",
+  "font": "bebas",
+  "art": "dots",
+  "metricool_id": 483239661,
+  "uuid": "-8035326374785628258"
  }
 ]

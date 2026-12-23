@@ -1450,5 +1450,29 @@
   "art": "battery",
   "metricool_id": 481332136,
   "uuid": "8598603341325094350"
+ },
+ {
+  "data": "2027-01-20",
+  "godzina": "09:00",
+  "kicker": "jego ocena meczu",
+  "headline": "Najpierw *jego* zdanie o meczu",
+  "layout": "G1",
+  "palette": "r_cream",
+  "font": "playfair",
+  "art": "path",
+  "metricool_id": 483239499,
+  "uuid": "5598133763155315446"
+ },
+ {
+  "data": "2027-01-20",
+  "godzina": "19:30",
+  "kicker": "w twoim wieku",
+  "headline": "Jego droga to *inna* historia",
+  "layout": "G4",
+  "palette": "r_white",
+  "font": "bebas",
+  "art": "target",
+  "metricool_id": 483239526,
+  "uuid": "8854029389867601399"
  }
 ]

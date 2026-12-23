@@ -1450,5 +1450,29 @@
   "art": "waves",
   "metricool_id": 481332266,
   "uuid": "-3539482150642955770"
+ },
+ {
+  "data": "2027-01-20",
+  "godzina": "09:00",
+  "kicker": "dzień bez formy",
+  "headline": "Bez formy też *zbierasz* trening",
+  "layout": "G2",
+  "palette": "p_grafit",
+  "font": "playfair",
+  "art": "stairs",
+  "metricool_id": 483239562,
+  "uuid": "5266357094055035399"
+ },
+ {
+  "data": "2027-01-20",
+  "godzina": "19:30",
+  "kicker": "decyzje w emocjach",
+  "headline": "Wielkie decyzje *odłóż* na później",
+  "layout": "G5",
+  "palette": "p_zolty",
+  "font": "anton",
+  "art": "scale",
+  "metricool_id": 483239595,
+  "uuid": "1831504984166712134"
  }
 ]

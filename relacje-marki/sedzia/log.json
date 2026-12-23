@@ -1450,5 +1450,29 @@
   "art": "path",
   "metricool_id": 481332060,
   "uuid": "-5800797726479006263"
+ },
+ {
+  "data": "2027-01-20",
+  "godzina": "09:00",
+  "kicker": "zimowe szkolenie",
+  "headline": "Ze szkolenia wynieś *jedną* rzecz",
+  "layout": "G2",
+  "palette": "s_dark",
+  "font": "playfair",
+  "art": "mirror",
+  "metricool_id": 483239424,
+  "uuid": "-2611727199088327423"
+ },
+ {
+  "data": "2027-01-20",
+  "godzina": "19:30",
+  "kicker": "zasłonięty widok",
+  "headline": "Nie widziałeś? *Zapytaj* asystenta",
+  "layout": "G7",
+  "palette": "s_yellow",
+  "font": "raj",
+  "art": "compass",
+  "metricool_id": 483239453,
+  "uuid": "-5617148194182641909"
  }
 ]
