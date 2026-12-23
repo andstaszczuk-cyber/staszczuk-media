@@ -766,5 +766,29 @@
     "png": "psychologsportu/relacje/2026-12-22-tablica-wynikow/relacja.png",
     "metricool_uuid": "-3950992406912479480",
     "metricool_id": 480118961
+  },
+  {
+    "data": "2026-12-23",
+    "url": "https://andrzejstaszczuk.pl/2026/12/22/polski-sposob-na-szczescie-swieta/",
+    "tytul_wpisu": "Polski sposób na szczęście. Zwyczaje, które warto docenić w święta",
+    "layout": "relacja-wpis",
+    "palette": "red",
+    "uwaga": "relacja i post FB z zadania Nowy wpis na blogu",
+    "godzina": "15:00",
+    "png": "psychologsportu/relacje/2026-12-23-polski-sposob-na-szczescie/relacja.png",
+    "metricool_uuid": "-3172396948888010076",
+    "metricool_id": 482054735
+  },
+  {
+    "data": "2026-12-23",
+    "url": "https://andrzejstaszczuk.pl/2026/12/22/swieta-poza-domem-sportowiec/",
+    "tytul_wpisu": "Wszyscy przy stole, a ja na zgrupowaniu. Sportowiec na święta poza domem",
+    "layout": "relacja-wpis",
+    "palette": "red",
+    "uwaga": "relacja i post FB z zadania Nowy wpis na blogu",
+    "godzina": "15:15",
+    "png": "psychologsportu/relacje/2026-12-23-swieta-poza-domem/relacja.png",
+    "metricool_uuid": "-5372247132194519392",
+    "metricool_id": 482054782
   }
 ]
