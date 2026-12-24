@@ -1,0 +1,10 @@
+{
+ "bg": "white",
+ "slides": [
+  {"kind":"cover","layout":"versus","old":"Nie stresuj się.","new":"*Zauważ*, co się dzieje.","text":"Stres mniejszy, gdy wiesz, *co z nim zrobić*."},
+  {"kind":"point","title":"*Nazwij*, jak się czujesz","body":"Spięty, zmęczony, nakręcony, przybity? Bez oceniania, po prostu nazwij to, co jest.","icon":"magnifier"},
+  {"kind":"point","title":"Zapytaj: czego *potrzebuję*?","body":"Kilku oddechów, ruchu, muzyki, ciszy albo rozmowy. Każde dziecko ma tu coś swojego.","icon":"compass"},
+  {"kind":"point","title":"Pokaż to *głośno*","body":"Ćwiczcie na co dzień, a ty mów na głos: jestem podenerwowany korkami, puszczę sobie muzykę.","icon":"speech"},
+  {"kind":"end","text":"Czy dziecko wie, czego *potrzebuje*, gdy się denerwuje?","cta":"Zapisz na później.","icon":"face"}
+ ]
+}

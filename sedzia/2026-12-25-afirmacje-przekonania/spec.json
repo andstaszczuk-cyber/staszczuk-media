@@ -1,0 +1,12 @@
+{
+ "brand": "sedzia",
+ "theme": "red",
+ "pointStyle": "small",
+ "slides": [
+  {"kind":"cover","text":"Afirmacje *nie działają*.\\nPrzekonania *tak*.","theme":"red"},
+  {"kind":"point","title":"Wypisz *prawdziwe* przekonania","body":"Pięć, sześć zdań o sobie jako sędzi, które są prawdziwe i cię wspierają. Pisz zwyczajnie, bez wielkich słów.","icon":"lista"},
+  {"kind":"point","title":"Do każdego dodaj *dowody*","body":"Co zrobiłeś, jak zareagowałeś, co się udało. Bez dowodów to znowu tylko hasło, tylko dłuższe.","icon":"notes"},
+  {"kind":"point","title":"Wracaj do listy, gdy się *motasz*","body":"W drodze na mecz albo po trudnej ocenie. Od czasu do czasu ją aktualizuj, bo ty też się zmieniasz.","icon":"ksiazka"},
+  {"kind":"end","text":"Które przekonanie o sobie\\nma *dowody*?","cta":"Zapisz i wróć przed kolejnym meczem"}
+ ]
+}
