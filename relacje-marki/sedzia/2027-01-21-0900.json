@@ -1,0 +1,11 @@
+{
+ "layout": "G5",
+ "palette": "s_red",
+ "font": "raj",
+ "art": "scale",
+ "kicker": "znane nazwisko",
+ "headline": "Nazwisko na koszulce *nie gwiżdże*",
+ "body": "Na boisko wychodzi zawodnik, którego zna cała okolica. Przepisy działają dla niego tak samo jak dla debiutanta. Oceniasz zagranie, a renoma zostaje w szatni.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}
