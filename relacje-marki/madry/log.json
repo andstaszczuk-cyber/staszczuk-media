@@ -1474,5 +1474,29 @@
   "art": "dots",
   "metricool_id": 483239661,
   "uuid": "-8035326374785628258"
+ },
+ {
+  "data": "2027-01-21",
+  "godzina": "09:00",
+  "kicker": "żonglerka",
+  "headline": "Spróbuj *żonglować* skarpetkami",
+  "layout": "G1",
+  "palette": "m_jasny",
+  "font": "anton",
+  "art": "dots",
+  "metricool_id": 484852884,
+  "uuid": "-6710318035028916338"
+ },
+ {
+  "data": "2027-01-21",
+  "godzina": "19:30",
+  "kicker": "rysunek celu",
+  "headline": "Narysuj swój *sportowy* cel",
+  "layout": "G7",
+  "palette": "m_roz",
+  "font": "playfair",
+  "art": "target",
+  "metricool_id": 484852908,
+  "uuid": "-6620006286628862588"
  }
 ]

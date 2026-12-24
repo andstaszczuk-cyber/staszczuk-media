@@ -1474,5 +1474,29 @@
   "art": "compass",
   "metricool_id": 483239453,
   "uuid": "-5617148194182641909"
+ },
+ {
+  "data": "2027-01-21",
+  "godzina": "09:00",
+  "kicker": "znane nazwisko",
+  "headline": "Nazwisko na koszulce *nie gwiżdże*",
+  "layout": "G5",
+  "palette": "s_red",
+  "font": "raj",
+  "art": "scale",
+  "metricool_id": 484852647,
+  "uuid": "-6622806769233474829"
+ },
+ {
+  "data": "2027-01-21",
+  "godzina": "19:30",
+  "kicker": "nuda w treningu",
+  "headline": "Nudny trening też *buduje* formę",
+  "layout": "G4",
+  "palette": "s_dark",
+  "font": "anton",
+  "art": "stairs",
+  "metricool_id": 484852680,
+  "uuid": "2705629056893142961"
  }
 ]
