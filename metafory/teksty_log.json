@@ -805,5 +805,22 @@
   "png": "metafory/teksty/2026-12-22.png",
   "metricool_id": 480110096,
   "metricool_uuid": "5144845933613236711"
+ },
+ {
+  "data": "2026-12-24",
+  "id": 1258,
+  "zrodlo": "zoom",
+  "layout": "L4",
+  "photo": "metafory/zdjecia/9371_kolor.jpg",
+  "palette": "red",
+  "font": "raj",
+  "focus": 70,
+  "tilt": -2,
+  "headline": "Wyniku *jeszcze nie ma*?",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-24.json",
+  "png": "metafory/teksty/2026-12-24.png",
+  "metricool_id": null,
+  "metricool_uuid": null
  }
 ]
