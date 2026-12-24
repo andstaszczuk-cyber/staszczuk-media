@@ -1,0 +1,35 @@
+{
+ "kicker": "NA ŚWIĘTA",
+ "icon": "gift",
+ "big": "Wasze *ulubione*",
+ "sub": "Pięć postów, które ostatnio najczęściej<br>zapisywaliście i udostępnialiście.",
+ "items": [
+  {
+   "t": "Noc przed startem i liczenie godzin snu",
+   "tag": "276 zapisów",
+   "d": "co robić, gdy nie możesz zasnąć"
+  },
+  {
+   "t": "Więcej nie znaczy lepiej",
+   "tag": "126 zapisów",
+   "d": "o przymusie dokładania treningów"
+  },
+  {
+   "t": "Kto tego nie ogarnie, będzie miał problem w 2027",
+   "tag": "72 zapisy",
+   "d": "wiedzy masz dużo, liczy się wdrożenie"
+  },
+  {
+   "t": "Dziś tak jest, z treningiem się zmieni",
+   "tag": "65 zapisów",
+   "d": "o ocenianiu siebie po słabym dniu"
+  },
+  {
+   "t": "Kariera sportowca rzadko jest liniowa",
+   "tag": "149 reakcji",
+   "d": "o wzlotach i dołkach"
+  }
+ ],
+ "cta": "Zajrzyj na profil i zapisz te, których jeszcze nie masz.",
+ "cta2": "Spokojnych Świąt. Andrzej"
+}

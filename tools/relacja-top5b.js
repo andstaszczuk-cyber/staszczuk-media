@@ -7,6 +7,7 @@ const css=['400','500','600','700','800'].map(w=>`@font-face{font-family:Pop;fon
 const e=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\*(.+?)\*/g,'<span style="color:#FCE86A">$1</span>');
 const Y='#FCE86A',R='#9E3236';
 const ICON={
+gift:`<svg viewBox="0 0 300 220" width="300" height="220"><g fill="none" stroke="${Y}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><rect x="70" y="92" width="160" height="116" rx="10"/><rect x="58" y="66" width="184" height="34" rx="8"/><path d="M150 66 V208"/><path d="M150 66 C130 30 92 30 100 54 C106 70 140 66 150 66 C160 66 194 70 200 54 C208 30 170 30 150 66"/></g><g fill="#fff"><circle cx="262" cy="30" r="7"/><circle cx="36" cy="40" r="5"/><circle cx="280" cy="96" r="4"/></g></svg>`,
 book:`<svg viewBox="0 0 300 220" width="300" height="220"><g fill="none" stroke="${Y}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
 <path d="M150 60 C120 38 70 34 30 44 V190 C70 180 120 184 150 206 C180 184 230 180 270 190 V44 C230 34 180 38 150 60 Z"/><path d="M150 60 V206"/>
 <path d="M58 80 C85 74 110 76 128 86" opacity=".55"/><path d="M58 112 C85 106 110 108 128 118" opacity=".55"/><path d="M58 144 C85 138 110 140 128 150" opacity=".55"/>
