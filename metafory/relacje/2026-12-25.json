@@ -1,0 +1,10 @@
+{
+ "layout": "G1",
+ "svg": "<rect x='90' y='730' width='160' height='110' rx='14' fill='{soft}'/><circle cx='170' cy='692' r='30' fill='{ink}'/><rect x='255' y='620' width='160' height='220' rx='14' fill='{soft}'/><circle cx='335' cy='582' r='30' fill='{ink}'/><rect x='420' y='510' width='160' height='330' rx='14' fill='{soft}'/><circle cx='500' cy='472' r='30' fill='{ink}'/><rect x='585' y='400' width='160' height='440' rx='14' fill='{soft}'/><circle cx='665' cy='362' r='30' fill='{ink}'/><rect x='750' y='290' width='160' height='550' rx='14' fill='{acc}'/><circle cx='830' cy='252' r='38' fill='{ink}'/><path d='M150 700 Q420 500 600 430 T890 150' fill='none' stroke='{ink}' stroke-width='10' stroke-dasharray='6 22' stroke-linecap='round' opacity='.6'/>",
+ "palette": "cream",
+ "font": "anton",
+ "tilt": -2,
+ "kicker": "każdy mecz",
+ "headline": "Słabszy rywal? Graj *na serio*",
+ "body": "Wielka drużyna nie odpuszcza słabszym rywalom, bo każdy mecz szykuje ją do tych najważniejszych. *Mistrzostwa kraju to dla ciebie kolejna okazja, żeby zrobić swoje.*"
+}

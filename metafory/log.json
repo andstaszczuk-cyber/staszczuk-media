@@ -772,5 +772,19 @@
   "png": "metafory/relacje/2026-12-23.png",
   "metricool_id": 482044533,
   "metricool_uuid": "3374383809978125869"
+ },
+ {
+  "data": "2026-12-25",
+  "id": 50,
+  "layout": "G1",
+  "photo": "svg:schody meczow",
+  "palette": "cream",
+  "font": "anton",
+  "tilt": -2,
+  "headline": "Słabszy rywal? Graj *na serio*",
+  "zrodlo": null,
+  "godzina": "12:30",
+  "spec": "metafory/relacje/2026-12-25.json",
+  "png": "metafory/relacje/2026-12-25.png"
  }
 ]
