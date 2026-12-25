@@ -64,6 +64,10 @@ EDITIONS={
    lasttag='NA KONIEC',lastH=[[('Wyniku nie obiecam.',WH)],[('Pracę ',YEL),('zrobimy.',WH)]],
    lastB='Kto obiecuje gwarancję, mija się z prawdą. Dostajesz ode mnie narzędzia i kogoś, kto idzie obok, a robotę wykonujesz ty.',btn='Umów bezpłatną sesję zero: link w bio',
    st_head=[[('Co się dzieje',WH)],[('na pierwszym',YEL)],[('spotkaniu?',WH)]],st_end='Wyniku nie obiecam. Pracę zrobimy.'),
+ '2027-01':dict(tagr='CZEGO SIĘ SPODZIEWAĆ',cover=[[('Czego możesz',WH)],[('się spodziewać',YEL)],[('ode mnie?',WH)]],sub='Zanim umówisz sesję zero.',
+   lasttag='ZACZYNAMY',lastH=[[('Wyniku nie',WH)],[('zagwarantuję.',YEL)]],
+   lastB='Mogę ci dać narzędzia i być obok, a pracę między spotkaniami wykonasz ty. Zaczynamy od sesji zero, która nic nie kosztuje.',btn='Umów sesję zero: link w bio',
+   st_head=[[('Czego możesz',WH)],[('się spodziewać',YEL)],[('ode mnie?',WH)]],st_end='Wyniku nie zagwarantuję. Pracę zrobimy.'),
 }
 ED=EDITIONS[sys.argv[2]] if len(sys.argv)>2 else EDITIONS['2026-11']
 STEPS=[('Sesja zero','Bezpłatna. Poznajemy się i sprawdzamy, czy jest między nami zaufanie. Bez niego tylko ślizgamy się po powierzchni.'),
