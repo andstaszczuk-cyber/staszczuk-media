@@ -1,0 +1,11 @@
+{
+ "layout": "G1",
+ "palette": "s_dark",
+ "font": "anton",
+ "art": "hourglass",
+ "kicker": "dobre słowo",
+ "headline": "Dobre słowo po meczu *przyjmij*",
+ "body": "Kapitan podaje rękę i mówi: dobrze się dziś sędziowało. Wielu sędziów od razu to umniejsza. Powiedz dziękuję i zapisz to w notesie, bo takie zdania też budują pewność siebie.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}

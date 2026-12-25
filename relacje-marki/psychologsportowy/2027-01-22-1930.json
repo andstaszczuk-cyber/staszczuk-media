@@ -1,0 +1,11 @@
+{
+ "layout": "G2",
+ "palette": "p_grafit",
+ "font": "bebas",
+ "art": "compass",
+ "kicker": "trening a mecz",
+ "headline": "Mecz porównuj *z meczem*",
+ "body": "Na treningu wychodzi prawie wszystko, a w meczu połowa. Porównywanie jednego z drugim to prosty sposób, żeby się dołować. Mecz zestawiaj z meczem, trening z treningiem, i dopiero wtedy szukaj postępu.",
+ "handle": "@psychologsportowy",
+ "showHandle": true
+}

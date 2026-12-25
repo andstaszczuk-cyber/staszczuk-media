@@ -1,0 +1,11 @@
+{
+ "layout": "G1",
+ "palette": "p_zolty",
+ "font": "raj",
+ "art": "dots",
+ "kicker": "rozmowa z rodzicami",
+ "headline": "Powiedz rodzicom, *czego* potrzebujesz",
+ "body": "Jedni po starcie chcą od razu pogadać, inni potrzebują chwili ciszy w aucie. Rodzice nie zgadną, co jest dla ciebie lepsze. Powiedz im to przed zawodami, spokojnie i konkretnie.",
+ "handle": "@psychologsportowy",
+ "showHandle": true
+}

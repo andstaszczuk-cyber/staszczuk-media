@@ -1,0 +1,11 @@
+{
+ "layout": "G3",
+ "palette": "r_white",
+ "font": "raj",
+ "art": "mirror",
+ "kicker": "wynik a gra",
+ "headline": "Przegrali, a on grał *dobrze*",
+ "body": "Drużyna przegrała, a twoje dziecko zagrało naprawdę dobry mecz. Powiedz mu to wprost i nazwij, co konkretnie wyszło. Słaby wynik i dobra gra mogą iść w parze.",
+ "handle": "@sportowarodzina",
+ "showHandle": true
+}
