@@ -1498,5 +1498,29 @@
   "art": "path",
   "metricool_id": 484852852,
   "uuid": "-1780593799223096878"
+ },
+ {
+  "data": "2027-01-22",
+  "godzina": "09:00",
+  "kicker": "rozmowa z rodzicami",
+  "headline": "Powiedz rodzicom, *czego* potrzebujesz",
+  "layout": "G1",
+  "palette": "p_zolty",
+  "font": "raj",
+  "art": "dots",
+  "metricool_id": 486058698,
+  "uuid": "-8628170294313268065"
+ },
+ {
+  "data": "2027-01-22",
+  "godzina": "19:30",
+  "kicker": "trening a mecz",
+  "headline": "Mecz porównuj *z meczem*",
+  "layout": "G2",
+  "palette": "p_grafit",
+  "font": "bebas",
+  "art": "compass",
+  "metricool_id": 486058710,
+  "uuid": "-4750276833075246057"
  }
 ]

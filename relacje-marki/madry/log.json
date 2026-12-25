@@ -1498,5 +1498,29 @@
   "art": "target",
   "metricool_id": 484852908,
   "uuid": "-6620006286628862588"
+ },
+ {
+  "data": "2027-01-22",
+  "godzina": "09:00",
+  "kicker": "klasówka",
+  "headline": "Przed klasówką *wolny* wydech",
+  "layout": "G3",
+  "palette": "m_ciemny",
+  "font": "playfair",
+  "art": "mirror",
+  "metricool_id": 486058740,
+  "uuid": "-3707423431915451588"
+ },
+ {
+  "data": "2027-01-22",
+  "godzina": "19:30",
+  "kicker": "co już umiem",
+  "headline": "Zobacz, ile już *umiesz*",
+  "layout": "G6",
+  "palette": "m_jasny",
+  "font": "bebas",
+  "art": "battery",
+  "metricool_id": 486058769,
+  "uuid": "8163717922839810035"
  }
 ]

@@ -1498,5 +1498,29 @@
   "art": "stairs",
   "metricool_id": 484852680,
   "uuid": "2705629056893142961"
+ },
+ {
+  "data": "2027-01-22",
+  "godzina": "09:00",
+  "kicker": "zmiana decyzji",
+  "headline": "Zmienić decyzję to też *odwaga*",
+  "layout": "G3",
+  "palette": "s_yellow",
+  "font": "bebas",
+  "art": "pulse",
+  "metricool_id": 486058602,
+  "uuid": "1022549934785514062"
+ },
+ {
+  "data": "2027-01-22",
+  "godzina": "19:30",
+  "kicker": "dobre słowo",
+  "headline": "Dobre słowo po meczu *przyjmij*",
+  "layout": "G1",
+  "palette": "s_dark",
+  "font": "anton",
+  "art": "hourglass",
+  "metricool_id": 486058635,
+  "uuid": "5019536394315910342"
  }
 ]

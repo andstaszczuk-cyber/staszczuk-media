@@ -1498,5 +1498,29 @@
   "art": "bubbles",
   "metricool_id": 484852791,
   "uuid": "611602026465413625"
+ },
+ {
+  "data": "2027-01-22",
+  "godzina": "09:00",
+  "kicker": "wynik a gra",
+  "headline": "Przegrali, a on grał *dobrze*",
+  "layout": "G3",
+  "palette": "r_white",
+  "font": "raj",
+  "art": "mirror",
+  "metricool_id": 486058659,
+  "uuid": "-2468133232784289871"
+ },
+ {
+  "data": "2027-01-22",
+  "godzina": "19:30",
+  "kicker": "wieczór bez sportu",
+  "headline": "Piątek bez *sportowych* tematów",
+  "layout": "G1",
+  "palette": "r_khaki",
+  "font": "playfair",
+  "art": "gauge",
+  "metricool_id": 486058672,
+  "uuid": "-48669872649778159"
  }
 ]
