@@ -822,5 +822,20 @@
   "png": "metafory/teksty/2026-12-24.png",
   "metricool_id": 483931007,
   "metricool_uuid": "5245957515047816146"
+ },
+ {
+  "data": "2026-12-26",
+  "id": 23,
+  "zrodlo": "bank",
+  "layout": "G1",
+  "photo": "art:target",
+  "palette": "black",
+  "font": "raj",
+  "focus": null,
+  "tilt": -2,
+  "headline": "Perfekcjonizm? Tej gry *nie wygrasz*",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-26.json",
+  "png": "metafory/teksty/2026-12-26.png"
  }
 ]
