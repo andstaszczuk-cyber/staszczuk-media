@@ -1522,5 +1522,29 @@
   "art": "battery",
   "metricool_id": 486058769,
   "uuid": "8163717922839810035"
+ },
+ {
+  "data": "2027-01-23",
+  "godzina": "09:00",
+  "kicker": "kibicowanie koledze",
+  "headline": "Idź pokibicować *koledze*",
+  "layout": "G2",
+  "palette": "m_roz",
+  "font": "anton",
+  "art": "pulse",
+  "metricool_id": 487374690,
+  "uuid": "7510637729191185967"
+ },
+ {
+  "data": "2027-01-23",
+  "godzina": "19:30",
+  "kicker": "wieczorna rozmowa",
+  "headline": "Opowiedz, co cię dziś *ucieszyło*",
+  "layout": "G4",
+  "palette": "m_ciemny",
+  "font": "playfair",
+  "art": "dots",
+  "metricool_id": 487374707,
+  "uuid": "5384939273608645536"
  }
 ]

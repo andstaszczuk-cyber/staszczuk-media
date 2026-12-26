@@ -1522,5 +1522,29 @@
   "art": "gauge",
   "metricool_id": 486058672,
   "uuid": "-48669872649778159"
+ },
+ {
+  "data": "2027-01-23",
+  "godzina": "09:00",
+  "kicker": "sobotni poranek",
+  "headline": "Sobotni mecz? Poranek *bez pośpiechu*",
+  "layout": "G5",
+  "palette": "r_white",
+  "font": "anton",
+  "art": "path",
+  "metricool_id": 487374596,
+  "uuid": "6976730695750797865"
+ },
+ {
+  "data": "2027-01-23",
+  "godzina": "19:30",
+  "kicker": "wspólne dowożenie",
+  "headline": "Wozisz *też* cudze dzieci?",
+  "layout": "G6",
+  "palette": "r_cream",
+  "font": "raj",
+  "art": "bubbles",
+  "metricool_id": 487374618,
+  "uuid": "-2886222120168896811"
  }
 ]

@@ -1522,5 +1522,29 @@
   "art": "compass",
   "metricool_id": 486058710,
   "uuid": "-4750276833075246057"
+ },
+ {
+  "data": "2027-01-23",
+  "godzina": "09:00",
+  "kicker": "śmiech przed startem",
+  "headline": "Żart w szatni *też* pomaga",
+  "layout": "G3",
+  "palette": "p_zolty",
+  "font": "anton",
+  "art": "pulse",
+  "metricool_id": 487374652,
+  "uuid": "-3312824250476769958"
+ },
+ {
+  "data": "2027-01-23",
+  "godzina": "19:30",
+  "kicker": "przy prowadzeniu",
+  "headline": "Prowadzisz? Graj *dalej* swoje",
+  "layout": "G8",
+  "palette": "p_grafit",
+  "font": "raj",
+  "art": "split",
+  "metricool_id": 487374661,
+  "uuid": "-5669480605902550975"
  }
 ]
