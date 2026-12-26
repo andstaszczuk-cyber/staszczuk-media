@@ -1,0 +1,11 @@
+{
+ "layout": "G5",
+ "palette": "r_white",
+ "font": "anton",
+ "art": "path",
+ "kicker": "sobotni poranek",
+ "headline": "Sobotni mecz? Poranek *bez pośpiechu*",
+ "body": "Wstańcie trochę wcześniej, żeby rano nie gonić. Dziecko, które w aucie słyszy pospieszanie, wchodzi na mecz już nakręcone. Spokojny poranek to też część przygotowań.",
+ "handle": "@sportowarodzina",
+ "showHandle": true
+}

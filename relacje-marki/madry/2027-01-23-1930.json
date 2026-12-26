@@ -1,0 +1,11 @@
+{
+ "layout": "G4",
+ "palette": "m_ciemny",
+ "font": "playfair",
+ "art": "dots",
+ "kicker": "wieczorna rozmowa",
+ "headline": "Opowiedz, co cię dziś *ucieszyło*",
+ "body": "Przy kolacji opowiedz komuś w domu jedną rzecz z dzisiejszego dnia, która cię ucieszyła. Może być mała, jak dobre podanie albo żart kolegi. Mówiąc o niej na głos, przeżywasz ją jeszcze raz.",
+ "handle": "@madrysport.pl",
+ "showHandle": true
+}
