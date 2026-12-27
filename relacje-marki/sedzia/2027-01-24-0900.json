@@ -1,0 +1,11 @@
+{
+ "layout": "G2",
+ "palette": "s_red",
+ "font": "anton",
+ "art": "compass",
+ "kicker": "pytanie zawodnika",
+ "headline": "Wytłumacz decyzję *jednym* zdaniem",
+ "body": "Zawodnik pyta, za co był rzut wolny. Odpowiedz spokojnie jednym zdaniem o tym, co widziałeś. Długie tłumaczenie brzmi jak obrona, a krótkie jak decyzja.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}

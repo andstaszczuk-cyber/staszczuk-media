@@ -1,0 +1,11 @@
+{
+ "layout": "G5",
+ "palette": "s_yellow",
+ "font": "raj",
+ "art": "battery",
+ "kicker": "trening w kalendarzu",
+ "headline": "Wpisz trening do *kalendarza*",
+ "body": "Niedzielny wieczór to dobry moment, żeby rozpisać tydzień. Wpisz dwa, trzy treningi tam, gdzie zapisujesz pracę i spotkania. To, co ma swoją godzinę, rzadziej przepada.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}
