@@ -1546,5 +1546,29 @@
   "art": "waves",
   "metricool_id": 487374565,
   "uuid": "7175541692691857699"
+ },
+ {
+  "data": "2027-01-24",
+  "godzina": "09:00",
+  "kicker": "pytanie zawodnika",
+  "headline": "Wytłumacz decyzję *jednym* zdaniem",
+  "layout": "G2",
+  "palette": "s_red",
+  "font": "anton",
+  "art": "compass",
+  "metricool_id": 488886538,
+  "uuid": "4084180364374852628"
+ },
+ {
+  "data": "2027-01-24",
+  "godzina": "19:30",
+  "kicker": "trening w kalendarzu",
+  "headline": "Wpisz trening do *kalendarza*",
+  "layout": "G5",
+  "palette": "s_yellow",
+  "font": "raj",
+  "art": "battery",
+  "metricool_id": 488886570,
+  "uuid": "196302718357749882"
  }
 ]
