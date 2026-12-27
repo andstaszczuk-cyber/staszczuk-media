@@ -1,0 +1,10 @@
+{
+ "bg": "cream",
+ "slides": [
+  {"kind":"cover","layout":"bubble","bubbles":["Niech sam się ogarnia.","A ty? *Pytasz* o jego sport?"],"text":"Obojętność też *szkodzi*."},
+  {"kind":"point","title":"Zapytaj o *więcej* niż wynik","body":"Co było dziś najfajniejsze? Co cię zaskoczyło? Co było trudne? Takie pytania nie oceniają.","icon":"speech"},
+  {"kind":"point","title":"Bądź, gdy *prosi*","body":"Nie musisz znać przepisów. Wystarczy, że siedzisz i patrzysz, zamiast tylko podwozić.","icon":"hug"},
+  {"kind":"point","title":"Pytaj, *nie przesłuchuj*","body":"Jeśli dziecko opowiada, słuchaj. Jeśli milczy, nie dopytuj dziesięć razy.","icon":"magnifier"},
+  {"kind":"end","text":"Kiedy ostatnio *z ciekawością* zapytałeś dziecko o jego sport?","cta":"Zapisz na później i wyślij innemu rodzicowi.","icon":"heart"}
+ ]
+}

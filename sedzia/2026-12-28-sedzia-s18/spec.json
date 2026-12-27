@@ -1,0 +1,12 @@
+{
+ "brand": "sedzia",
+ "theme": "yellow",
+ "pointStyle": "small",
+ "slides": [
+  {"kind":"cover","style":"quote","theme":"yellow","text":"Nie trenuj *silnej woli*.\\nUsuń *aplikację*."},
+  {"kind":"point","title":"Usuń, nie walcz","body":"Na tydzień albo dwa odinstaluj aplikacje i nie zaglądaj tam, gdzie się o tobie pisze.","icon":"telefon"},
+  {"kind":"point","title":"Uprzedź bliskich","body":"Napisz wprost: nie przesyłajcie mi linków ani zdjęć na mój temat. Ludzie sami się nie domyślą.","icon":"dymek"},
+  {"kind":"point","title":"Telefon w innym pokoju","body":"Gdy chcesz się skupić, zostaw go daleko od siebie. Co leży obok, to przypomina o sobie.","icon":"dom"},
+  {"kind":"end","text":"Jaki jeden bodziec możesz *usunąć* już dziś?","cta":"Zapisz i wróć przed kolejnym meczem"}
+ ]
+}
