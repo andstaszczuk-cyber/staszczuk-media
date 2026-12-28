@@ -1570,5 +1570,29 @@
   "art": "battery",
   "metricool_id": 488886570,
   "uuid": "196302718357749882"
+ },
+ {
+  "data": "2027-01-25",
+  "godzina": "09:00",
+  "kicker": "mur przy wolnym",
+  "headline": "Mur ustawiaj *bez pośpiechu*",
+  "layout": "G7",
+  "palette": "s_red",
+  "font": "playfair",
+  "art": "dots",
+  "metricool_id": 490926039,
+  "uuid": "8477637486624000469"
+ },
+ {
+  "data": "2027-01-25",
+  "godzina": "19:30",
+  "kicker": "żart w szatni",
+  "headline": "Krótki *żart* przed meczem",
+  "layout": "G4",
+  "palette": "s_yellow",
+  "font": "bebas",
+  "art": "bubbles",
+  "metricool_id": 490926074,
+  "uuid": "3430545882854802051"
  }
 ]

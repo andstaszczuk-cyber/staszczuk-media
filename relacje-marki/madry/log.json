@@ -1570,5 +1570,29 @@
   "art": "mirror",
   "metricool_id": 488886867,
   "uuid": "-5674076380623254240"
+ },
+ {
+  "data": "2027-01-25",
+  "godzina": "09:00",
+  "kicker": "podwórkowe zabawy",
+  "headline": "Zagraj w zabawę *rodziców*",
+  "layout": "G2",
+  "palette": "m_jasny",
+  "font": "playfair",
+  "art": "bubbles",
+  "metricool_id": 490926305,
+  "uuid": "3781799485497101388"
+ },
+ {
+  "data": "2027-01-25",
+  "godzina": "19:30",
+  "kicker": "ubrania na jutro",
+  "headline": "Przygotuj ubrania *na jutro*",
+  "layout": "G8",
+  "palette": "m_ciemny",
+  "font": "anton",
+  "art": "hourglass",
+  "metricool_id": 490926324,
+  "uuid": "6469221560695015307"
  }
 ]
