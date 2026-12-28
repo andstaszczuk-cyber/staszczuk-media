@@ -397,7 +397,7 @@
   "ocena": null,
   "tekst": "Mam prawo czuć złość po starcie i jednocześnie wierzę, że zrobię robotę, która doprowadzi mnie do celu. Jedno nie wyklucza drugiego.",
   "zrodlo": "zoom 2026-10-29",
-  "uzyta": null
+  "uzyta": "2026-12-28"
  },
  {
   "id": 1260,
@@ -13756,6 +13756,26 @@
   "typ": "wyjaśnienie",
   "tekst": "Zmęczony nie masz siły psychicznej na wiele rzeczy, ale po odpoczynku ochota wraca. Układ nerwowy regeneruje się szybciej, niż myślisz, więc daj mu przerwę.",
   "zrodlo": "zoom 2026-12-22",
+  "uzyta": null
+ },
+ {
+  "id": 1383,
+  "nr_banku": null,
+  "temat": "emocje i złość",
+  "typ": "przewrotka",
+  "ocena": null,
+  "tekst": "Nogi jak z waty, serce bije jak dzwon. Same emocje zostaną, ale ty wiesz, że ci to przejdzie. Dzięki temu możesz robić swoje, choć w środku wszystko drży.",
+  "zrodlo": "zoom 2026-12-28",
+  "uzyta": null
+ },
+ {
+  "id": 1384,
+  "nr_banku": null,
+  "temat": "emocje i złość",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Gdy ktoś robi coś nie fair, to jego sprawa, a nie twoja. Nie musisz się z tym frustrować, bo to nie jest o tobie. Uznajesz to i idziesz dalej.",
+  "zrodlo": "zoom 2026-12-28",
   "uzyta": null
  }
 ]

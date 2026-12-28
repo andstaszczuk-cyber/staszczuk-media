@@ -839,5 +839,22 @@
   "png": "metafory/teksty/2026-12-26.png",
   "metricool_id": 486547025,
   "metricool_uuid": "3207872477639819698"
+ },
+ {
+  "data": "2026-12-28",
+  "id": 1259,
+  "zrodlo": "zoom",
+  "layout": "L10",
+  "photo": "metafory/zdjecia/9315_kolor.jpg",
+  "palette": "red",
+  "font": "raj",
+  "focus": 40,
+  "tilt": -2,
+  "headline": "Złość po starcie? *To normalne*",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-28.json",
+  "png": "metafory/teksty/2026-12-28.png",
+  "metricool_id": null,
+  "metricool_uuid": null
  }
 ]
