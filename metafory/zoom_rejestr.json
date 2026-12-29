@@ -1,5 +1,5 @@
 {
- "ostatnio_do": "2026-12-28T09:45:00Z",
+ "ostatnio_do": "2026-12-29T09:41:00Z",
  "spotkania": [
   {
    "uuid": "04C47BC7-7427-4DC9-81FB-9F764243DDE5",
@@ -1176,6 +1176,38 @@
    "dodano_mysli": 0,
    "dodano_metafor": 0,
    "status": "pominięte"
+  },
+  {
+   "uuid": "DCC299F4-A8E3-4A92-8054-22D2257EBEFC",
+   "data": "2026-12-28",
+   "temat": "sesja z zawodnikiem",
+   "dodano_mysli": 0,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "F9167F89-2910-41CA-9F2A-17798BC5594B",
+   "data": "2026-12-28",
+   "temat": "sesja z zawodnikiem",
+   "dodano_mysli": 1,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "9810B4E0-D90D-4D34-8CB4-AF6193BD0B6A",
+   "data": "2026-12-28",
+   "temat": "sesja z zawodnikiem",
+   "dodano_mysli": 3,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "60F16E92-C461-4B73-AAC4-19290F5C2687",
+   "data": "2026-12-29",
+   "temat": "sesja z zawodniczką",
+   "dodano_mysli": 1,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
   }
  ]
 }

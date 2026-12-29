@@ -805,5 +805,19 @@
   "png": "metafory/relacje/2026-12-27.png",
   "metricool_id": 487948368,
   "metricool_uuid": "-4219708818170098826"
+ },
+ {
+  "data": "2026-12-29",
+  "id": 52,
+  "layout": "G4",
+  "photo": "svg:wiadro i mop",
+  "palette": "cream",
+  "font": "bebas",
+  "tilt": -2,
+  "headline": "Porażka? *Projekt*",
+  "zrodlo": null,
+  "godzina": "12:30",
+  "spec": "metafory/relacje/2026-12-29.json",
+  "png": "metafory/relacje/2026-12-29.png"
  }
 ]

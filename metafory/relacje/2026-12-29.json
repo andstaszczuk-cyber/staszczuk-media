@@ -1,0 +1,10 @@
+{
+ "layout": "G4",
+ "svg": "<rect x='60' y='812' width='880' height='24' rx='12' fill='{soft}' opacity='.5'/><ellipse cx='500' cy='800' rx='330' ry='46' fill='{acc}' opacity='.85'/><path d='M170 560 L410 520 L410 800 L170 760 Z' fill='{ink}'/><ellipse cx='410' cy='660' rx='46' ry='140' fill='{bg2}' stroke='{ink}' stroke-width='16'/><path d='M200 580 Q290 400 400 540' fill='none' stroke='{ink}' stroke-width='14' stroke-linecap='round'/><path d='M440 740 Q520 800 600 790 L600 810 L440 810 Z' fill='{acc}'/><line x1='820' y1='140' x2='740' y2='740' stroke='{ink}' stroke-width='24' stroke-linecap='round'/><rect x='630' y='730' width='240' height='80' rx='24' fill='{soft}'/><rect x='630' y='780' width='240' height='30' rx='15' fill='{acc}'/><circle cx='560' cy='640' r='16' fill='{acc}'/><circle cx='610' cy='690' r='11' fill='{acc}'/><circle cx='520' cy='700' r='9' fill='{acc}'/>",
+ "palette": "cream",
+ "font": "bebas",
+ "tilt": -2,
+ "kicker": "po porażce",
+ "headline": "Porażka? *Projekt*",
+ "body": "Wylało się szambo i trzeba je posprzątać. Możesz uznać, że to koniec kariery, albo że to trudny projekt. *Bierz to na klatę i zajmij się tym.*"
+}
