@@ -9,7 +9,7 @@ const hl=s=>esc(s).replace(/\*(.+?)\*/g,`<span style="color:${Y}">$1</span>`).re
 const html=`<!doctype html><html><head><meta charset="utf-8"><style>${font}*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;font-family:Pop;color:#fff;background:radial-gradient(120% 60% at 50% 0%,#D32B3B 0%,#C42332 35%,#7E1222 100%);position:relative}</style></head><body>
 <div style="position:absolute;inset:40px;border:6px solid ${Y};border-radius:40px"></div>
 <div style="position:absolute;left:100px;right:100px;top:${o.top||300}px">
-<span style="display:inline-block;background:${Y};color:#14161C;font:800 32px Pop;letter-spacing:4px;padding:16px 36px;border-radius:999px">${esc(o.kicker)}</span>
+<span style="display:inline-block;background:${Y};color:#14161C;font:800 32px Pop;letter-spacing:4px;padding:16px 36px;border-radius:30px;corner-shape:squircle">${esc(o.kicker)}</span>
 ${o.big?`<div style="margin-top:40px;font:800 ${o.bigSize||300}px/1 Pop;color:${Y};letter-spacing:-8px">${esc(o.big)}</div><div style="margin-top:20px;font:700 60px/1.2 Pop">${hl(o.bigSub)}</div>`:''}
 ${o.t1||o.hl?`<div style="margin-top:56px;font:800 86px/1.1 Pop">${hl(o.t1)}</div>`:''}
 ${o.sub?`<div style="margin-top:36px;font:600 44px/1.4 Pop;color:rgba(255,255,255,.92)">${hl(o.sub)}</div>`:''}

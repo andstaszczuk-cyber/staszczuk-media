@@ -5,7 +5,7 @@ const it=`@font-face{font-family:Pop;font-weight:700;font-style:italic;src:url($
 const html=`<!doctype html><html><head><meta charset="utf-8"><style>${font}${it}*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;font-family:Pop;color:#fff;background:radial-gradient(120% 60% at 50% 0%,#D32B3B 0%,#C42332 35%,#7E1222 100%);position:relative}</style></head><body>
 <div style="position:absolute;inset:40px;border:6px solid ${Y};border-radius:40px"></div>
 <div style="position:absolute;left:100px;right:100px;top:240px">
-<span style="display:inline-block;background:${Y};color:#14161C;font:800 32px Pop;letter-spacing:4px;padding:16px 36px;border-radius:999px">EBOOK</span>
+<span style="display:inline-block;background:${Y};color:#14161C;font:800 32px Pop;letter-spacing:4px;padding:16px 36px;border-radius:30px;corner-shape:squircle">EBOOK</span>
 <div style="margin-top:50px;font:800 88px/1.1 Pop">Jak zdobywać <span style="color:${Y}">sponsorów</span></div>
 <div style="margin-top:30px;font:600 42px/1.4 Pop;color:rgba(255,255,255,.92)">Lista firm, pierwszy kontakt, oferta, spotkanie i umowa. Krok po kroku.</div>
 <div style="margin-top:70px;font:700 34px Pop;letter-spacing:3px;color:${Y}">TAK TO DZIAŁA W PRAKTYCE</div>
