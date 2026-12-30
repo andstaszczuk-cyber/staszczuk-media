@@ -34,3 +34,4 @@
 - Poprawił: Zobacz, jak jest skuteczny (e-book, rodzaj męski).
 
 - 2026-12-30: żółte etykiety i przyciski na relacjach mniej zaokrąglone, róg jak w Apple (border-radius 30px + corner-shape: squircle), bez pigułek 999px.
+- 2026-12-30: co druga relacja z bloga bardziej bordowa (tło #9A1F35 > #741427 > #3F0914). relacja-wpis.js wybiera sam: parzysty dzień z daty w ścieżce = bordo; można wymusić polem tlo: "bordo" albo "czerwone".

@@ -10,11 +10,15 @@ const font = ['400', '600', '700', '800'].map(w => `
 const Y = '#F4B63A', RED = '#C42332';
 const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const o = JSON.parse(process.argv[2]);
+// Andrzej 30.12.2026: co druga relacja bardziej bordowa. Kolor z daty w ścieżce (parzysty dzień = bordo), albo o.tlo: "bordo" / "czerwone".
+const dm = String(process.argv[3] || '').match(/(\d{4})-(\d{2})-(\d{2})/);
+const bordo = o.tlo ? o.tlo === 'bordo' : !!dm && Math.floor(Date.UTC(+dm[1], dm[2] - 1, +dm[3]) / 864e5) % 2 === 0;
+const BG = bordo ? 'radial-gradient(120% 60% at 50% 0%,#9A1F35 0%,#741427 35%,#3F0914 100%)' : `radial-gradient(120% 60% at 50% 0%,#D32B3B 0%,${RED} 35%,#7E1222 100%)`;
 const items = o.items.map((it, i) => `<div style="display:flex;gap:26px;align-items:flex-start;margin-top:${i ? 34 : 0}px">
   <div style="flex:none;width:64px;height:64px;border-radius:50%;background:${Y};color:#14161C;font:800 32px/64px Pop;text-align:center">${i + 1}</div>
   <div><div style="font:700 38px/1.25 Pop;color:#fff">${esc(it.t)}</div><div style="font:400 30px/1.4 Pop;color:rgba(255,255,255,.78);margin-top:6px">${esc(it.d)}</div></div></div>`).join('');
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>${font}*{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1920px;overflow:hidden;font-family:Pop;color:#fff;background:radial-gradient(120% 60% at 50% 0%,#D32B3B 0%,${RED} 35%,#7E1222 100%);position:relative}</style></head><body>
+body{width:1080px;height:1920px;overflow:hidden;font-family:Pop;color:#fff;background:${BG};position:relative}</style></head><body>
 <div style="position:absolute;inset:40px;border:6px solid ${Y};border-radius:40px"></div>
 <svg style="position:absolute;right:-120px;top:-80px;opacity:.12" width="620" height="620" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="#fff" stroke-width="3"/><circle cx="50" cy="50" r="30" fill="none" stroke="#fff" stroke-width="3"/><circle cx="50" cy="50" r="14" fill="#fff"/></svg>
 <div style="position:absolute;left:100px;right:100px;top:150px">
