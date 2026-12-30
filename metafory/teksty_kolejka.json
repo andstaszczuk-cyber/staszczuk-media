@@ -877,7 +877,7 @@
   "ocena": 3,
   "tekst": "Jak możesz czuć się wartościowym człowiekiem niezależnie od tego, ile dziś zrobiłeś?",
   "zrodlo": "bank",
-  "uzyta": null
+  "uzyta": "2026-12-30"
  },
  {
   "id": 28,
@@ -13826,6 +13826,46 @@
   "ocena": null,
   "tekst": "Emocje są, ale i tak robisz swoje. W ten sposób trenujesz opanowanie emocji.",
   "zrodlo": "zoom 2026-12-28",
+  "uzyta": null
+ },
+ {
+  "id": 1390,
+  "nr_banku": null,
+  "temat": "ciało i regeneracja",
+  "typ": "pytanie",
+  "ocena": null,
+  "tekst": "Raz w tygodniu zadaj sobie pytanie: co lekceważę w swoim ciele? Co ono mi podpowiada?",
+  "zrodlo": "zoom 2026-12-29",
+  "uzyta": null
+ },
+ {
+  "id": 1391,
+  "nr_banku": null,
+  "temat": "rywalizacja",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Dziś nie sprawdzam, czy rywal jest lepszy. Sprawdzam, jak sam mogę stać się lepszy.",
+  "zrodlo": "zoom 2026-12-29",
+  "uzyta": null
+ },
+ {
+  "id": 1392,
+  "nr_banku": null,
+  "temat": "trening i regeneracja",
+  "typ": "zdanie",
+  "ocena": null,
+  "tekst": "Lepiej zainwestować kilka dni w odpoczynek niż potem kilka miesięcy w rehabilitację.",
+  "zrodlo": "zoom 2026-12-29",
+  "uzyta": null
+ },
+ {
+  "id": 1393,
+  "nr_banku": null,
+  "temat": "trening i dyskomfort",
+  "typ": "przewrotka",
+  "ocena": null,
+  "tekst": "Nie czekam, aż będzie dobra pogoda. Ubieram się tak, żeby dobrze pobiegać.",
+  "zrodlo": "zoom 2026-12-29",
   "uzyta": null
  }
 ]

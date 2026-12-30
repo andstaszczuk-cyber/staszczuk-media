@@ -856,5 +856,20 @@
   "png": "metafory/teksty/2026-12-28.png",
   "metricool_id": 489623697,
   "metricool_uuid": "4871210144690228726"
+ },
+ {
+  "data": "2026-12-30",
+  "id": 27,
+  "zrodlo": "bank",
+  "layout": "G6",
+  "photo": "art:scale",
+  "palette": "black",
+  "font": "playfair",
+  "focus": null,
+  "tilt": -2,
+  "headline": "Ile dziś *zrobiłeś*?",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2026-12-30.json",
+  "png": "metafory/teksty/2026-12-30.png"
  }
 ]
