@@ -32,3 +32,5 @@
 - Napis na relacji ma pasować kolorystycznie do zdjęcia (tu: bordo, krem i złoto pod świąteczne tło), a nie być ciemnym prostokątem z białym tekstem. Ma wysokie wymagania estetyczne.
 - Zrzut wiadomości (dymek) wycinać dokładnie: usunięte tło i wyczyszczone gumką krawędzie, żadnych ciemnych obwódek.
 - Poprawił: Zobacz, jak jest skuteczny (e-book, rodzaj męski).
+
+- 2026-12-30: żółte etykiety i przyciski na relacjach mniej zaokrąglone, róg jak w Apple (border-radius 30px + corner-shape: squircle), bez pigułek 999px.
