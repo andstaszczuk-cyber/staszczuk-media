@@ -578,7 +578,7 @@
   "tekst": "Oglądasz czasem filmiki z małymi chłopcami w zapasach. Coś im nie wychodzi, ryczą z bezradności, ale idą i robią dalej. Uczą się działać pomimo emocji, bo liczy się każda następna akcja. Nigdy nie wiesz, która przyniesie rezultat.",
   "na_relacje": "Możesz płakać i dalej walczyć. Liczy się każda następna akcja.",
   "warianty": [],
-  "uzyta": null
+  "uzyta": "2026-12-31"
  },
  {
   "id": 54,
@@ -1991,6 +1991,15 @@
   "rodzaj": "metafora",
   "tekst": "Czasem potrzebujesz metody żółwia: jesteś powolny, spokojny i oszczędzasz energię. To jest czas na odpoczynek i właśnie to jest wtedy najlepsze, co możesz zrobić.",
   "na_relacje": "Czasem potrzebujesz metody żółwia: jesteś powolny, spokojny i oszczędzasz energię. To jest czas na odpoczynek i właśnie to jest wtedy najlepsze, co możesz zrobić.",
+  "warianty": [],
+  "uzyta": null
+ },
+ {
+  "id": 220,
+  "temat": "natrętne myśli",
+  "rodzaj": "metafora",
+  "tekst": "Mucha lata, to jest denerwujące i irytujące, a ty dalej skupiasz się na rozmowie. Akceptujesz, że mucha sobie lata. Tak samo z myślą, która się pojawia: nie wyrzucasz jej, tylko wracasz do tego, co robisz.",
+  "na_relacje": "Mucha lata i irytuje, a ty dalej robisz swoje. Tak samo z natrętną myślą: nie przeganiasz jej, tylko wracasz do tego, co robisz.",
   "warianty": [],
   "uzyta": null
  }

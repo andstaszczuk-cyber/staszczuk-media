@@ -821,5 +821,20 @@
   "png": "metafory/relacje/2026-12-29.png",
   "metricool_id": 491737317,
   "metricool_uuid": "-367357023585023948"
+ },
+ {
+  "data": "2026-12-31",
+  "id": 53,
+  "layout": "L1",
+  "photo": "metafory/zdjecia/9371_kolor.jpg",
+  "palette": "black",
+  "font": "bebas",
+  "focus": 40,
+  "tilt": -2,
+  "headline": "Coś nie wychodzi? *Idź dalej*",
+  "zrodlo": null,
+  "godzina": "12:30",
+  "spec": "metafory/relacje/2026-12-31.json",
+  "png": "metafory/relacje/2026-12-31.png"
  }
 ]
