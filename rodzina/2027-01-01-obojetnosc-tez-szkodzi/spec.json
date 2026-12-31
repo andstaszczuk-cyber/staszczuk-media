@@ -1,0 +1,10 @@
+{
+ "bg": "cream",
+ "slides": [
+  {"kind":"cover","layout":"doodle","text":"Nie krzyczysz, nie naciskasz.\nAle *czy w ogóle pytasz*?","icon":"eye"},
+  {"kind":"point","title":"Interesuj się, *nie przejmuj sterów*","body":"To jego sport i jego decyzje. Ty możesz być po prostu ciekawy.","icon":"kompas"},
+  {"kind":"point","title":"Bądź, *ale nie trenuj*","body":"Na zawodach siadasz na trybunach, a taktykę zostawiasz trenerowi.","icon":"whistle"},
+  {"kind":"point","title":"Pytaj, *nie przesłuchuj*","body":"Zamiast: dlaczego tak słabo, zapytaj, co dziś było fajne albo co go zaskoczyło.","icon":"speech"},
+  {"kind":"end","text":"Kiedy ostatnio *z ciekawością* zapytałeś o jego sport?","cta":"Zapisz na później.","icon":"heart"}
+ ]
+}

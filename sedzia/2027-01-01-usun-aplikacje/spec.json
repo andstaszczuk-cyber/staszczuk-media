@@ -1,0 +1,12 @@
+{
+ "brand": "sedzia",
+ "theme": "yellow",
+ "pointStyle": "bar",
+ "slides": [
+  {"kind":"cover","style":"icon","icon":"telefon","text":"Nie trenuj woli. *Usuń aplikację.*","theme":"yellow"},
+  {"kind":"point","title":"Odinstaluj na *ustalony czas*","body":"Na kilka tygodni sezonu nie zaglądaj tam, gdzie się o tobie pisze. Zobacz, jak się czujesz.","icon":"telefon"},
+  {"kind":"point","title":"Powiedz bliskim, *czego nie chcesz*","body":"Wyślij jasną wiadomość: nie przesyłajcie mi linków ani zrzutów ekranu na mój temat.","icon":"dymek"},
+  {"kind":"point","title":"Telefon *poza zasięgiem*","body":"Gdy chcesz się skupić, zostaw go w innym pokoju albo w pudełku daleko od siebie.","icon":"dom"},
+  {"kind":"end","text":"Co dziś możesz *schować*, żeby nie musieć się powstrzymywać?","cta":"Zapisz i wróć przed kolejnym meczem"}
+ ]
+}
