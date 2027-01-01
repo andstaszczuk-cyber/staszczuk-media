@@ -407,7 +407,7 @@
   "ocena": null,
   "tekst": "Prawdziwa psychologia sportu dzieje się w trakcie startu: biegniesz, przychodzą myśli, a ty je korygujesz. Przygotowanie jest po to, żeby wtedy umieć.",
   "zrodlo": "zoom 2026-10-29",
-  "uzyta": null
+  "uzyta": "2027-01-01"
  },
  {
   "id": 1241,
@@ -13866,6 +13866,26 @@
   "ocena": null,
   "tekst": "Nie czekam, aż będzie dobra pogoda. Ubieram się tak, żeby dobrze pobiegać.",
   "zrodlo": "zoom 2026-12-29",
+  "uzyta": null
+ },
+ {
+  "id": 1394,
+  "nr_banku": null,
+  "temat": "porażka i błędy",
+  "typ": "mocne zdanie",
+  "ocena": null,
+  "tekst": "Możesz zrobić wszystko tak, jak trzeba, i mimo to przegrać. Sprawczość oznacza, że działasz i na coś wpływasz, a nie że od razu dostajesz wynik.",
+  "zrodlo": "zoom 2026-12-31",
+  "uzyta": null
+ },
+ {
+  "id": 1395,
+  "nr_banku": null,
+  "temat": "kariera i decyzje",
+  "typ": "wyjaśnienie",
+  "ocena": null,
+  "tekst": "Jeśli po roku pracy nie widać lepszych wyników, to nie znaczy, że ten rok był bez sensu. Czasem to okres, w którym wszystko układa się głębiej, a efekty przychodzą dopiero później.",
+  "zrodlo": "zoom 2026-12-31",
   "uzyta": null
  }
 ]

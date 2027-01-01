@@ -1,5 +1,5 @@
 {
- "ostatnio_do": "2026-12-31T09:45:00Z",
+ "ostatnio_do": "2027-01-01T09:45:00Z",
  "spotkania": [
   {
    "uuid": "04C47BC7-7427-4DC9-81FB-9F764243DDE5",
@@ -1223,6 +1223,22 @@
    "temat": "sesja z zawodniczką",
    "dodano_mysli": 0,
    "dodano_metafor": 1,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "882BF793-8371-421B-A1AE-4BB5EBCC7322",
+   "data": "2026-12-31",
+   "temat": "sesja z zawodniczką",
+   "dodano_mysli": 2,
+   "dodano_metafor": 0,
+   "status": "przetworzone"
+  },
+  {
+   "uuid": "6BBF5363-FE57-458C-9D7C-409937A6D0E8",
+   "data": "2026-12-31",
+   "temat": "sesja z zawodnikiem (nieletni, nic do kolejki)",
+   "dodano_mysli": 0,
+   "dodano_metafor": 0,
    "status": "przetworzone"
   }
  ]

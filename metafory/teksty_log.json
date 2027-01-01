@@ -873,5 +873,20 @@
   "png": "metafory/teksty/2026-12-30.png",
   "metricool_id": 493781607,
   "metricool_uuid": "1061126017458785730"
+ },
+ {
+  "data": "2027-01-01",
+  "id": 1260,
+  "zrodlo": "zoom",
+  "layout": "L5",
+  "photo": "metafory/zdjecia/9412_kolor.jpg",
+  "palette": "cream",
+  "font": "raj",
+  "focus": 40,
+  "tilt": -2,
+  "headline": "Myśli w trakcie *startu*",
+  "godzina": "12:30",
+  "spec": "metafory/teksty/2027-01-01.json",
+  "png": "metafory/teksty/2027-01-01.png"
  }
 ]
