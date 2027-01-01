@@ -1666,5 +1666,29 @@
     "art": "split",
     "metricool_id": 496903633,
     "uuid": "3968202865521413781"
+  },
+  {
+    "data": "2027-01-29",
+    "godzina": "09:00",
+    "kicker": "szukanie winnych",
+    "headline": "Co było *w twoich* rękach?",
+    "layout": "G2",
+    "palette": "s_yellow",
+    "font": "anton",
+    "art": "scale",
+    "metricool_id": 498434950,
+    "uuid": "-5402953219461856075"
+  },
+  {
+    "data": "2027-01-29",
+    "godzina": "19:30",
+    "kicker": "dwa mecze w weekend",
+    "headline": "Drugi mecz zaczyna się *od zera*",
+    "layout": "G1",
+    "palette": "s_red",
+    "font": "playfair",
+    "art": "split",
+    "metricool_id": 498434972,
+    "uuid": "-7219987900132081541"
   }
 ]

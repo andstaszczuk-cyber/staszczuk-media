@@ -1666,5 +1666,29 @@
     "art": "hourglass",
     "metricool_id": 496903715,
     "uuid": "722000138696148458"
+  },
+  {
+    "data": "2027-01-29",
+    "godzina": "09:00",
+    "kicker": "lista na weekend",
+    "headline": "Spakuj się *z listy*",
+    "layout": "G5",
+    "palette": "p_zolty",
+    "font": "bebas",
+    "art": "bars",
+    "metricool_id": 498435060,
+    "uuid": "6023975104412860868"
+  },
+  {
+    "data": "2027-01-29",
+    "godzina": "19:30",
+    "kicker": "decyzja sędziego",
+    "headline": "Sędzia zagwizdał? *Następna akcja*",
+    "layout": "G1",
+    "palette": "p_grafit",
+    "font": "raj",
+    "art": "pulse",
+    "metricool_id": 498435085,
+    "uuid": "8694786287448770754"
   }
 ]

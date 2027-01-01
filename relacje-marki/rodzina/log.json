@@ -1666,5 +1666,29 @@
     "art": "path",
     "metricool_id": 496903670,
     "uuid": "2505103769559122716"
+  },
+  {
+    "data": "2027-01-29",
+    "godzina": "09:00",
+    "kicker": "zmiana klubu",
+    "headline": "Chce zmienić klub? *Posłuchaj* powodów",
+    "layout": "G3",
+    "palette": "r_white",
+    "font": "bebas",
+    "art": "compass",
+    "metricool_id": 498435004,
+    "uuid": "-2196135610866383837"
+  },
+  {
+    "data": "2027-01-29",
+    "godzina": "19:30",
+    "kicker": "czas w szatni",
+    "headline": "Daj mu *kwadrans* w szatni",
+    "layout": "G5",
+    "palette": "r_cream",
+    "font": "anton",
+    "art": "bubbles",
+    "metricool_id": 498435034,
+    "uuid": "3480254684378974261"
   }
 ]
