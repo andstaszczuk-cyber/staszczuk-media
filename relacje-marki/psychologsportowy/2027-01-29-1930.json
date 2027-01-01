@@ -1,0 +1,11 @@
+{
+ "layout": "G1",
+ "palette": "p_grafit",
+ "font": "raj",
+ "art": "pulse",
+ "kicker": "decyzja sędziego",
+ "headline": "Sędzia zagwizdał? *Następna akcja*",
+ "body": "Decyzja sędziego już zapadła i dyskusja jej nie zmieni. Możesz poczuć złość, masz do niej prawo. Nazwij ją w myślach i wróć do zadania na kolejną akcję.",
+ "handle": "@psychologsportowy",
+ "showHandle": true
+}

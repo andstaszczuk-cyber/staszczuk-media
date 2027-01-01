@@ -1,0 +1,11 @@
+{
+ "layout": "G3",
+ "palette": "r_white",
+ "font": "bebas",
+ "art": "compass",
+ "kicker": "zmiana klubu",
+ "headline": "Chce zmienić klub? *Posłuchaj* powodów",
+ "body": "Chce przejść do innej drużyny? Zanim zareagujesz, dopytaj spokojnie, co się dzieje: koledzy, trener, dojazdy, a może zwykła ciekawość. Decyzję łatwiej podjąć razem, gdy znacie prawdziwy powód.",
+ "handle": "@sportowarodzina",
+ "showHandle": true
+}

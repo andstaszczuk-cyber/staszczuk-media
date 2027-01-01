@@ -1,0 +1,11 @@
+{
+ "layout": "G1",
+ "palette": "s_red",
+ "font": "playfair",
+ "art": "split",
+ "kicker": "dwa mecze w weekend",
+ "headline": "Drugi mecz zaczyna się *od zera*",
+ "body": "Masz w weekend dwa mecze? Pierwszy zamknij krótko: jedna rzecz dobra, jedna do poprawy. Na drugi wchodzisz z czystą kartą, bo tamci zawodnicy nie widzieli twojego poprzedniego spotkania.",
+ "handle": "@sedziazglowa",
+ "showHandle": true
+}

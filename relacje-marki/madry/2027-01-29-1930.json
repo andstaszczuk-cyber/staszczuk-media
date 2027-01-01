@@ -1,0 +1,11 @@
+{
+ "layout": "G4",
+ "palette": "m_ciemny",
+ "font": "playfair",
+ "art": "battery",
+ "kicker": "ciepły prysznic",
+ "headline": "Ciepły prysznic *po treningu*",
+ "body": "Po zimowym treningu ciało jest zmarznięte i zmęczone. Ciepły prysznic, suche ubranie i coś ciepłego do picia pomagają mu się wyciszyć. Wieczorem łatwiej wtedy zasnąć, a rano masz więcej energii.",
+ "handle": "@madrysport.pl",
+ "showHandle": true
+}
