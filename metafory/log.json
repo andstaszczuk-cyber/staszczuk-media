@@ -838,5 +838,20 @@
   "png": "metafory/relacje/2026-12-31.png",
   "metricool_id": 495827094,
   "metricool_uuid": "-3432728147695810904"
+ },
+ {
+  "data": "2027-01-02",
+  "id": 55,
+  "layout": "G2",
+  "photo": "svg:krzywa nauki",
+  "palette": "red",
+  "font": "anton",
+  "focus": null,
+  "tilt": -2,
+  "headline": "Entuzjazm *opadł*?",
+  "zrodlo": null,
+  "godzina": "12:30",
+  "spec": "metafory/relacje/2027-01-02.json",
+  "png": "metafory/relacje/2027-01-02.png"
  }
 ]

@@ -1,0 +1,10 @@
+{
+ "layout": "G2",
+ "svg": "<rect x='110' y='830' width='780' height='14' rx='7' fill='{soft}'/><path d='M130 790 C230 720 270 300 400 270 C520 240 560 690 630 730 C710 775 790 520 880 380' fill='none' stroke='{acc}' stroke-width='34' stroke-linecap='round'/><circle cx='400' cy='270' r='38' fill='{ink}'/><circle cx='630' cy='730' r='38' fill='{ink}'/><circle cx='880' cy='380' r='38' fill='{soft}'/>",
+ "palette": "red",
+ "font": "anton",
+ "tilt": -2,
+ "kicker": "nowy sport",
+ "headline": "Entuzjazm *opadł*?",
+ "body": "Na początku nowego sportu jest entuzjazm, a po jakimś czasie przychodzi rozczarowanie, że nie wychodzi tak, jak chciałeś. *To normalny etap nauki, przechodzi przez niego każdy.*"
+}

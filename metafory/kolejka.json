@@ -587,7 +587,7 @@
   "tekst": "Mój tata zawsze był oszczędny, nie lubił wydawać pieniędzy, a mama dbała o dom. Znalazła sposób: tata wraca z pracy, a ona mówi, zobacz, jakie fajne firanki. On patrzy i mówi: ładne. To jest zarządzanie sytuacją. Nie ze wszystkim trzeba dyskutować, wyjaśniać i tłumaczyć.",
   "na_relacje": "Nie wszystko trzeba tłumaczyć i wywalczać w dyskusji. Czasem wystarczy mądrze zarządzić sytuacją.",
   "warianty": [],
-  "uzyta": null
+  "uzyta": "odrzucona"
  },
  {
   "id": 55,
@@ -596,7 +596,7 @@
   "tekst": "Przychodzisz do nowego sportu i musisz się go nauczyć. Najpierw jest entuzjazm, jesteś entuzjastycznym debiutantem, i nagle przechodzisz w rozczarowanego adepta. To normalny etap.",
   "na_relacje": "Z entuzjastycznego debiutanta w rozczarowanego adepta. To normalny etap nauki sportu.",
   "warianty": [],
-  "uzyta": null
+  "uzyta": "2027-01-02"
  },
  {
   "id": 56,
